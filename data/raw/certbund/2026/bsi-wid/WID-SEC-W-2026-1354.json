@@ -564,14 +564,34 @@
         "category": "external",
         "summary": "openSUSE Security Update OPENSUSE-SU-2026:22394-1 vom 2026-11-21",
         "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/3ZZUHH2DTWW4DN76II7UVOCBONJWBT5D/"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24874-1 vom 2026-11-25",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/030954.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-92590 vom 2026-11-26",
+        "url": "https://oss.oracle.com/pipermail/el-errata/2026-November/023252.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104806 vom 2026-11-30",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104806"
+      },
+      {
+        "category": "external",
+        "summary": "IBM Security Bulletin 7298854 vom 2026-12-01",
+        "url": "https://www.ibm.com/support/pages/node/7298854"
       }
     ],
     "source_lang": "en-US",
     "title": "Apache HTTP Server: Mehrere Schwachstellen",
     "tracking": {
-      "current_release_date": "2026-11-22T23:00:00.000+00:00",
+      "current_release_date": "2026-12-01T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-23T09:54:32.093+00:00",
+        "date": "2026-12-02T10:04:06.253+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -884,10 +904,25 @@
           "date": "2026-11-22T23:00:00.000+00:00",
           "number": "61",
           "summary": "Neue Updates von openSUSE aufgenommen"
+        },
+        {
+          "date": "2026-11-25T23:00:00.000+00:00",
+          "number": "62",
+          "summary": "Neue Updates von SUSE aufgenommen"
+        },
+        {
+          "date": "2026-11-29T23:00:00.000+00:00",
+          "number": "63",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-01T23:00:00.000+00:00",
+          "number": "64",
+          "summary": "Neue Updates von IBM aufgenommen"
         }
       ],
       "status": "final",
-      "version": "61"
+      "version": "64"
     }
   },
   "product_tree": {

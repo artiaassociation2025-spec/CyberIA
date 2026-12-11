@@ -494,14 +494,34 @@
         "category": "external",
         "summary": "Oracle Linux Security Advisory ELSA-2026-89742 vom 2026-10-27",
         "url": "http://linux.oracle.com/errata/ELSA-2026-89742.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24974-1 vom 2026-11-30",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031066.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-58902 vom 2026-11-30",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-58902.html"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:22468-1 vom 2026-12-06",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/L6KT5UKKLSDNVB22JDKOA4BPSV5AYWMB/"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25114-1 vom 2026-12-08",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031307.html"
       }
     ],
     "source_lang": "en-US",
     "title": "CPython: Schwachstelle ermöglicht Denial of Service",
     "tracking": {
-      "current_release_date": "2026-10-26T23:00:00.000+00:00",
+      "current_release_date": "2026-12-08T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-10-27T12:18:58.887+00:00",
+        "date": "2026-12-09T09:26:30.945+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -739,10 +759,30 @@
           "date": "2026-10-26T23:00:00.000+00:00",
           "number": "46",
           "summary": "Neue Updates von Fedora und Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-11-29T23:00:00.000+00:00",
+          "number": "47",
+          "summary": "Neue Updates von SUSE aufgenommen"
+        },
+        {
+          "date": "2026-11-30T23:00:00.000+00:00",
+          "number": "48",
+          "summary": "Neue Updates von Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-12-06T23:00:00.000+00:00",
+          "number": "49",
+          "summary": "Neue Updates von openSUSE aufgenommen"
+        },
+        {
+          "date": "2026-12-08T23:00:00.000+00:00",
+          "number": "50",
+          "summary": "Neue Updates von SUSE aufgenommen"
         }
       ],
       "status": "final",
-      "version": "46"
+      "version": "50"
     }
   },
   "product_tree": {

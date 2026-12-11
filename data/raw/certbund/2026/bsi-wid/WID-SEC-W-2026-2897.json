@@ -474,14 +474,44 @@
         "category": "external",
         "summary": "HCL Security Bulletin vom 2026-11-23",
         "url": "https://support.hcl-software.com/csm?id=kb_article&sysparm_article=KB0135507"
+      },
+      {
+        "category": "external",
+        "summary": "IBM Security Bulletin 7297533 vom 2026-11-25",
+        "url": "https://www.ibm.com/support/pages/node/7297533"
+      },
+      {
+        "category": "external",
+        "summary": "IBM Security Bulletin 7298356 vom 2026-11-26",
+        "url": "https://www.ibm.com/support/pages/node/7298356"
+      },
+      {
+        "category": "external",
+        "summary": "IBM Security Bulletin 7298802 vom 2026-12-01",
+        "url": "https://www.ibm.com/support/pages/node/7298802"
+      },
+      {
+        "category": "external",
+        "summary": "IBM Security Bulletin 7298839 vom 2026-12-01",
+        "url": "https://www.ibm.com/support/pages/node/7298839"
+      },
+      {
+        "category": "external",
+        "summary": "IBM Security Bulletin 7293313 vom 2026-12-02",
+        "url": "https://www.ibm.com/support/pages/node/7293313"
+      },
+      {
+        "category": "external",
+        "summary": "SolarWinds Platform 2026.4.2 release notes vom 2026-12-10",
+        "url": "https://documentation.solarwinds.com/en/success_center/orionplatform/content/release_notes/solarwinds_platform_2026-4-2_release_notes.htm"
       }
     ],
     "source_lang": "en-US",
     "title": "Oracle Java SE: Mehrere Schwachstellen",
     "tracking": {
-      "current_release_date": "2026-11-22T23:00:00.000+00:00",
+      "current_release_date": "2026-12-10T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-23T11:32:06.348+00:00",
+        "date": "2026-12-11T10:42:40.593+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -629,10 +659,40 @@
           "date": "2026-11-22T23:00:00.000+00:00",
           "number": "28",
           "summary": "Neue Updates von HCL aufgenommen"
+        },
+        {
+          "date": "2026-11-25T23:00:00.000+00:00",
+          "number": "29",
+          "summary": "Neue Updates von IBM aufgenommen"
+        },
+        {
+          "date": "2026-11-26T23:00:00.000+00:00",
+          "number": "30",
+          "summary": "Neue Updates von IBM aufgenommen"
+        },
+        {
+          "date": "2026-11-30T23:00:00.000+00:00",
+          "number": "31",
+          "summary": "Neue Updates von IBM aufgenommen"
+        },
+        {
+          "date": "2026-12-01T23:00:00.000+00:00",
+          "number": "32",
+          "summary": "Neue Updates von IBM aufgenommen"
+        },
+        {
+          "date": "2026-12-02T23:00:00.000+00:00",
+          "number": "33",
+          "summary": "Neue Updates von IBM aufgenommen"
+        },
+        {
+          "date": "2026-12-10T23:00:00.000+00:00",
+          "number": "34",
+          "summary": "Neue Updates aufgenommen"
         }
       ],
       "status": "final",
-      "version": "28"
+      "version": "34"
     }
   },
   "product_tree": {
@@ -825,6 +885,17 @@
             "name": "App Connect Enterprise"
           },
           {
+            "category": "product_name",
+            "name": "IBM DB2",
+            "product": {
+              "name": "IBM DB2",
+              "product_id": "T060943",
+              "product_identification_helper": {
+                "cpe": "cpe:/a:ibm:db2:-"
+              }
+            }
+          },
+          {
             "branches": [
               {
                 "category": "product_version",
@@ -865,6 +936,17 @@
           },
           {
             "category": "product_name",
+            "name": "IBM MQ",
+            "product": {
+              "name": "IBM MQ",
+              "product_id": "T062134",
+              "product_identification_helper": {
+                "cpe": "cpe:/a:ibm:mq:-"
+              }
+            }
+          },
+          {
+            "category": "product_name",
             "name": "IBM Planning Analytics",
             "product": {
               "name": "IBM Planning Analytics",
@@ -873,6 +955,89 @@
                 "cpe": "cpe:/a:ibm:planning_analytics:-"
               }
             }
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "V10.3.1050.0-V10.3.1065.0",
+                "product": {
+                  "name": "IBM Power Hardware Management Console V10.3.1050.0-V10.3.1065.0",
+                  "product_id": "T064161",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:ibm:hardware_management_console:v10.3.1050.0_-_v10.3.1065.0"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "V11.1.1110.0-V11.1.1112.3",
+                "product": {
+                  "name": "IBM Power Hardware Management Console V11.1.1110.0-V11.1.1112.3",
+                  "product_id": "T064162",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:ibm:hardware_management_console:v11.1.1110.0_-_v11.1.1112.3"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "V11.2.1120.0-V11.2.1120.1",
+                "product": {
+                  "name": "IBM Power Hardware Management Console V11.2.1120.0-V11.2.1120.1",
+                  "product_id": "T064163",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:ibm:hardware_management_console:v11.2.1120.0_-_v11.2.1120.1"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "Power Hardware Management Console"
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version_range",
+                "name": "<9.6.3",
+                "product": {
+                  "name": "IBM Rational Business Developer <9.6.3",
+                  "product_id": "T064253"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "9.6.3",
+                "product": {
+                  "name": "IBM Rational Business Developer 9.6.3",
+                  "product_id": "T064253-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:ibm:rational_business_developer:9.6.3"
+                  }
+                }
+              },
+              {
+                "category": "product_version_range",
+                "name": "<9.7.1",
+                "product": {
+                  "name": "IBM Rational Business Developer <9.7.1",
+                  "product_id": "T064254"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "9.7.1",
+                "product": {
+                  "name": "IBM Rational Business Developer 9.7.1",
+                  "product_id": "T064254-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:ibm:rational_business_developer:9.7.1"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "Rational Business Developer"
           },
           {
             "category": "product_name",
@@ -884,6 +1049,23 @@
                 "cpe": "cpe:/a:ibm:rational_clearquest:-"
               }
             }
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "Modeler",
+                "product": {
+                  "name": "IBM SPSS Modeler",
+                  "product_id": "T018587",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:ibm:spss:modeler"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "SPSS"
           },
           {
             "category": "product_name",
@@ -1330,6 +1512,37 @@
       {
         "branches": [
           {
+            "branches": [
+              {
+                "category": "product_version_range",
+                "name": "<2026.4.2",
+                "product": {
+                  "name": "SolarWinds Platform <2026.4.2",
+                  "product_id": "T065028"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "2026.4.2",
+                "product": {
+                  "name": "SolarWinds Platform 2026.4.2",
+                  "product_id": "T065028-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:solarwinds:orion_platform:2026.4.2"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "Platform"
+          }
+        ],
+        "category": "vendor",
+        "name": "SolarWinds"
+      },
+      {
+        "branches": [
+          {
             "category": "product_name",
             "name": "Ubuntu Linux",
             "product": {
@@ -1352,52 +1565,61 @@
       "product_status": {
         "known_affected": [
           "T056236",
-          "T059008",
-          "T060239",
           "T058936",
-          "67646",
           "T011128",
           "T058938",
           "T058937",
           "T055946",
-          "T058277",
-          "T058279",
-          "T058278",
           "T039654",
           "1139691",
-          "T046932",
           "T058052",
           "T048255",
           "398363",
-          "T062985",
-          "T060240",
           "10699",
           "T052142",
-          "5175",
+          "T060943",
           "T058846",
-          "T054581",
           "434967",
           "1522854",
           "T058285",
           "T038778",
           "T054646",
           "T058288",
-          "T038832",
           "T058289",
-          "T058941",
-          "T058940",
           "T058280",
           "T036273",
           "2951",
           "T058282",
           "T058281",
           "T058284",
+          "T058283",
+          "T004181",
+          "T062134",
+          "306235",
+          "T059008",
+          "T060239",
+          "67646",
+          "T058277",
+          "T058279",
+          "T058278",
+          "T046932",
+          "T018587",
+          "T064163",
+          "T064162",
+          "T064161",
+          "T062985",
+          "T060240",
+          "5175",
+          "T054581",
+          "T038832",
+          "T058941",
+          "T058940",
+          "T064254",
+          "T064253",
           "580789",
           "T055947",
-          "T058283",
           "T058939",
-          "T004181",
-          "306235"
+          "T065028"
         ]
       },
       "release_date": "2026-08-18T22:00:00.000+00:00",
@@ -1408,52 +1630,61 @@
       "product_status": {
         "known_affected": [
           "T056236",
-          "T059008",
-          "T060239",
           "T058936",
-          "67646",
           "T011128",
           "T058938",
           "T058937",
           "T055946",
-          "T058277",
-          "T058279",
-          "T058278",
           "T039654",
           "1139691",
-          "T046932",
           "T058052",
           "T048255",
           "398363",
-          "T062985",
-          "T060240",
           "10699",
           "T052142",
-          "5175",
+          "T060943",
           "T058846",
-          "T054581",
           "434967",
           "1522854",
           "T058285",
           "T038778",
           "T054646",
           "T058288",
-          "T038832",
           "T058289",
-          "T058941",
-          "T058940",
           "T058280",
           "T036273",
           "2951",
           "T058282",
           "T058281",
           "T058284",
+          "T058283",
+          "T004181",
+          "T062134",
+          "306235",
+          "T059008",
+          "T060239",
+          "67646",
+          "T058277",
+          "T058279",
+          "T058278",
+          "T046932",
+          "T018587",
+          "T064163",
+          "T064162",
+          "T064161",
+          "T062985",
+          "T060240",
+          "5175",
+          "T054581",
+          "T038832",
+          "T058941",
+          "T058940",
+          "T064254",
+          "T064253",
           "580789",
           "T055947",
-          "T058283",
           "T058939",
-          "T004181",
-          "306235"
+          "T065028"
         ]
       },
       "release_date": "2026-08-18T22:00:00.000+00:00",
@@ -1464,52 +1695,61 @@
       "product_status": {
         "known_affected": [
           "T056236",
-          "T059008",
-          "T060239",
           "T058936",
-          "67646",
           "T011128",
           "T058938",
           "T058937",
           "T055946",
-          "T058277",
-          "T058279",
-          "T058278",
           "T039654",
           "1139691",
-          "T046932",
           "T058052",
           "T048255",
           "398363",
-          "T062985",
-          "T060240",
           "10699",
           "T052142",
-          "5175",
+          "T060943",
           "T058846",
-          "T054581",
           "434967",
           "1522854",
           "T058285",
           "T038778",
           "T054646",
           "T058288",
-          "T038832",
           "T058289",
-          "T058941",
-          "T058940",
           "T058280",
           "T036273",
           "2951",
           "T058282",
           "T058281",
           "T058284",
+          "T058283",
+          "T004181",
+          "T062134",
+          "306235",
+          "T059008",
+          "T060239",
+          "67646",
+          "T058277",
+          "T058279",
+          "T058278",
+          "T046932",
+          "T018587",
+          "T064163",
+          "T064162",
+          "T064161",
+          "T062985",
+          "T060240",
+          "5175",
+          "T054581",
+          "T038832",
+          "T058941",
+          "T058940",
+          "T064254",
+          "T064253",
           "580789",
           "T055947",
-          "T058283",
           "T058939",
-          "T004181",
-          "306235"
+          "T065028"
         ]
       },
       "release_date": "2026-08-18T22:00:00.000+00:00",
@@ -1520,52 +1760,61 @@
       "product_status": {
         "known_affected": [
           "T056236",
-          "T059008",
-          "T060239",
           "T058936",
-          "67646",
           "T011128",
           "T058938",
           "T058937",
           "T055946",
-          "T058277",
-          "T058279",
-          "T058278",
           "T039654",
           "1139691",
-          "T046932",
           "T058052",
           "T048255",
           "398363",
-          "T062985",
-          "T060240",
           "10699",
           "T052142",
-          "5175",
+          "T060943",
           "T058846",
-          "T054581",
           "434967",
           "1522854",
           "T058285",
           "T038778",
           "T054646",
           "T058288",
-          "T038832",
           "T058289",
-          "T058941",
-          "T058940",
           "T058280",
           "T036273",
           "2951",
           "T058282",
           "T058281",
           "T058284",
+          "T058283",
+          "T004181",
+          "T062134",
+          "306235",
+          "T059008",
+          "T060239",
+          "67646",
+          "T058277",
+          "T058279",
+          "T058278",
+          "T046932",
+          "T018587",
+          "T064163",
+          "T064162",
+          "T064161",
+          "T062985",
+          "T060240",
+          "5175",
+          "T054581",
+          "T038832",
+          "T058941",
+          "T058940",
+          "T064254",
+          "T064253",
           "580789",
           "T055947",
-          "T058283",
           "T058939",
-          "T004181",
-          "306235"
+          "T065028"
         ]
       },
       "release_date": "2026-08-18T22:00:00.000+00:00",
@@ -1576,52 +1825,61 @@
       "product_status": {
         "known_affected": [
           "T056236",
-          "T059008",
-          "T060239",
           "T058936",
-          "67646",
           "T011128",
           "T058938",
           "T058937",
           "T055946",
-          "T058277",
-          "T058279",
-          "T058278",
           "T039654",
           "1139691",
-          "T046932",
           "T058052",
           "T048255",
           "398363",
-          "T062985",
-          "T060240",
           "10699",
           "T052142",
-          "5175",
+          "T060943",
           "T058846",
-          "T054581",
           "434967",
           "1522854",
           "T058285",
           "T038778",
           "T054646",
           "T058288",
-          "T038832",
           "T058289",
-          "T058941",
-          "T058940",
           "T058280",
           "T036273",
           "2951",
           "T058282",
           "T058281",
           "T058284",
+          "T058283",
+          "T004181",
+          "T062134",
+          "306235",
+          "T059008",
+          "T060239",
+          "67646",
+          "T058277",
+          "T058279",
+          "T058278",
+          "T046932",
+          "T018587",
+          "T064163",
+          "T064162",
+          "T064161",
+          "T062985",
+          "T060240",
+          "5175",
+          "T054581",
+          "T038832",
+          "T058941",
+          "T058940",
+          "T064254",
+          "T064253",
           "580789",
           "T055947",
-          "T058283",
           "T058939",
-          "T004181",
-          "306235"
+          "T065028"
         ]
       },
       "release_date": "2026-08-18T22:00:00.000+00:00",

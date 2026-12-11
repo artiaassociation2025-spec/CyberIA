@@ -2304,14 +2304,194 @@
         "category": "external",
         "summary": "LoadMaster Critical Security Vulnerability CVE-2026-98432 vom 2026-11-23",
         "url": "https://community.progress.com/s/article/LoadMaster-Critical-Security-Vulnerability-CVE-2026-98432"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2026:93415 vom 2026-11-26",
+        "url": "https://errata.build.resf.org/RLSA-2026:93415"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24910-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031007.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24914-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031003.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24923-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/030994.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24915-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031002.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24922-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/030995.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24917-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031000.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24916-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031001.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24918-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/030999.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24919-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/030998.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24907-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031010.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24908-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031009.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24909-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031008.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-102253 vom 2026-11-26",
+        "url": "https://oss.oracle.com/pipermail/el-errata/2026-November/023291.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-97435 vom 2026-11-26",
+        "url": "https://oss.oracle.com/pipermail/el-errata/2026-November/023281.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-102168 vom 2026-11-27",
+        "url": "https://oss.oracle.com/pipermail/el-errata/2026-November/023312.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-100661 vom 2026-11-26",
+        "url": "http://linux.oracle.com/errata/ELSA-2026-100661.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24962-1 vom 2026-11-30",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031077.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24972-1 vom 2026-11-30",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031068.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24967-1 vom 2026-11-30",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031073.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24968-1 vom 2026-11-30",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031072.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24969-1 vom 2026-11-30",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031071.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24971-1 vom 2026-11-30",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031069.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-500698 vom 2026-11-30",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-500698.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-99133 vom 2026-11-27",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-99133.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24970-1 vom 2026-11-30",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031070.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-500699 vom 2026-11-27",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-500699.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:102895 vom 2026-11-30",
+        "url": "https://access.redhat.com/errata/RHSA-2026:102895"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-98638 vom 2026-11-30",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-98638.html"
+      },
+      {
+        "category": "external",
+        "summary": "Pexip security bulletins",
+        "url": "https://docs.pexip.com/admin/security_bulletins.htm"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-97040 vom 2026-11-30",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-97040.html"
+      },
+      {
+        "category": "external",
+        "summary": "SonicWall Security Advisory SNWLID-2026-0020 vom 2026-12-01",
+        "url": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0020"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-99135 vom 2026-12-02",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-99135.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-500718 vom 2026-12-07",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-500718.html"
+      },
+      {
+        "category": "external",
+        "summary": "Siemens Security Advisory SSA-427637 vom 2026-12-08",
+        "url": "https://cert-portal.siemens.com/productcert/html/ssa-427637.html"
+      },
+      {
+        "category": "external",
+        "summary": "CVE-2026-98432 – Linux IPv4 TCP Use-After-Free Toolkit PoC",
+        "url": "https://github.com/tc4dy/CVE-2026-98432-PoC-Exploit"
       }
     ],
     "source_lang": "en-US",
     "title": "Linux Kernel: Mehrere Schwachstellen",
     "tracking": {
-      "current_release_date": "2026-11-23T23:00:00.000+00:00",
+      "current_release_date": "2026-12-08T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-24T12:12:09.937+00:00",
+        "date": "2026-12-08T19:16:30.037+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -2459,10 +2639,45 @@
           "date": "2026-11-23T23:00:00.000+00:00",
           "number": "28",
           "summary": "Neue Updates von Progress, SUSE und Ubuntu aufgenommen"
+        },
+        {
+          "date": "2026-11-25T23:00:00.000+00:00",
+          "number": "29",
+          "summary": "Neue Updates von Rocky Enterprise Software Foundation aufgenommen"
+        },
+        {
+          "date": "2026-11-26T23:00:00.000+00:00",
+          "number": "30",
+          "summary": "Neue Updates von Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-11-29T23:00:00.000+00:00",
+          "number": "31",
+          "summary": "Neue Updates von SUSE und Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-11-30T23:00:00.000+00:00",
+          "number": "32",
+          "summary": "Neue Updates von Red Hat und Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-12-01T23:00:00.000+00:00",
+          "number": "33",
+          "summary": "Neue Updates von SonicWall aufgenommen"
+        },
+        {
+          "date": "2026-12-07T23:00:00.000+00:00",
+          "number": "34",
+          "summary": "Neue Updates von Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-12-08T23:00:00.000+00:00",
+          "number": "35",
+          "summary": "PoC aufgenommen CVE-2026-98432"
         }
       ],
       "status": "final",
-      "version": "28"
+      "version": "35"
     }
   },
   "product_tree": {
@@ -2797,6 +3012,56 @@
             "branches": [
               {
                 "category": "product_version_range",
+                "name": "<42.1",
+                "product": {
+                  "name": "Pexip Infinity <42.1",
+                  "product_id": "T064166"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "42.1",
+                "product": {
+                  "name": "Pexip Infinity 42.1",
+                  "product_id": "T064166-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:pexip:infinity:42.1"
+                  }
+                }
+              },
+              {
+                "category": "product_version_range",
+                "name": "<41.2",
+                "product": {
+                  "name": "Pexip Infinity <41.2",
+                  "product_id": "T064167"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "41.2",
+                "product": {
+                  "name": "Pexip Infinity 41.2",
+                  "product_id": "T064167-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:pexip:infinity:41.2"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "Infinity"
+          }
+        ],
+        "category": "vendor",
+        "name": "Pexip"
+      },
+      {
+        "branches": [
+          {
+            "branches": [
+              {
+                "category": "product_version_range",
                 "name": "<10.7.1",
                 "product": {
                   "name": "Phoenix Contact FL MGUARD <10.7.1",
@@ -2973,6 +3238,46 @@
       {
         "branches": [
           {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "1261 Data Manager",
+                "product": {
+                  "name": "Siemens Sentron PAC 1261 Data Manager",
+                  "product_id": "T042669",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/h:siemens:sentron_pac:7kt_pac1261_data_manager"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "Sentron PAC"
+          }
+        ],
+        "category": "vendor",
+        "name": "Siemens"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "SonicWall SMA",
+            "product": {
+              "name": "SonicWall SMA",
+              "product_id": "897623",
+              "product_identification_helper": {
+                "cpe": "cpe:/a:sonicwall:secure_mobile_access:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "SonicWall"
+      },
+      {
+        "branches": [
+          {
             "category": "product_name",
             "name": "Ubuntu Linux",
             "product": {
@@ -3019,6 +3324,7 @@
           "393401",
           "T063195",
           "T040130",
+          "T064166",
           "T019358",
           "T063490",
           "T054407",
@@ -3027,6 +3333,7 @@
           "T062643",
           "398363",
           "T063232",
+          "T064167",
           "T063838",
           "T054581",
           "T049273",
@@ -3034,11 +3341,13 @@
           "T063836",
           "T054404",
           "T054646",
+          "897623",
           "873898",
           "2951",
           "T045956",
           "T017865",
           "42DA0488-D958-4770-963C-3371DEBA782A",
+          "T042669",
           "T062193"
         ]
       },
@@ -3057,6 +3366,7 @@
           "393401",
           "T063195",
           "T040130",
+          "T064166",
           "T019358",
           "T063490",
           "T054407",
@@ -3064,15 +3374,18 @@
           "T062643",
           "398363",
           "T063232",
+          "T064167",
           "T054581",
           "T049273",
           "T054404",
           "T054646",
+          "897623",
           "873898",
           "2951",
           "T045956",
           "T017865",
           "42DA0488-D958-4770-963C-3371DEBA782A",
+          "T042669",
           "T062193"
         ]
       },

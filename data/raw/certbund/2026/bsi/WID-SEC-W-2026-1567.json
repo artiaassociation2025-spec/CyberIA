@@ -52,16 +52,6 @@
       },
       {
         "category": "external",
-        "summary": "openSUSE Security Update OPENSUSE-SU-2026:21071-1 vom 2026-06-30",
-        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/TCVS7VINF35IX7BATDESOK5YJOTC6NWW/"
-      },
-      {
-        "category": "external",
-        "summary": "SUSE Security Update SUSE-SU-2026:22378-1 vom 2026-07-01",
-        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-July/027112.html"
-      },
-      {
-        "category": "external",
         "summary": "GitHub Security Advisory GHSA-36wm-hprc-mcf5 vom 2026-05-17",
         "url": "https://github.com/ImageMagick/ImageMagick/security/advisories/GHSA-36wm-hprc-mcf5"
       },
@@ -157,11 +147,6 @@
       },
       {
         "category": "external",
-        "summary": "openSUSE Security Update OPENSUSE-SU-2026:21207-1 vom 2026-07-03",
-        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/YCWLHHNSVG33KVAC5JS7DESCCEVOEIRP/"
-      },
-      {
-        "category": "external",
         "summary": "SUSE Security Update SUSE-SU-2026:2580-1 vom 2026-06-23",
         "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-June/026966.html"
       },
@@ -174,6 +159,21 @@
         "category": "external",
         "summary": "openSUSE Security Update OPENSUSE-SU-2026:11115-1 vom 2026-06-27",
         "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/IDMJWDSIIAL5DRGYDMBZ2JUPEQH7QCMJ/"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:21071-1 vom 2026-06-30",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/TCVS7VINF35IX7BATDESOK5YJOTC6NWW/"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:22378-1 vom 2026-07-01",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-July/027112.html"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:21207-1 vom 2026-07-03",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/YCWLHHNSVG33KVAC5JS7DESCCEVOEIRP/"
       },
       {
         "category": "external",
@@ -234,14 +234,29 @@
         "category": "external",
         "summary": "openSUSE Security Update OPENSUSE-SU-2026:12189-1 vom 2026-11-02",
         "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/XOVRBNKEE426VB25CPEA6YUEDUOKVVLX/"
+      },
+      {
+        "category": "external",
+        "summary": "Ubuntu Security Notice USN-9314-1 vom 2026-12-01",
+        "url": "https://ubuntu.com/security/notices/USN-9314-1"
+      },
+      {
+        "category": "external",
+        "summary": "Ubuntu Security Notice USN-9469-1 vom 2026-12-03",
+        "url": "https://ubuntu.com/security/notices/USN-9469-1"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-32961 vom 2026-12-04",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-32961.html"
       }
     ],
     "source_lang": "en-US",
     "title": "ImageMagick: Mehrere Schwachstellen",
     "tracking": {
-      "current_release_date": "2026-11-02T23:00:00.000+00:00",
+      "current_release_date": "2026-12-06T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-03T11:26:19.575+00:00",
+        "date": "2026-12-07T11:35:01.524+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -354,10 +369,25 @@
           "date": "2026-11-02T23:00:00.000+00:00",
           "number": "21",
           "summary": "Neue Updates von openSUSE aufgenommen"
+        },
+        {
+          "date": "2026-12-01T23:00:00.000+00:00",
+          "number": "22",
+          "summary": "Neue Updates von Ubuntu aufgenommen"
+        },
+        {
+          "date": "2026-12-03T23:00:00.000+00:00",
+          "number": "23",
+          "summary": "Neue Updates von Ubuntu aufgenommen"
+        },
+        {
+          "date": "2026-12-06T23:00:00.000+00:00",
+          "number": "24",
+          "summary": "Neue Updates von Oracle Linux aufgenommen"
         }
       ],
       "status": "final",
-      "version": "21"
+      "version": "24"
     }
   },
   "product_tree": {
@@ -450,6 +480,23 @@
         "branches": [
           {
             "category": "product_name",
+            "name": "Oracle Linux",
+            "product": {
+              "name": "Oracle Linux",
+              "product_id": "T056236",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:oracle:linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Oracle"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
             "name": "SUSE Linux",
             "product": {
               "name": "SUSE Linux",
@@ -473,6 +520,23 @@
         ],
         "category": "vendor",
         "name": "SUSE"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Ubuntu Linux",
+            "product": {
+              "name": "Ubuntu Linux",
+              "product_id": "T055947",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:canonical:ubuntu_linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Ubuntu"
       }
     ]
   },
@@ -481,9 +545,11 @@
       "cve": "CVE-2026-42326",
       "product_status": {
         "known_affected": [
+          "T056236",
           "2951",
           "T002207",
           "T054250",
+          "T055947",
           "T027843",
           "398363",
           "T054249"
@@ -496,9 +562,11 @@
       "cve": "CVE-2026-45031",
       "product_status": {
         "known_affected": [
+          "T056236",
           "2951",
           "T002207",
           "T054250",
+          "T055947",
           "T027843",
           "398363",
           "T054249"
@@ -511,9 +579,11 @@
       "cve": "CVE-2026-45358",
       "product_status": {
         "known_affected": [
+          "T056236",
           "2951",
           "T002207",
           "T054250",
+          "T055947",
           "T027843",
           "398363",
           "T054249"
@@ -526,9 +596,11 @@
       "cve": "CVE-2026-45359",
       "product_status": {
         "known_affected": [
+          "T056236",
           "2951",
           "T002207",
           "T054250",
+          "T055947",
           "T027843",
           "398363",
           "T054249"
@@ -541,9 +613,11 @@
       "cve": "CVE-2026-45624",
       "product_status": {
         "known_affected": [
+          "T056236",
           "2951",
           "T002207",
           "T054250",
+          "T055947",
           "T027843",
           "398363",
           "T054249"
@@ -556,9 +630,11 @@
       "cve": "CVE-2026-45664",
       "product_status": {
         "known_affected": [
+          "T056236",
           "2951",
           "T002207",
           "T054250",
+          "T055947",
           "T027843",
           "398363",
           "T054249"
@@ -571,9 +647,11 @@
       "cve": "CVE-2026-46520",
       "product_status": {
         "known_affected": [
+          "T056236",
           "2951",
           "T002207",
           "T054250",
+          "T055947",
           "T027843",
           "398363",
           "T054249"
@@ -586,9 +664,11 @@
       "cve": "CVE-2026-46521",
       "product_status": {
         "known_affected": [
+          "T056236",
           "2951",
           "T002207",
           "T054250",
+          "T055947",
           "T027843",
           "398363",
           "T054249"
@@ -601,9 +681,11 @@
       "cve": "CVE-2026-46522",
       "product_status": {
         "known_affected": [
+          "T056236",
           "2951",
           "T002207",
           "T054250",
+          "T055947",
           "T027843",
           "398363",
           "T054249"
@@ -616,9 +698,11 @@
       "cve": "CVE-2026-46523",
       "product_status": {
         "known_affected": [
+          "T056236",
           "2951",
           "T002207",
           "T054250",
+          "T055947",
           "T027843",
           "398363",
           "T054249"
@@ -631,9 +715,11 @@
       "cve": "CVE-2026-46557",
       "product_status": {
         "known_affected": [
+          "T056236",
           "2951",
           "T002207",
           "T054250",
+          "T055947",
           "T027843",
           "398363",
           "T054249"
@@ -646,9 +732,11 @@
       "cve": "CVE-2026-46559",
       "product_status": {
         "known_affected": [
+          "T056236",
           "2951",
           "T002207",
           "T054250",
+          "T055947",
           "T027843",
           "398363",
           "T054249"
@@ -661,9 +749,11 @@
       "cve": "CVE-2026-53466",
       "product_status": {
         "known_affected": [
+          "T056236",
           "2951",
           "T002207",
           "T054250",
+          "T055947",
           "T027843",
           "398363",
           "T054249"
@@ -676,9 +766,11 @@
       "cve": "CVE-2026-56363",
       "product_status": {
         "known_affected": [
+          "T056236",
           "2951",
           "T002207",
           "T054250",
+          "T055947",
           "T027843",
           "398363",
           "T054249"
@@ -691,9 +783,11 @@
       "cve": "CVE-2026-56369",
       "product_status": {
         "known_affected": [
+          "T056236",
           "2951",
           "T002207",
           "T054250",
+          "T055947",
           "T027843",
           "398363",
           "T054249"

@@ -204,14 +204,54 @@
         "category": "external",
         "summary": "Rocky Linux Security Advisory RLSA-2026:102286 vom 2026-11-24",
         "url": "https://errata.build.resf.org/RLSA-2026:102286"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2026:102399 vom 2026-11-25",
+        "url": "https://errata.build.resf.org/RLSA-2026:102399"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:102286 vom 2026-11-24",
+        "url": "https://access.redhat.com/errata/RHSA-2026:102286"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104794 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104794"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:109220 vom 2026-12-07",
+        "url": "https://access.redhat.com/errata/RHSA-2026:109220"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:109221 vom 2026-12-07",
+        "url": "https://access.redhat.com/errata/RHSA-2026:109221"
+      },
+      {
+        "category": "external",
+        "summary": "Debian Security Advisory DLA-4969 vom 2026-12-06",
+        "url": "https://lists.debian.org/debian-lts-announce/2026/12/msg00011.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:109204 vom 2026-12-07",
+        "url": "https://access.redhat.com/errata/RHSA-2026:109204"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:109222 vom 2026-12-07",
+        "url": "https://access.redhat.com/errata/RHSA-2026:109222"
       }
     ],
     "source_lang": "en-US",
     "title": "FreeRDP: Mehrere Schwachstellen",
     "tracking": {
-      "current_release_date": "2026-11-23T23:00:00.000+00:00",
+      "current_release_date": "2026-12-07T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-24T12:42:30.972+00:00",
+        "date": "2026-12-08T10:22:22.157+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -244,14 +284,56 @@
           "date": "2026-11-23T23:00:00.000+00:00",
           "number": "5",
           "summary": "Neue Updates von Red Hat und Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-11-24T23:00:00.000+00:00",
+          "number": "6",
+          "summary": "Neue Updates von Rocky Enterprise Software Foundation aufgenommen"
+        },
+        {
+          "date": "2026-11-25T23:00:00.000+00:00",
+          "number": "7",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-11-30T23:00:00.000+00:00",
+          "number": "8",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-06T23:00:00.000+00:00",
+          "number": "9",
+          "summary": "Neue Updates von Red Hat und Debian aufgenommen"
+        },
+        {
+          "date": "2026-12-07T23:00:00.000+00:00",
+          "number": "10",
+          "summary": "Neue Updates von Red Hat aufgenommen"
         }
       ],
       "status": "final",
-      "version": "5"
+      "version": "10"
     }
   },
   "product_tree": {
     "branches": [
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Debian Linux",
+            "product": {
+              "name": "Debian Linux",
+              "product_id": "2951",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:debian:debian_linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Debian"
+      },
       {
         "branches": [
           {
@@ -359,6 +441,7 @@
       "product_status": {
         "known_affected": [
           "T056236",
+          "2951",
           "T054581",
           "T061425",
           "67646",
@@ -373,6 +456,7 @@
       "product_status": {
         "known_affected": [
           "T056236",
+          "2951",
           "T054581",
           "T061425",
           "67646",
@@ -387,6 +471,7 @@
       "product_status": {
         "known_affected": [
           "T056236",
+          "2951",
           "T054581",
           "T061425",
           "67646",
@@ -401,6 +486,7 @@
       "product_status": {
         "known_affected": [
           "T056236",
+          "2951",
           "T054581",
           "T061425",
           "67646",
@@ -415,6 +501,7 @@
       "product_status": {
         "known_affected": [
           "T056236",
+          "2951",
           "T054581",
           "T061425",
           "67646",
@@ -429,6 +516,7 @@
       "product_status": {
         "known_affected": [
           "T056236",
+          "2951",
           "T054581",
           "T061425",
           "67646",
@@ -443,6 +531,7 @@
       "product_status": {
         "known_affected": [
           "T056236",
+          "2951",
           "T054581",
           "T061425",
           "67646",
@@ -457,6 +546,7 @@
       "product_status": {
         "known_affected": [
           "T056236",
+          "2951",
           "T054581",
           "T061425",
           "67646",
@@ -471,6 +561,7 @@
       "product_status": {
         "known_affected": [
           "T056236",
+          "2951",
           "T054581",
           "T061425",
           "67646",
@@ -485,6 +576,7 @@
       "product_status": {
         "known_affected": [
           "T056236",
+          "2951",
           "T054581",
           "T061425",
           "67646",
@@ -499,6 +591,7 @@
       "product_status": {
         "known_affected": [
           "T056236",
+          "2951",
           "T054581",
           "T061425",
           "67646",
@@ -513,6 +606,7 @@
       "product_status": {
         "known_affected": [
           "T056236",
+          "2951",
           "T054581",
           "T061425",
           "67646",
@@ -527,6 +621,7 @@
       "product_status": {
         "known_affected": [
           "T056236",
+          "2951",
           "T054581",
           "T061425",
           "67646",
@@ -541,6 +636,7 @@
       "product_status": {
         "known_affected": [
           "T056236",
+          "2951",
           "T054581",
           "T061425",
           "67646",
@@ -555,6 +651,7 @@
       "product_status": {
         "known_affected": [
           "T056236",
+          "2951",
           "T054581",
           "T061425",
           "67646",
@@ -569,6 +666,7 @@
       "product_status": {
         "known_affected": [
           "T056236",
+          "2951",
           "T054581",
           "T061425",
           "67646",
@@ -583,6 +681,7 @@
       "product_status": {
         "known_affected": [
           "T056236",
+          "2951",
           "T054581",
           "T061425",
           "67646",
@@ -597,6 +696,7 @@
       "product_status": {
         "known_affected": [
           "T056236",
+          "2951",
           "T054581",
           "T061425",
           "67646",
@@ -611,6 +711,7 @@
       "product_status": {
         "known_affected": [
           "T056236",
+          "2951",
           "T054581",
           "T061425",
           "67646",
@@ -625,6 +726,7 @@
       "product_status": {
         "known_affected": [
           "T056236",
+          "2951",
           "T054581",
           "T061425",
           "67646",
@@ -639,6 +741,7 @@
       "product_status": {
         "known_affected": [
           "T056236",
+          "2951",
           "T054581",
           "T061425",
           "67646",
@@ -653,6 +756,7 @@
       "product_status": {
         "known_affected": [
           "T056236",
+          "2951",
           "T054581",
           "T061425",
           "67646",
@@ -667,6 +771,7 @@
       "product_status": {
         "known_affected": [
           "T056236",
+          "2951",
           "T054581",
           "T061425",
           "67646",

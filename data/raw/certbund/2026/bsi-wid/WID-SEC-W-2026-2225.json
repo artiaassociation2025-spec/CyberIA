@@ -269,17 +269,37 @@
         "category": "external",
         "summary": "Oracle Linux Security Advisory ELSA-2026-64771 vom 2026-10-15",
         "url": "https://linux.oracle.com/errata/ELSA-2026-64771-0.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:105698 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:105698"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:105342 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:105342"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2026:105341 vom 2026-12-03",
+        "url": "https://errata.build.resf.org/RLSA-2026:105341"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-105341 vom 2026-12-04",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-105341.html"
       }
     ],
     "source_lang": "en-US",
     "title": "Red Hat Enterprise Linux (389-ds-base): Mehrere Schwachstellen ermöglichen Codeausführung und DoS",
     "tracking": {
-      "current_release_date": "2026-10-14T22:00:00.000+00:00",
+      "current_release_date": "2026-12-03T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-10-15T13:11:25.771+00:00",
+        "date": "2026-12-04T10:19:04.330+00:00",
         "engine": {
           "name": "BSI-WID",
-          "version": "1.6.0"
+          "version": "1.7.0"
         }
       },
       "id": "WID-SEC-W-2026-2225",
@@ -379,10 +399,20 @@
           "date": "2026-10-14T22:00:00.000+00:00",
           "number": "19",
           "summary": "Neue Updates von Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-11-30T23:00:00.000+00:00",
+          "number": "20",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-03T23:00:00.000+00:00",
+          "number": "21",
+          "summary": "Neue Updates von Rocky Enterprise Software Foundation und Oracle Linux aufgenommen"
         }
       ],
       "status": "final",
-      "version": "19"
+      "version": "21"
     }
   },
   "product_tree": {

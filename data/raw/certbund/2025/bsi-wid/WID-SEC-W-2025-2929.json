@@ -2284,14 +2284,39 @@
         "category": "external",
         "summary": "Ubuntu Security Notice USN-9173-3 vom 2026-11-24",
         "url": "https://ubuntu.com/security/notices/USN-9173-3"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-105696 vom 2026-12-02",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-105696.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-105695 vom 2026-12-02",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-105695.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-500716 vom 2026-12-07",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-500716.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-500718 vom 2026-12-07",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-500718.html"
+      },
+      {
+        "category": "external",
+        "summary": "Ubuntu Security Notice USN-9769-1 vom 2026-12-10",
+        "url": "https://ubuntu.com/security/notices/USN-9769-1"
       }
     ],
     "source_lang": "en-US",
     "title": "Linux Kernel: Mehrere Schwachstellen",
     "tracking": {
-      "current_release_date": "2026-11-23T23:00:00.000+00:00",
+      "current_release_date": "2026-12-10T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-24T12:17:01.157+00:00",
+        "date": "2026-12-11T10:52:56.808+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -2824,10 +2849,35 @@
           "date": "2026-11-23T23:00:00.000+00:00",
           "number": "105",
           "summary": "Neue Updates von Ubuntu aufgenommen"
+        },
+        {
+          "date": "2026-12-01T23:00:00.000+00:00",
+          "number": "106",
+          "summary": "Neue Updates von Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-12-02T23:00:00.000+00:00",
+          "number": "107",
+          "summary": "Neue Updates von Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-12-06T23:00:00.000+00:00",
+          "number": "108",
+          "summary": "Neue Updates von Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-12-07T23:00:00.000+00:00",
+          "number": "109",
+          "summary": "Neue Updates von Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-12-10T23:00:00.000+00:00",
+          "number": "110",
+          "summary": "Neue Updates von Ubuntu aufgenommen"
         }
       ],
       "status": "final",
-      "version": "105"
+      "version": "110"
     }
   },
   "product_tree": {

@@ -104,14 +104,34 @@
         "category": "external",
         "summary": "openSUSE Security Update OPENSUSE-SU-2026:22382-1 vom 2026-11-21",
         "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/4RA3XXNCCRBSZ2O6WMXUD6VDKHA5H6EA/"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24888-1 vom 2026-11-25",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/030942.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24943-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/030976.html"
+      },
+      {
+        "category": "external",
+        "summary": "IBM Security Bulletin 7297512 vom 2026-11-27",
+        "url": "https://www.ibm.com/support/pages/node/7297512"
+      },
+      {
+        "category": "external",
+        "summary": "IBM Security Bulletin 7299258 vom 2026-12-04",
+        "url": "https://www.ibm.com/support/pages/node/7299258"
       }
     ],
     "source_lang": "en-US",
     "title": "Bouncy Castle: Mehrere Schwachstellen",
     "tracking": {
-      "current_release_date": "2026-11-22T23:00:00.000+00:00",
+      "current_release_date": "2026-12-03T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-23T10:01:05.252+00:00",
+        "date": "2026-12-04T10:20:21.729+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -154,10 +174,25 @@
           "date": "2026-11-22T23:00:00.000+00:00",
           "number": "7",
           "summary": "Neue Updates von openSUSE aufgenommen"
+        },
+        {
+          "date": "2026-11-25T23:00:00.000+00:00",
+          "number": "8",
+          "summary": "Neue Updates von SUSE aufgenommen"
+        },
+        {
+          "date": "2026-11-29T23:00:00.000+00:00",
+          "number": "9",
+          "summary": "Neue Updates von IBM aufgenommen"
+        },
+        {
+          "date": "2026-12-03T23:00:00.000+00:00",
+          "number": "10",
+          "summary": "Neue Updates von IBM aufgenommen"
         }
       ],
       "status": "final",
-      "version": "7"
+      "version": "10"
     }
   },
   "product_tree": {
@@ -207,6 +242,17 @@
             ],
             "category": "product_name",
             "name": "App Connect Enterprise"
+          },
+          {
+            "category": "product_name",
+            "name": "IBM InfoSphere Information Server",
+            "product": {
+              "name": "IBM InfoSphere Information Server",
+              "product_id": "T035705",
+              "product_identification_helper": {
+                "cpe": "cpe:/a:ibm:infosphere_information_server:-"
+              }
+            }
           },
           {
             "branches": [
@@ -430,6 +476,7 @@
       "product_status": {
         "known_affected": [
           "T062646",
+          "T035705",
           "T029071",
           "T055946",
           "T054646",
@@ -453,6 +500,7 @@
       "product_status": {
         "known_affected": [
           "T062646",
+          "T035705",
           "T029071",
           "T055946",
           "T054646",
@@ -476,6 +524,7 @@
       "product_status": {
         "known_affected": [
           "T062646",
+          "T035705",
           "T029071",
           "T055946",
           "T054646",
@@ -499,6 +548,7 @@
       "product_status": {
         "known_affected": [
           "T062646",
+          "T035705",
           "T029071",
           "T055946",
           "T054646",
@@ -522,6 +572,7 @@
       "product_status": {
         "known_affected": [
           "T062646",
+          "T035705",
           "T029071",
           "T055946",
           "T054646",
@@ -545,6 +596,7 @@
       "product_status": {
         "known_affected": [
           "T062646",
+          "T035705",
           "T029071",
           "T055946",
           "T054646",
@@ -568,6 +620,7 @@
       "product_status": {
         "known_affected": [
           "T062646",
+          "T035705",
           "T029071",
           "T055946",
           "T054646",
@@ -591,6 +644,7 @@
       "product_status": {
         "known_affected": [
           "T062646",
+          "T035705",
           "T029071",
           "T055946",
           "T054646",
@@ -614,6 +668,7 @@
       "product_status": {
         "known_affected": [
           "T062646",
+          "T035705",
           "T029071",
           "T055946",
           "T054646",
@@ -637,6 +692,7 @@
       "product_status": {
         "known_affected": [
           "T062646",
+          "T035705",
           "T029071",
           "T055946",
           "T054646",
@@ -660,6 +716,7 @@
       "product_status": {
         "known_affected": [
           "T062646",
+          "T035705",
           "T029071",
           "T055946",
           "T054646",
@@ -683,6 +740,7 @@
       "product_status": {
         "known_affected": [
           "T062646",
+          "T035705",
           "T029071",
           "T055946",
           "T054646",
@@ -706,6 +764,7 @@
       "product_status": {
         "known_affected": [
           "T062646",
+          "T035705",
           "T029071",
           "T055946",
           "T054646",
@@ -729,6 +788,7 @@
       "product_status": {
         "known_affected": [
           "T062646",
+          "T035705",
           "T029071",
           "T055946",
           "T054646",
@@ -752,6 +812,7 @@
       "product_status": {
         "known_affected": [
           "T062646",
+          "T035705",
           "T029071",
           "T055946",
           "T054646",
@@ -775,6 +836,7 @@
       "product_status": {
         "known_affected": [
           "T062646",
+          "T035705",
           "T029071",
           "T055946",
           "T054646",
@@ -798,6 +860,7 @@
       "product_status": {
         "known_affected": [
           "T062646",
+          "T035705",
           "T029071",
           "T055946",
           "T054646",
@@ -821,6 +884,7 @@
       "product_status": {
         "known_affected": [
           "T062646",
+          "T035705",
           "T029071",
           "T055946",
           "T054646",
@@ -844,6 +908,7 @@
       "product_status": {
         "known_affected": [
           "T062646",
+          "T035705",
           "T029071",
           "T055946",
           "T054646",
@@ -867,6 +932,7 @@
       "product_status": {
         "known_affected": [
           "T062646",
+          "T035705",
           "T029071",
           "T055946",
           "T054646",
@@ -890,6 +956,7 @@
       "product_status": {
         "known_affected": [
           "T062646",
+          "T035705",
           "T029071",
           "T055946",
           "T054646",
@@ -913,6 +980,7 @@
       "product_status": {
         "known_affected": [
           "T062646",
+          "T035705",
           "T029071",
           "T055946",
           "T054646",

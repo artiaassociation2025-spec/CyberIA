@@ -124,14 +124,74 @@
         "category": "external",
         "summary": "Red Hat Security Advisory RHSA-2026:102287 vom 2026-11-23",
         "url": "https://access.redhat.com/errata/RHSA-2026:102287"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:103496 vom 2026-11-25",
+        "url": "https://access.redhat.com/errata/RHSA-2026:103496"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:103384 vom 2026-11-26",
+        "url": "https://access.redhat.com/errata/RHSA-2026:103384"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2026:103384 vom 2026-11-26",
+        "url": "https://errata.build.resf.org/RLSA-2026:103384"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:103498 vom 2026-11-26",
+        "url": "https://access.redhat.com/errata/RHSA-2026:103498"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:103497 vom 2026-11-25",
+        "url": "https://access.redhat.com/errata/RHSA-2026:103497"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-103498 vom 2026-11-26",
+        "url": "https://oss.oracle.com/pipermail/el-errata/2026-November/023272.html"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2026:103498 vom 2026-11-26",
+        "url": "https://errata.build.resf.org/RLSA-2026:103498"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-103384 vom 2026-11-26",
+        "url": "https://oss.oracle.com/pipermail/el-errata/2026-November/023297.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:105783 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:105783"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:109240 vom 2026-12-07",
+        "url": "https://access.redhat.com/errata/RHSA-2026:109240"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:22548-1 vom 2026-12-06",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/3HOMPYXESG7STOXPCEJMA5S76D76B2BX/"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:22719-1 vom 2026-12-10",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/7D4VT2P3NHTUDE5LQ6ZTUAMSQDVCIA5T/"
       }
     ],
     "source_lang": "en-US",
     "title": "Grafana: Mehrere Schwachstellen",
     "tracking": {
-      "current_release_date": "2026-11-23T23:00:00.000+00:00",
+      "current_release_date": "2026-12-10T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-24T11:37:06.963+00:00",
+        "date": "2026-12-11T10:45:19.105+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -159,10 +219,40 @@
           "date": "2026-11-23T23:00:00.000+00:00",
           "number": "4",
           "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-11-24T23:00:00.000+00:00",
+          "number": "5",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-11-25T23:00:00.000+00:00",
+          "number": "6",
+          "summary": "Neue Updates von Red Hat und Rocky Enterprise Software Foundation aufgenommen"
+        },
+        {
+          "date": "2026-11-26T23:00:00.000+00:00",
+          "number": "7",
+          "summary": "Neue Updates von Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-11-30T23:00:00.000+00:00",
+          "number": "8",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-06T23:00:00.000+00:00",
+          "number": "9",
+          "summary": "Neue Updates von Red Hat und openSUSE aufgenommen"
+        },
+        {
+          "date": "2026-12-10T23:00:00.000+00:00",
+          "number": "10",
+          "summary": "Neue Updates von openSUSE aufgenommen"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "10"
     }
   },
   "product_tree": {
@@ -188,6 +278,40 @@
         "branches": [
           {
             "category": "product_name",
+            "name": "Oracle Linux",
+            "product": {
+              "name": "Oracle Linux",
+              "product_id": "T056236",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:oracle:linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Oracle"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "RESF Rocky Linux",
+            "product": {
+              "name": "RESF Rocky Linux",
+              "product_id": "T054581",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:resf:rocky_linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "RESF"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
             "name": "Red Hat Enterprise Linux",
             "product": {
               "name": "Red Hat Enterprise Linux",
@@ -200,6 +324,23 @@
         ],
         "category": "vendor",
         "name": "Red Hat"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "SUSE openSUSE",
+            "product": {
+              "name": "SUSE openSUSE",
+              "product_id": "T055946",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:suse:opensuse:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "SUSE"
       }
     ]
   },
@@ -208,7 +349,10 @@
       "cve": "CVE-2026-102589",
       "product_status": {
         "known_affected": [
+          "T056236",
+          "T054581",
           "67646",
+          "T055946",
           "T063115"
         ]
       },
@@ -219,7 +363,10 @@
       "cve": "CVE-2026-106472",
       "product_status": {
         "known_affected": [
+          "T056236",
+          "T054581",
           "67646",
+          "T055946",
           "T063115"
         ]
       },
@@ -230,7 +377,10 @@
       "cve": "CVE-2026-106475",
       "product_status": {
         "known_affected": [
+          "T056236",
+          "T054581",
           "67646",
+          "T055946",
           "T063115"
         ]
       },
@@ -241,7 +391,10 @@
       "cve": "CVE-2026-107365",
       "product_status": {
         "known_affected": [
+          "T056236",
+          "T054581",
           "67646",
+          "T055946",
           "T063115"
         ]
       },
@@ -252,7 +405,10 @@
       "cve": "CVE-2026-107509",
       "product_status": {
         "known_affected": [
+          "T056236",
+          "T054581",
           "67646",
+          "T055946",
           "T063115"
         ]
       },
@@ -263,7 +419,10 @@
       "cve": "CVE-2026-110289",
       "product_status": {
         "known_affected": [
+          "T056236",
+          "T054581",
           "67646",
+          "T055946",
           "T063115"
         ]
       },
@@ -274,7 +433,10 @@
       "cve": "CVE-2026-110992",
       "product_status": {
         "known_affected": [
+          "T056236",
+          "T054581",
           "67646",
+          "T055946",
           "T063115"
         ]
       },
@@ -285,7 +447,10 @@
       "cve": "CVE-2026-111000",
       "product_status": {
         "known_affected": [
+          "T056236",
+          "T054581",
           "67646",
+          "T055946",
           "T063115"
         ]
       },
@@ -296,7 +461,10 @@
       "cve": "CVE-2026-111024",
       "product_status": {
         "known_affected": [
+          "T056236",
+          "T054581",
           "67646",
+          "T055946",
           "T063115"
         ]
       },
@@ -307,7 +475,10 @@
       "cve": "CVE-2026-13721",
       "product_status": {
         "known_affected": [
+          "T056236",
+          "T054581",
           "67646",
+          "T055946",
           "T063115"
         ]
       },
@@ -318,7 +489,10 @@
       "cve": "CVE-2026-14242",
       "product_status": {
         "known_affected": [
+          "T056236",
+          "T054581",
           "67646",
+          "T055946",
           "T063115"
         ]
       },
@@ -329,7 +503,10 @@
       "cve": "CVE-2026-81843",
       "product_status": {
         "known_affected": [
+          "T056236",
+          "T054581",
           "67646",
+          "T055946",
           "T063115"
         ]
       },
@@ -340,7 +517,10 @@
       "cve": "CVE-2026-82014",
       "product_status": {
         "known_affected": [
+          "T056236",
+          "T054581",
           "67646",
+          "T055946",
           "T063115"
         ]
       },

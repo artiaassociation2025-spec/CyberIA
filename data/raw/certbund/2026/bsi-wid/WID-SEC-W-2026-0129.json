@@ -2574,14 +2574,24 @@
         "category": "external",
         "summary": "Red Hat Security Advisory RHSA-2026:102902 vom 2026-11-24",
         "url": "https://access.redhat.com/errata/RHSA-2026:102902"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:103509 vom 2026-12-03",
+        "url": "https://access.redhat.com/errata/RHSA-2026:103509"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:112760 vom 2026-12-10",
+        "url": "https://access.redhat.com/errata/RHSA-2026:112760"
       }
     ],
     "source_lang": "en-US",
     "title": "Golang Go: Mehrere Schwachstellen",
     "tracking": {
-      "current_release_date": "2026-11-23T23:00:00.000+00:00",
+      "current_release_date": "2026-12-10T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-24T12:16:49.850+00:00",
+        "date": "2026-12-11T10:52:38.705+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -3249,10 +3259,20 @@
           "date": "2026-11-23T23:00:00.000+00:00",
           "number": "132",
           "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-02T23:00:00.000+00:00",
+          "number": "133",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-10T23:00:00.000+00:00",
+          "number": "134",
+          "summary": "Neue Updates von Red Hat aufgenommen"
         }
       ],
       "status": "final",
-      "version": "132"
+      "version": "134"
     }
   },
   "product_tree": {

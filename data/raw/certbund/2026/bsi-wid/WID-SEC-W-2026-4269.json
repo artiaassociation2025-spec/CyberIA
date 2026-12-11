@@ -74,14 +74,59 @@
         "category": "external",
         "summary": "openSUSE Security Update OPENSUSE-SU-2026:22346-1 vom 2026-11-18",
         "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/KK7OGJFTTCNGK4C3JAQUYEDCQCP7SRSW/"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24872-1 vom 2026-11-25",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/030955.html"
+      },
+      {
+        "category": "external",
+        "summary": "Amazon Linux Security Advisory ALAS2-2026-4181 vom 2026-12-04",
+        "url": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4181.html"
+      },
+      {
+        "category": "external",
+        "summary": "Debian Security Advisory DSA-6693 vom 2026-12-08",
+        "url": "https://security-tracker.debian.org/tracker/DSA-6693-1"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:110775 vom 2026-12-09",
+        "url": "https://access.redhat.com/errata/RHSA-2026:110775"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:5700-1 vom 2026-12-10",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031367.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:5702-1 vom 2026-12-10",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031366.html"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2026:110819 vom 2026-12-10",
+        "url": "https://errata.build.resf.org/RLSA-2026:110819"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2026:110775 vom 2026-12-10",
+        "url": "https://errata.build.resf.org/RLSA-2026:110775"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2026:110773 vom 2026-12-10",
+        "url": "https://errata.build.resf.org/RLSA-2026:110773"
       }
     ],
     "source_lang": "en-US",
     "title": "GNU libc: Schwachstelle ermöglicht Denial of Service und Codeausführung",
     "tracking": {
-      "current_release_date": "2026-11-18T23:00:00.000+00:00",
+      "current_release_date": "2026-12-10T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-19T09:22:10.418+00:00",
+        "date": "2026-12-11T10:44:59.974+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -109,14 +154,73 @@
           "date": "2026-11-18T23:00:00.000+00:00",
           "number": "4",
           "summary": "Neue Updates von SUSE und openSUSE aufgenommen"
+        },
+        {
+          "date": "2026-11-25T23:00:00.000+00:00",
+          "number": "5",
+          "summary": "Neue Updates von SUSE aufgenommen"
+        },
+        {
+          "date": "2026-12-06T23:00:00.000+00:00",
+          "number": "6",
+          "summary": "Neue Updates von Amazon aufgenommen"
+        },
+        {
+          "date": "2026-12-08T23:00:00.000+00:00",
+          "number": "7",
+          "summary": "Neue Updates von European Union Vulnerability Database, Debian und Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-09T23:00:00.000+00:00",
+          "number": "8",
+          "summary": "Neue Updates von SUSE aufgenommen"
+        },
+        {
+          "date": "2026-12-10T23:00:00.000+00:00",
+          "number": "9",
+          "summary": "Neue Updates von Rocky Enterprise Software Foundation aufgenommen"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "9"
     }
   },
   "product_tree": {
     "branches": [
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Amazon Linux 2",
+            "product": {
+              "name": "Amazon Linux 2",
+              "product_id": "398363",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:amazon:linux_2:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Amazon"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Debian Linux",
+            "product": {
+              "name": "Debian Linux",
+              "product_id": "2951",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:debian:debian_linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Debian"
+      },
       {
         "branches": [
           {
@@ -133,6 +237,23 @@
         ],
         "category": "vendor",
         "name": "Open Source"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "RESF Rocky Linux",
+            "product": {
+              "name": "RESF Rocky Linux",
+              "product_id": "T054581",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:resf:rocky_linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "RESF"
       },
       {
         "branches": [
@@ -203,9 +324,12 @@
       "cve": "CVE-2026-84243",
       "product_status": {
         "known_affected": [
+          "2951",
+          "T054581",
           "67646",
           "T055947",
           "T055946",
+          "398363",
           "T054646",
           "T062304"
         ]

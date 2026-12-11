@@ -139,14 +139,29 @@
         "category": "external",
         "summary": "IBM Security Bulletin 7297062 vom 2026-11-17",
         "url": "https://www.ibm.com/support/pages/node/7297062"
+      },
+      {
+        "category": "external",
+        "summary": "IBM Security Bulletin 7298356 vom 2026-11-26",
+        "url": "https://www.ibm.com/support/pages/node/7298356"
+      },
+      {
+        "category": "external",
+        "summary": "IBM Security Bulletin 7298802 vom 2026-12-01",
+        "url": "https://www.ibm.com/support/pages/node/7298802"
+      },
+      {
+        "category": "external",
+        "summary": "IBM Security Bulletin 7293313 vom 2026-12-02",
+        "url": "https://www.ibm.com/support/pages/node/7293313"
       }
     ],
     "source_lang": "en-US",
     "title": "IBM Java SDK: Schwachstelle ermöglicht Denial of Service",
     "tracking": {
-      "current_release_date": "2026-11-16T23:00:00.000+00:00",
+      "current_release_date": "2026-12-02T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-17T11:07:20.229+00:00",
+        "date": "2026-12-03T11:53:18.193+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -229,10 +244,25 @@
           "date": "2026-11-16T23:00:00.000+00:00",
           "number": "15",
           "summary": "Neue Updates von IBM aufgenommen"
+        },
+        {
+          "date": "2026-11-26T23:00:00.000+00:00",
+          "number": "16",
+          "summary": "Neue Updates von IBM aufgenommen"
+        },
+        {
+          "date": "2026-11-30T23:00:00.000+00:00",
+          "number": "17",
+          "summary": "Neue Updates von IBM aufgenommen"
+        },
+        {
+          "date": "2026-12-02T23:00:00.000+00:00",
+          "number": "18",
+          "summary": "Neue Updates von IBM aufgenommen"
         }
       ],
       "status": "final",
-      "version": "15"
+      "version": "18"
     }
   },
   "product_tree": {
@@ -335,6 +365,17 @@
           },
           {
             "category": "product_name",
+            "name": "IBM MQ",
+            "product": {
+              "name": "IBM MQ",
+              "product_id": "T062134",
+              "product_identification_helper": {
+                "cpe": "cpe:/a:ibm:mq:-"
+              }
+            }
+          },
+          {
+            "category": "product_name",
             "name": "IBM Planning Analytics",
             "product": {
               "name": "IBM Planning Analytics",
@@ -343,6 +384,45 @@
                 "cpe": "cpe:/a:ibm:planning_analytics:-"
               }
             }
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "V10.3.1050.0-V10.3.1065.0",
+                "product": {
+                  "name": "IBM Power Hardware Management Console V10.3.1050.0-V10.3.1065.0",
+                  "product_id": "T064161",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:ibm:hardware_management_console:v10.3.1050.0_-_v10.3.1065.0"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "V11.1.1110.0-V11.1.1112.3",
+                "product": {
+                  "name": "IBM Power Hardware Management Console V11.1.1110.0-V11.1.1112.3",
+                  "product_id": "T064162",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:ibm:hardware_management_console:v11.1.1110.0_-_v11.1.1112.3"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "V11.2.1120.0-V11.2.1120.1",
+                "product": {
+                  "name": "IBM Power Hardware Management Console V11.2.1120.0-V11.2.1120.1",
+                  "product_id": "T064163",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:ibm:hardware_management_console:v11.2.1120.0_-_v11.2.1120.1"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "Power Hardware Management Console"
           },
           {
             "category": "product_name",
@@ -354,6 +434,23 @@
                 "cpe": "cpe:/a:ibm:rational_business_developer:-"
               }
             }
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "Modeler",
+                "product": {
+                  "name": "IBM SPSS Modeler",
+                  "product_id": "T018587",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:ibm:spss:modeler"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "SPSS"
           },
           {
             "branches": [
@@ -621,29 +718,34 @@
       "product_status": {
         "known_affected": [
           "T060239",
-          "5175",
           "T058936",
           "67646",
           "T058938",
           "T058937",
           "T053688",
-          "T054646",
           "703851",
+          "T046932",
+          "T018587",
+          "T064163",
+          "T048917",
+          "T059162",
+          "T064162",
+          "T064161",
+          "T048255",
+          "T060242",
+          "T025611",
+          "T062985",
+          "T060240",
+          "5175",
+          "T054646",
           "T058688",
           "T058941",
           "T058687",
           "T058940",
-          "T046932",
-          "T048917",
-          "T059162",
           "953C9865-EC29-4069-BCE6-FA2E36897599",
-          "T048255",
-          "T060242",
           "T058939",
           "T004181",
-          "T025611",
-          "T062985",
-          "T060240"
+          "T062134"
         ]
       },
       "release_date": "2026-08-26T22:00:00.000+00:00",

@@ -54,14 +54,84 @@
         "category": "external",
         "summary": "IBM Security Bulletin 7297667 vom 2026-11-22",
         "url": "https://www.ibm.com/support/pages/node/7297667"
+      },
+      {
+        "category": "external",
+        "summary": "Amazon Linux Security Advisory ALAS2-2026-4148 vom 2026-11-27",
+        "url": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4148.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104656 vom 2026-11-30",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104656"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104890 vom 2026-11-30",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104890"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:105277 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:105277"
+      },
+      {
+        "category": "external",
+        "summary": "IBM Security Bulletin 7298805 vom 2026-12-01",
+        "url": "https://www.ibm.com/support/pages/node/7298805"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:106676 vom 2026-12-02",
+        "url": "https://access.redhat.com/errata/RHSA-2026:106676"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:106144 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:106144"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:107009 vom 2026-12-02",
+        "url": "https://access.redhat.com/errata/RHSA-2026:107009"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:106999 vom 2026-12-02",
+        "url": "https://access.redhat.com/errata/RHSA-2026:106999"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:108012 vom 2026-12-03",
+        "url": "https://access.redhat.com/errata/RHSA-2026:108012"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:109542 vom 2026-12-07",
+        "url": "https://access.redhat.com/errata/RHSA-2026:109542"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:109544 vom 2026-12-07",
+        "url": "https://access.redhat.com/errata/RHSA-2026:109544"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:111644 vom 2026-12-09",
+        "url": "https://access.redhat.com/errata/RHSA-2026:111644"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:113131 vom 2026-12-10",
+        "url": "https://access.redhat.com/errata/RHSA-2026:113131"
       }
     ],
     "source_lang": "en-US",
     "title": "IBM Concert: Mehrere Schwachstellen",
     "tracking": {
-      "current_release_date": "2026-11-22T23:00:00.000+00:00",
+      "current_release_date": "2026-12-10T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-23T12:27:05.341+00:00",
+        "date": "2026-12-11T10:45:31.639+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -74,14 +144,71 @@
           "date": "2026-11-22T23:00:00.000+00:00",
           "number": "1",
           "summary": "Initiale Fassung"
+        },
+        {
+          "date": "2026-11-29T23:00:00.000+00:00",
+          "number": "2",
+          "summary": "Neue Updates von Amazon und Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-11-30T23:00:00.000+00:00",
+          "number": "3",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-01T23:00:00.000+00:00",
+          "number": "4",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-02T23:00:00.000+00:00",
+          "number": "5",
+          "summary": "Neue Updates von European Union Vulnerability Database und Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-03T23:00:00.000+00:00",
+          "number": "6",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-07T23:00:00.000+00:00",
+          "number": "7",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-09T23:00:00.000+00:00",
+          "number": "8",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-10T23:00:00.000+00:00",
+          "number": "9",
+          "summary": "Neue Updates von Red Hat aufgenommen"
         }
       ],
       "status": "final",
-      "version": "1"
+      "version": "9"
     }
   },
   "product_tree": {
     "branches": [
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Amazon Linux 2",
+            "product": {
+              "name": "Amazon Linux 2",
+              "product_id": "398363",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:amazon:linux_2:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Amazon"
+      },
       {
         "branches": [
           {
@@ -127,10 +254,44 @@
             ],
             "category": "product_name",
             "name": "Concert"
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "Collaboration and Deployment Services",
+                "product": {
+                  "name": "IBM SPSS Collaboration and Deployment Services",
+                  "product_id": "T037766",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:ibm:spss:collaboration_and_deployment_services"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "SPSS"
           }
         ],
         "category": "vendor",
         "name": "IBM"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Red Hat Enterprise Linux",
+            "product": {
+              "name": "Red Hat Enterprise Linux",
+              "product_id": "67646",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:redhat:enterprise_linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Red Hat"
       }
     ]
   },
@@ -140,7 +301,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -151,7 +315,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -162,7 +329,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -173,7 +343,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -184,7 +357,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -195,7 +371,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -206,7 +385,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -217,7 +399,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -228,7 +413,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -239,7 +427,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -250,7 +441,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -261,7 +455,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -272,7 +469,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -283,7 +483,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -294,7 +497,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -305,7 +511,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -316,7 +525,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -327,7 +539,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -338,7 +553,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -349,7 +567,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -360,7 +581,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -371,7 +595,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -382,7 +609,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -393,7 +623,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -404,7 +637,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -415,7 +651,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -426,7 +665,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -437,7 +679,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -448,7 +693,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -459,7 +707,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -470,7 +721,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -481,7 +735,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -492,7 +749,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -503,7 +763,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -514,7 +777,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -525,7 +791,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -536,7 +805,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -547,7 +819,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -558,7 +833,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -569,7 +847,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -580,7 +861,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -591,7 +875,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -602,7 +889,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -613,7 +903,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -624,7 +917,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -635,7 +931,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -646,7 +945,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -657,7 +959,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -668,7 +973,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -679,7 +987,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -690,7 +1001,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -701,7 +1015,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -712,7 +1029,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -723,7 +1043,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -734,7 +1057,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -745,7 +1071,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -756,7 +1085,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -767,7 +1099,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -778,7 +1113,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -789,7 +1127,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -800,7 +1141,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",
@@ -811,7 +1155,10 @@
       "product_status": {
         "known_affected": [
           "T063703",
-          "T063704"
+          "67646",
+          "T063704",
+          "398363",
+          "T037766"
         ]
       },
       "release_date": "2026-11-22T23:00:00.000+00:00",

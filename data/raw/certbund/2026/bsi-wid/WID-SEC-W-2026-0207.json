@@ -52,11 +52,6 @@
       },
       {
         "category": "external",
-        "summary": "Red Hat Security Advisory RHSA-2026:33154 vom 2026-06-29",
-        "url": "https://access.redhat.com/errata/RHSA-2026:33154"
-      },
-      {
-        "category": "external",
         "summary": "RedHat Security Advisory vom 2026-01-25",
         "url": "https://access.redhat.com/errata/RHSA-2026:1086"
       },
@@ -802,11 +797,6 @@
       },
       {
         "category": "external",
-        "summary": "Red Hat Security Advisory RHSA-2026:34527 vom 2026-07-02",
-        "url": "https://access.redhat.com/errata/RHSA-2026:34527"
-      },
-      {
-        "category": "external",
         "summary": "Red Hat Security Advisory RHSA-2026:17457 vom 2026-05-14",
         "url": "https://access.redhat.com/errata/RHSA-2026:17457"
       },
@@ -839,6 +829,16 @@
         "category": "external",
         "summary": "Oracle Linux Security Advisory ELSA-2026-28158 vom 2026-06-26",
         "url": "http://linux.oracle.com/errata/ELSA-2026-28158.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:33154 vom 2026-06-29",
+        "url": "https://access.redhat.com/errata/RHSA-2026:33154"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:34527 vom 2026-07-02",
+        "url": "https://access.redhat.com/errata/RHSA-2026:34527"
       },
       {
         "category": "external",
@@ -964,14 +964,24 @@
         "category": "external",
         "summary": "Red Hat Security Advisory RHSA-2026:90889 vom 2026-10-28",
         "url": "https://access.redhat.com/errata/RHSA-2026:90889"
+      },
+      {
+        "category": "external",
+        "summary": "IBM Security Bulletin 7297798 vom 2026-11-25",
+        "url": "https://www.ibm.com/support/pages/node/7297798"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:102913 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:102913"
       }
     ],
     "source_lang": "en-US",
     "title": "Red Hat Enterprise Linux (urllib3): Mehrere Schwachstellen ermöglichen Denial of Service",
     "tracking": {
-      "current_release_date": "2026-10-28T23:00:00.000+00:00",
+      "current_release_date": "2026-12-01T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-10-29T09:04:31.128+00:00",
+        "date": "2026-12-02T10:03:10.259+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -1284,10 +1294,20 @@
           "date": "2026-10-28T23:00:00.000+00:00",
           "number": "61",
           "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-11-25T23:00:00.000+00:00",
+          "number": "62",
+          "summary": "Neue Updates von IBM aufgenommen"
+        },
+        {
+          "date": "2026-12-01T23:00:00.000+00:00",
+          "number": "63",
+          "summary": "Neue Updates von Red Hat aufgenommen"
         }
       ],
       "status": "final",
-      "version": "61"
+      "version": "63"
     }
   },
   "product_tree": {
@@ -1405,6 +1425,17 @@
             ],
             "category": "product_name",
             "name": "Concert"
+          },
+          {
+            "category": "product_name",
+            "name": "IBM DB2",
+            "product": {
+              "name": "IBM DB2",
+              "product_id": "T060943",
+              "product_identification_helper": {
+                "cpe": "cpe:/a:ibm:db2:-"
+              }
+            }
           },
           {
             "category": "product_name",
@@ -1538,6 +1569,17 @@
           {
             "branches": [
               {
+                "category": "product_version",
+                "name": "Container Platform",
+                "product": {
+                  "name": "Red Hat OpenShift Container Platform",
+                  "product_id": "T040130",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:redhat:openshift:container_platform"
+                  }
+                }
+              },
+              {
                 "category": "product_version_range",
                 "name": "<1.0.1",
                 "product": {
@@ -1648,6 +1690,7 @@
       "product_status": {
         "known_affected": [
           "T059988",
+          "T060943",
           "T052393",
           "T058878",
           "67646",
@@ -1660,6 +1703,7 @@
           "T039664",
           "T050287",
           "T054135",
+          "T040130",
           "T019402",
           "T039385",
           "T002207",
@@ -1677,6 +1721,7 @@
       "product_status": {
         "known_affected": [
           "T059988",
+          "T060943",
           "T052393",
           "T058878",
           "67646",
@@ -1689,6 +1734,7 @@
           "T039664",
           "T050287",
           "T054135",
+          "T040130",
           "T019402",
           "T039385",
           "T002207",
@@ -1706,6 +1752,7 @@
       "product_status": {
         "known_affected": [
           "T059988",
+          "T060943",
           "T052393",
           "T058878",
           "67646",
@@ -1718,6 +1765,7 @@
           "T039664",
           "T050287",
           "T054135",
+          "T040130",
           "T019402",
           "T039385",
           "T002207",

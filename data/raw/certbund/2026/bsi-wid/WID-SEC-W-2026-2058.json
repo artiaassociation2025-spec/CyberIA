@@ -499,14 +499,34 @@
         "category": "external",
         "summary": "Red Hat Security Advisory RHSA-2026:99099 vom 2026-11-11",
         "url": "https://access.redhat.com/errata/RHSA-2026:99099"
+      },
+      {
+        "category": "external",
+        "summary": "IBM Security Bulletin 7298176 vom 2026-11-25",
+        "url": "https://www.ibm.com/support/pages/node/7298176"
+      },
+      {
+        "category": "external",
+        "summary": "IBM Security Bulletin 7297512 vom 2026-11-27",
+        "url": "https://www.ibm.com/support/pages/node/7297512"
+      },
+      {
+        "category": "external",
+        "summary": "IBM Security Bulletin 7299263 vom 2026-12-04",
+        "url": "https://www.ibm.com/support/pages/node/7299263"
+      },
+      {
+        "category": "external",
+        "summary": "IBM Security Bulletin 7298459 vom 2026-12-05",
+        "url": "https://www.ibm.com/support/pages/node/7298459"
       }
     ],
     "source_lang": "en-US",
     "title": "FasterXML Jackson: Mehrere Schwachstellen",
     "tracking": {
-      "current_release_date": "2026-11-11T23:00:00.000+00:00",
+      "current_release_date": "2026-12-06T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-12T10:09:29.585+00:00",
+        "date": "2026-12-07T11:35:10.163+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -709,10 +729,30 @@
           "date": "2026-11-11T23:00:00.000+00:00",
           "number": "39",
           "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-11-25T23:00:00.000+00:00",
+          "number": "40",
+          "summary": "Neue Updates von IBM aufgenommen"
+        },
+        {
+          "date": "2026-11-29T23:00:00.000+00:00",
+          "number": "41",
+          "summary": "Neue Updates von IBM aufgenommen"
+        },
+        {
+          "date": "2026-12-03T23:00:00.000+00:00",
+          "number": "42",
+          "summary": "Neue Updates von IBM aufgenommen"
+        },
+        {
+          "date": "2026-12-06T23:00:00.000+00:00",
+          "number": "43",
+          "summary": "Neue Updates von IBM aufgenommen"
         }
       ],
       "status": "final",
-      "version": "39"
+      "version": "43"
     }
   },
   "product_tree": {
@@ -916,6 +956,67 @@
             }
           },
           {
+            "branches": [
+              {
+                "category": "product_name",
+                "name": "IBM FileNet Content Manager",
+                "product": {
+                  "name": "IBM FileNet Content Manager",
+                  "product_id": "T025993",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:ibm:filenet_content_manager:-"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "5.5.12",
+                "product": {
+                  "name": "IBM FileNet Content Manager 5.5.12",
+                  "product_id": "T039291",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:ibm:filenet_content_manager:5.5.12"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "5.6.0",
+                "product": {
+                  "name": "IBM FileNet Content Manager 5.6.0",
+                  "product_id": "T039292",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:ibm:filenet_content_manager:5.6.0"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "5.7.0",
+                "product": {
+                  "name": "IBM FileNet Content Manager 5.7.0",
+                  "product_id": "T064055",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:ibm:filenet_content_manager:5.7.0"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "FileNet Content Manager"
+          },
+          {
+            "category": "product_name",
+            "name": "IBM InfoSphere Information Server",
+            "product": {
+              "name": "IBM InfoSphere Information Server",
+              "product_id": "T035705",
+              "product_identification_helper": {
+                "cpe": "cpe:/a:ibm:infosphere_information_server:-"
+              }
+            }
+          },
+          {
             "category": "product_name",
             "name": "IBM Integration Bus",
             "product": {
@@ -975,6 +1076,17 @@
                   "product_id": "T018587",
                   "product_identification_helper": {
                     "cpe": "cpe:/a:ibm:spss:modeler"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "Collaboration and Deployment Services",
+                "product": {
+                  "name": "IBM SPSS Collaboration and Deployment Services",
+                  "product_id": "T037766",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:ibm:spss:collaboration_and_deployment_services"
                   }
                 }
               }
@@ -1141,13 +1253,8 @@
       "product_status": {
         "known_affected": [
           "T056236",
-          "T055751",
-          "T055750",
-          "T058846",
           "T058878",
-          "T054581",
           "67646",
-          "T056825",
           "T012578",
           "T055748",
           "T058670",
@@ -1155,15 +1262,26 @@
           "T053688",
           "T036688",
           "T039654",
+          "T018587",
+          "T039292",
+          "T039291",
+          "T021415",
+          "T005180",
+          "T025993",
+          "T055751",
+          "T055750",
+          "T058846",
+          "T054581",
+          "T035705",
+          "T056825",
+          "T037766",
           "T055753",
           "T055752",
-          "T018587",
           "T053707",
+          "T064055",
           "T002207",
-          "T021415",
           "T055749",
-          "T027843",
-          "T005180"
+          "T027843"
         ]
       },
       "release_date": "2026-06-23T22:00:00.000+00:00",
@@ -1174,13 +1292,8 @@
       "product_status": {
         "known_affected": [
           "T056236",
-          "T055751",
-          "T055750",
-          "T058846",
           "T058878",
-          "T054581",
           "67646",
-          "T056825",
           "T012578",
           "T055748",
           "T058670",
@@ -1188,15 +1301,26 @@
           "T053688",
           "T036688",
           "T039654",
+          "T018587",
+          "T039292",
+          "T039291",
+          "T021415",
+          "T005180",
+          "T025993",
+          "T055751",
+          "T055750",
+          "T058846",
+          "T054581",
+          "T035705",
+          "T056825",
+          "T037766",
           "T055753",
           "T055752",
-          "T018587",
           "T053707",
+          "T064055",
           "T002207",
-          "T021415",
           "T055749",
-          "T027843",
-          "T005180"
+          "T027843"
         ]
       },
       "release_date": "2026-06-23T22:00:00.000+00:00",
@@ -1207,13 +1331,8 @@
       "product_status": {
         "known_affected": [
           "T056236",
-          "T055751",
-          "T055750",
-          "T058846",
           "T058878",
-          "T054581",
           "67646",
-          "T056825",
           "T012578",
           "T055748",
           "T058670",
@@ -1221,15 +1340,26 @@
           "T053688",
           "T036688",
           "T039654",
+          "T018587",
+          "T039292",
+          "T039291",
+          "T021415",
+          "T005180",
+          "T025993",
+          "T055751",
+          "T055750",
+          "T058846",
+          "T054581",
+          "T035705",
+          "T056825",
+          "T037766",
           "T055753",
           "T055752",
-          "T018587",
           "T053707",
+          "T064055",
           "T002207",
-          "T021415",
           "T055749",
-          "T027843",
-          "T005180"
+          "T027843"
         ]
       },
       "release_date": "2026-06-23T22:00:00.000+00:00",
@@ -1240,13 +1370,8 @@
       "product_status": {
         "known_affected": [
           "T056236",
-          "T055751",
-          "T055750",
-          "T058846",
           "T058878",
-          "T054581",
           "67646",
-          "T056825",
           "T012578",
           "T055748",
           "T058670",
@@ -1254,15 +1379,26 @@
           "T053688",
           "T036688",
           "T039654",
+          "T018587",
+          "T039292",
+          "T039291",
+          "T021415",
+          "T005180",
+          "T025993",
+          "T055751",
+          "T055750",
+          "T058846",
+          "T054581",
+          "T035705",
+          "T056825",
+          "T037766",
           "T055753",
           "T055752",
-          "T018587",
           "T053707",
+          "T064055",
           "T002207",
-          "T021415",
           "T055749",
-          "T027843",
-          "T005180"
+          "T027843"
         ]
       },
       "release_date": "2026-06-23T22:00:00.000+00:00",
@@ -1273,13 +1409,8 @@
       "product_status": {
         "known_affected": [
           "T056236",
-          "T055751",
-          "T055750",
-          "T058846",
           "T058878",
-          "T054581",
           "67646",
-          "T056825",
           "T012578",
           "T055748",
           "T058670",
@@ -1287,15 +1418,26 @@
           "T053688",
           "T036688",
           "T039654",
+          "T018587",
+          "T039292",
+          "T039291",
+          "T021415",
+          "T005180",
+          "T025993",
+          "T055751",
+          "T055750",
+          "T058846",
+          "T054581",
+          "T035705",
+          "T056825",
+          "T037766",
           "T055753",
           "T055752",
-          "T018587",
           "T053707",
+          "T064055",
           "T002207",
-          "T021415",
           "T055749",
-          "T027843",
-          "T005180"
+          "T027843"
         ]
       },
       "release_date": "2026-06-23T22:00:00.000+00:00",
@@ -1306,13 +1448,8 @@
       "product_status": {
         "known_affected": [
           "T056236",
-          "T055751",
-          "T055750",
-          "T058846",
           "T058878",
-          "T054581",
           "67646",
-          "T056825",
           "T012578",
           "T055748",
           "T058670",
@@ -1320,15 +1457,26 @@
           "T053688",
           "T036688",
           "T039654",
+          "T018587",
+          "T039292",
+          "T039291",
+          "T021415",
+          "T005180",
+          "T025993",
+          "T055751",
+          "T055750",
+          "T058846",
+          "T054581",
+          "T035705",
+          "T056825",
+          "T037766",
           "T055753",
           "T055752",
-          "T018587",
           "T053707",
+          "T064055",
           "T002207",
-          "T021415",
           "T055749",
-          "T027843",
-          "T005180"
+          "T027843"
         ]
       },
       "release_date": "2026-06-23T22:00:00.000+00:00",
@@ -1339,13 +1487,8 @@
       "product_status": {
         "known_affected": [
           "T056236",
-          "T055751",
-          "T055750",
-          "T058846",
           "T058878",
-          "T054581",
           "67646",
-          "T056825",
           "T012578",
           "T055748",
           "T058670",
@@ -1353,15 +1496,26 @@
           "T053688",
           "T036688",
           "T039654",
+          "T018587",
+          "T039292",
+          "T039291",
+          "T021415",
+          "T005180",
+          "T025993",
+          "T055751",
+          "T055750",
+          "T058846",
+          "T054581",
+          "T035705",
+          "T056825",
+          "T037766",
           "T055753",
           "T055752",
-          "T018587",
           "T053707",
+          "T064055",
           "T002207",
-          "T021415",
           "T055749",
-          "T027843",
-          "T005180"
+          "T027843"
         ]
       },
       "release_date": "2026-06-23T22:00:00.000+00:00",
@@ -1372,13 +1526,8 @@
       "product_status": {
         "known_affected": [
           "T056236",
-          "T055751",
-          "T055750",
-          "T058846",
           "T058878",
-          "T054581",
           "67646",
-          "T056825",
           "T012578",
           "T055748",
           "T058670",
@@ -1386,15 +1535,26 @@
           "T053688",
           "T036688",
           "T039654",
+          "T018587",
+          "T039292",
+          "T039291",
+          "T021415",
+          "T005180",
+          "T025993",
+          "T055751",
+          "T055750",
+          "T058846",
+          "T054581",
+          "T035705",
+          "T056825",
+          "T037766",
           "T055753",
           "T055752",
-          "T018587",
           "T053707",
+          "T064055",
           "T002207",
-          "T021415",
           "T055749",
-          "T027843",
-          "T005180"
+          "T027843"
         ]
       },
       "release_date": "2026-06-23T22:00:00.000+00:00",

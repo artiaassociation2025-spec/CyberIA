@@ -889,14 +889,84 @@
         "category": "external",
         "summary": "Oracle Linux Security Advisory ELSA-2026-98522 vom 2026-11-23",
         "url": "https://oss.oracle.com/pipermail/el-errata/2026-November/023081.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-98619 vom 2026-11-26",
+        "url": "https://oss.oracle.com/pipermail/el-errata/2026-November/023309.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-96088 vom 2026-11-30",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-96088.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:102895 vom 2026-11-30",
+        "url": "https://access.redhat.com/errata/RHSA-2026:102895"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:101197 vom 2026-12-03",
+        "url": "https://access.redhat.com/errata/RHSA-2026:101197"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:106966 vom 2026-12-02",
+        "url": "https://access.redhat.com/errata/RHSA-2026:106966"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:106988 vom 2026-12-02",
+        "url": "https://access.redhat.com/errata/RHSA-2026:106988"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-104739 vom 2026-12-03",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-104739.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:107009 vom 2026-12-02",
+        "url": "https://access.redhat.com/errata/RHSA-2026:107009"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:107006 vom 2026-12-02",
+        "url": "https://access.redhat.com/errata/RHSA-2026:107006"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-104734 vom 2026-12-04",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-104734.html"
+      },
+      {
+        "category": "external",
+        "summary": "QT Security Advisory vom 2026-12-03",
+        "url": "https://www.qt.io/blog/security-advisory-cve-2026-111497-qt"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-104741 vom 2026-12-04",
+        "url": "https://oss.oracle.com/pipermail/el-errata/2026-December/023496.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-105066 vom 2026-12-04",
+        "url": "https://oss.oracle.com/pipermail/el-errata/2026-December/023499.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:5698-1 vom 2026-12-10",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031368.html"
       }
     ],
     "source_lang": "en-US",
     "title": "Node.js: Mehrere Schwachstellen",
     "tracking": {
-      "current_release_date": "2026-11-23T23:00:00.000+00:00",
+      "current_release_date": "2026-12-09T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-24T12:25:34.150+00:00",
+        "date": "2026-12-10T12:12:46.293+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -1024,10 +1094,45 @@
           "date": "2026-11-23T23:00:00.000+00:00",
           "number": "24",
           "summary": "Neue Updates von Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-11-26T23:00:00.000+00:00",
+          "number": "25",
+          "summary": "Neue Updates von Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-11-29T23:00:00.000+00:00",
+          "number": "26",
+          "summary": "Neue Updates von Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-11-30T23:00:00.000+00:00",
+          "number": "27",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-02T23:00:00.000+00:00",
+          "number": "28",
+          "summary": "Neue Updates von Red Hat und Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-12-03T23:00:00.000+00:00",
+          "number": "29",
+          "summary": "Neue Updates von Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-12-06T23:00:00.000+00:00",
+          "number": "30",
+          "summary": "Neue Updates von Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-12-09T23:00:00.000+00:00",
+          "number": "31",
+          "summary": "Neue Updates von SUSE aufgenommen"
         }
       ],
       "status": "final",
-      "version": "24"
+      "version": "31"
     }
   },
   "product_tree": {
@@ -1694,6 +1799,17 @@
             ],
             "category": "product_name",
             "name": "Node.js"
+          },
+          {
+            "category": "product_name",
+            "name": "Open Source QT",
+            "product": {
+              "name": "Open Source QT",
+              "product_id": "T010110",
+              "product_identification_helper": {
+                "cpe": "cpe:/a:qt:qt:-"
+              }
+            }
           }
         ],
         "category": "vendor",
@@ -2321,6 +2437,7 @@
           "T056236",
           "T061942",
           "T062558",
+          "T010110",
           "T055946",
           "T061906",
           "T061907",
@@ -2400,6 +2517,7 @@
           "T056236",
           "T061942",
           "T062558",
+          "T010110",
           "T055946",
           "T061906",
           "T061907",
@@ -2479,6 +2597,7 @@
           "T056236",
           "T061942",
           "T062558",
+          "T010110",
           "T055946",
           "T061906",
           "T061907",
@@ -2558,6 +2677,7 @@
           "T056236",
           "T061942",
           "T062558",
+          "T010110",
           "T055946",
           "T061906",
           "T061907",
@@ -2637,6 +2757,7 @@
           "T056236",
           "T061942",
           "T062558",
+          "T010110",
           "T055946",
           "T061906",
           "T061907",
@@ -2716,6 +2837,7 @@
           "T056236",
           "T061942",
           "T062558",
+          "T010110",
           "T055946",
           "T061906",
           "T061907",
@@ -2795,6 +2917,7 @@
           "T056236",
           "T061942",
           "T062558",
+          "T010110",
           "T055946",
           "T061906",
           "T061907",
@@ -2874,6 +2997,7 @@
           "T056236",
           "T061942",
           "T062558",
+          "T010110",
           "T055946",
           "T061906",
           "T061907",
@@ -2953,6 +3077,7 @@
           "T056236",
           "T061942",
           "T062558",
+          "T010110",
           "T055946",
           "T061906",
           "T061907",
@@ -3032,6 +3157,7 @@
           "T056236",
           "T061942",
           "T062558",
+          "T010110",
           "T055946",
           "T061906",
           "T061907",
@@ -3111,6 +3237,7 @@
           "T056236",
           "T061942",
           "T062558",
+          "T010110",
           "T055946",
           "T061906",
           "T061907",

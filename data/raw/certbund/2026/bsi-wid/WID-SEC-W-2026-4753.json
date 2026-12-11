@@ -19,17 +19,17 @@
       },
       {
         "category": "description",
-        "text": "Chrome ist ein Internet-Browser von Google.",
+        "text": "Chrome ist ein Internet-Browser von Google.\r\nEdge ist ein Internet-Browser von Microsoft.",
         "title": "Produktbeschreibung"
       },
       {
         "category": "summary",
-        "text": "Ein Angreifer kann eine Schwachstelle in Google Chrome ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen.",
+        "text": "Ein Angreifer kann eine Schwachstelle in Google Chrome / Microsoft Edge ausnutzen, um einen nicht näher spezifizierten Angriff durchzuführen.",
         "title": "Angriff"
       },
       {
         "category": "general",
-        "text": "- Linux\n- MacOS X\n- Windows",
+        "text": "- Android\n- Linux\n- MacOS X\n- Windows",
         "title": "Betroffene Betriebssysteme"
       }
     ],
@@ -54,14 +54,69 @@
         "category": "external",
         "summary": "Google Chrome Stable Channel Update vom 2026-11-23",
         "url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01734282054.html"
+      },
+      {
+        "category": "external",
+        "summary": "Fedora Security Advisory FEDORA-EPEL-2026-2E32099AE7 vom 2026-11-25",
+        "url": "https://bodhi.fedoraproject.org/updates/FEDORA-EPEL-2026-2e32099ae7"
+      },
+      {
+        "category": "external",
+        "summary": "Fedora Security Advisory FEDORA-2026-9A64ECC4B2 vom 2026-11-25",
+        "url": "https://bodhi.fedoraproject.org/updates/FEDORA-2026-9a64ecc4b2"
+      },
+      {
+        "category": "external",
+        "summary": "Fedora Security Advisory FEDORA-EPEL-2026-001C2A24FE vom 2026-11-25",
+        "url": "https://bodhi.fedoraproject.org/updates/FEDORA-EPEL-2026-001c2a24fe"
+      },
+      {
+        "category": "external",
+        "summary": "Fedora Security Advisory FEDORA-2026-72996E0B05 vom 2026-11-25",
+        "url": "https://bodhi.fedoraproject.org/updates/FEDORA-2026-72996e0b05"
+      },
+      {
+        "category": "external",
+        "summary": "Fedora Security Advisory FEDORA-2026-0ED96DF855 vom 2026-11-25",
+        "url": "https://bodhi.fedoraproject.org/updates/FEDORA-2026-0ed96df855"
+      },
+      {
+        "category": "external",
+        "summary": "Fedora Security Advisory FEDORA-EPEL-2026-F9D95F5DD5 vom 2026-11-25",
+        "url": "https://bodhi.fedoraproject.org/updates/FEDORA-EPEL-2026-f9d95f5dd5"
+      },
+      {
+        "category": "external",
+        "summary": "Release notes for Microsoft Edge Security Updates vom 2026-11-25",
+        "url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnotes-security#november-25-2026"
+      },
+      {
+        "category": "external",
+        "summary": "Debian Security Advisory DLA-4949 vom 2026-11-28",
+        "url": "https://lists.debian.org/debian-lts-announce/2026/11/msg00075.html"
+      },
+      {
+        "category": "external",
+        "summary": "Debian Security Advisory DSA-6667 vom 2026-11-28",
+        "url": "https://security-tracker.debian.org/tracker/DSA-6667-1"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:22562-1 vom 2026-12-06",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/5TS55GAEAKZZMEZCLS2APD3P3UJG5NCM/"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:22725-1 vom 2026-12-10",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/62J7RVZAPKM7BGM5W3FL63EHMCI3ETDK/"
       }
     ],
     "source_lang": "en-US",
-    "title": "Google Chrome: Schwachstelle ermöglicht nicht spezifizierten Angriff",
+    "title": "Google Chrome / Microsoft Edge: Schwachstelle ermöglicht nicht spezifizierten Angriff",
     "tracking": {
-      "current_release_date": "2026-11-23T23:00:00.000+00:00",
+      "current_release_date": "2026-12-10T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-24T12:27:27.758+00:00",
+        "date": "2026-12-11T10:45:32.069+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -74,14 +129,73 @@
           "date": "2026-11-23T23:00:00.000+00:00",
           "number": "1",
           "summary": "Initiale Fassung"
+        },
+        {
+          "date": "2026-11-24T23:00:00.000+00:00",
+          "number": "2",
+          "summary": "Neue Updates von Fedora aufgenommen"
+        },
+        {
+          "date": "2026-11-25T23:00:00.000+00:00",
+          "number": "3",
+          "summary": "Edge Update aufgenommen"
+        },
+        {
+          "date": "2026-11-29T23:00:00.000+00:00",
+          "number": "4",
+          "summary": "Neue Updates von Debian aufgenommen"
+        },
+        {
+          "date": "2026-12-06T23:00:00.000+00:00",
+          "number": "5",
+          "summary": "Neue Updates von openSUSE aufgenommen"
+        },
+        {
+          "date": "2026-12-10T23:00:00.000+00:00",
+          "number": "6",
+          "summary": "Neue Updates von openSUSE aufgenommen"
         }
       ],
       "status": "final",
-      "version": "1"
+      "version": "6"
     }
   },
   "product_tree": {
     "branches": [
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Debian Linux",
+            "product": {
+              "name": "Debian Linux",
+              "product_id": "2951",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:debian:debian_linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Debian"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Fedora Linux",
+            "product": {
+              "name": "Fedora Linux",
+              "product_id": "74178",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:fedoraproject:fedora:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Fedora"
+      },
       {
         "branches": [
           {
@@ -131,6 +245,73 @@
         ],
         "category": "vendor",
         "name": "Google"
+      },
+      {
+        "branches": [
+          {
+            "branches": [
+              {
+                "category": "product_version_range",
+                "name": "<158.0.4370.45",
+                "product": {
+                  "name": "Microsoft Edge <158.0.4370.45",
+                  "product_id": "T064029"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "158.0.4370.45",
+                "product": {
+                  "name": "Microsoft Edge 158.0.4370.45",
+                  "product_id": "T064029-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:microsoft:edge:158.0.4370.45"
+                  }
+                }
+              },
+              {
+                "category": "product_version_range",
+                "name": "<156.0.4314.110",
+                "product": {
+                  "name": "Microsoft Edge <156.0.4314.110",
+                  "product_id": "T064030"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "156.0.4314.110",
+                "product": {
+                  "name": "Microsoft Edge 156.0.4314.110",
+                  "product_id": "T064030-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:microsoft:edge:156.0.4314.110"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "Edge"
+          }
+        ],
+        "category": "vendor",
+        "name": "Microsoft"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "SUSE openSUSE",
+            "product": {
+              "name": "SUSE openSUSE",
+              "product_id": "T055946",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:suse:opensuse:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "SUSE"
       }
     ]
   },
@@ -139,8 +320,13 @@
       "cve": "CVE-2026-134401",
       "product_status": {
         "known_affected": [
+          "2951",
+          "T064030",
+          "T055946",
           "T063754",
-          "T063753"
+          "T064029",
+          "T063753",
+          "74178"
         ]
       },
       "release_date": "2026-11-23T23:00:00.000+00:00",

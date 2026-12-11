@@ -139,14 +139,109 @@
         "category": "external",
         "summary": "Debian Security Advisory DLA-4930 vom 2026-11-23",
         "url": "https://lists.debian.org/debian-lts-announce/2026/11/msg00059.html"
+      },
+      {
+        "category": "external",
+        "summary": "Fedora Security Advisory FEDORA-EPEL-2026-6E6DFF58D4 vom 2026-11-24",
+        "url": "https://bodhi.fedoraproject.org/updates/FEDORA-EPEL-2026-6e6dff58d4"
+      },
+      {
+        "category": "external",
+        "summary": "Fedora Security Advisory FEDORA-2026-0C982F9B8E vom 2026-11-24",
+        "url": "https://bodhi.fedoraproject.org/updates/FEDORA-2026-0c982f9b8e"
+      },
+      {
+        "category": "external",
+        "summary": "Fedora Security Advisory FEDORA-2026-B2C97A2EF9 vom 2026-11-24",
+        "url": "https://bodhi.fedoraproject.org/updates/FEDORA-2026-b2c97a2ef9"
+      },
+      {
+        "category": "external",
+        "summary": "Fedora Security Advisory FEDORA-2026-B2DA3F0EF5 vom 2026-11-24",
+        "url": "https://bodhi.fedoraproject.org/updates/FEDORA-2026-b2da3f0ef5"
+      },
+      {
+        "category": "external",
+        "summary": "Fedora Security Advisory FEDORA-EPEL-2026-8371642355 vom 2026-11-24",
+        "url": "https://bodhi.fedoraproject.org/updates/FEDORA-EPEL-2026-8371642355"
+      },
+      {
+        "category": "external",
+        "summary": "Fedora Security Advisory FEDORA-EPEL-2026-877F56FA82 vom 2026-11-24",
+        "url": "https://bodhi.fedoraproject.org/updates/FEDORA-EPEL-2026-877f56fa82"
+      },
+      {
+        "category": "external",
+        "summary": "Fedora Security Advisory FEDORA-EPEL-2026-F26AD7495A vom 2026-11-24",
+        "url": "https://bodhi.fedoraproject.org/updates/FEDORA-EPEL-2026-f26ad7495a"
+      },
+      {
+        "category": "external",
+        "summary": "Fedora Security Advisory FEDORA-2026-F22417C88B vom 2026-11-26",
+        "url": "https://bodhi.fedoraproject.org/updates/FEDORA-2026-f22417c88b"
+      },
+      {
+        "category": "external",
+        "summary": "Fedora Security Advisory FEDORA-2026-45B2BA6531 vom 2026-11-26",
+        "url": "https://bodhi.fedoraproject.org/updates/FEDORA-2026-45b2ba6531"
+      },
+      {
+        "category": "external",
+        "summary": "Fedora Security Advisory FEDORA-EPEL-2026-4746B83FDA vom 2026-11-26",
+        "url": "https://bodhi.fedoraproject.org/updates/FEDORA-EPEL-2026-4746b83fda"
+      },
+      {
+        "category": "external",
+        "summary": "Fedora Security Advisory FEDORA-2026-D39766AE15 vom 2026-11-26",
+        "url": "https://bodhi.fedoraproject.org/updates/FEDORA-2026-d39766ae15"
+      },
+      {
+        "category": "external",
+        "summary": "Fedora Security Advisory FEDORA-EPEL-2026-23FC250D7C vom 2026-11-26",
+        "url": "https://bodhi.fedoraproject.org/updates/FEDORA-EPEL-2026-23fc250d7c"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:5463-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031016.html"
+      },
+      {
+        "category": "external",
+        "summary": "Fedora Security Advisory FEDORA-EPEL-2026-D92FC909DE vom 2026-11-26",
+        "url": "https://bodhi.fedoraproject.org/updates/FEDORA-EPEL-2026-d92fc909de"
+      },
+      {
+        "category": "external",
+        "summary": "Fedora Security Advisory FEDORA-EPEL-2026-34B2F58A79 vom 2026-11-26",
+        "url": "https://bodhi.fedoraproject.org/updates/FEDORA-EPEL-2026-34b2f58a79"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:22441-1 vom 2026-11-26",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/WNMLAUQJQPKRPPLB6IIZBRARTJM2N2XN/"
+      },
+      {
+        "category": "external",
+        "summary": "Ubuntu Security Notice USN-9458-1 vom 2026-12-03",
+        "url": "https://ubuntu.com/security/notices/USN-9458-1"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:22714-1 vom 2026-12-10",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/LSWF3I2HUA2PMND2YJYAPOVJPVP4UBAR/"
+      },
+      {
+        "category": "external",
+        "summary": "Ubuntu Security Notice USN-9676-1 vom 2026-12-07",
+        "url": "https://ubuntu.com/security/notices/USN-9676-1"
       }
     ],
     "source_lang": "en-US",
     "title": "MongoDB Treiber: Mehrere Schwachstellen",
     "tracking": {
-      "current_release_date": "2026-11-23T23:00:00.000+00:00",
+      "current_release_date": "2026-12-10T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-24T11:37:51.775+00:00",
+        "date": "2026-12-11T11:26:57.948+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -164,10 +259,35 @@
           "date": "2026-11-23T23:00:00.000+00:00",
           "number": "2",
           "summary": "Neue Updates von Debian aufgenommen"
+        },
+        {
+          "date": "2026-11-24T23:00:00.000+00:00",
+          "number": "3",
+          "summary": "Neue Updates von Fedora aufgenommen"
+        },
+        {
+          "date": "2026-11-25T23:00:00.000+00:00",
+          "number": "4",
+          "summary": "Neue Updates von Fedora und SUSE aufgenommen"
+        },
+        {
+          "date": "2026-11-26T23:00:00.000+00:00",
+          "number": "5",
+          "summary": "Neue Updates von openSUSE aufgenommen"
+        },
+        {
+          "date": "2026-12-02T23:00:00.000+00:00",
+          "number": "6",
+          "summary": "Neue Updates von Ubuntu aufgenommen"
+        },
+        {
+          "date": "2026-12-10T23:00:00.000+00:00",
+          "number": "7",
+          "summary": "Neue Updates von openSUSE aufgenommen"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "7"
     }
   },
   "product_tree": {
@@ -188,6 +308,23 @@
         ],
         "category": "vendor",
         "name": "Debian"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Fedora Linux",
+            "product": {
+              "name": "Fedora Linux",
+              "product_id": "74178",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:fedoraproject:fedora:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Fedora"
       },
       {
         "branches": [
@@ -485,6 +622,51 @@
         ],
         "category": "vendor",
         "name": "Open Source"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "SUSE Linux",
+            "product": {
+              "name": "SUSE Linux",
+              "product_id": "T054646",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:suse:suse_linux:-"
+              }
+            }
+          },
+          {
+            "category": "product_name",
+            "name": "SUSE openSUSE",
+            "product": {
+              "name": "SUSE openSUSE",
+              "product_id": "T055946",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:suse:opensuse:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "SUSE"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Ubuntu Linux",
+            "product": {
+              "name": "Ubuntu Linux",
+              "product_id": "T055947",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:canonical:ubuntu_linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Ubuntu"
       }
     ]
   },
@@ -493,11 +675,15 @@
       "cve": "CVE-2026-129923",
       "product_status": {
         "known_affected": [
+          "T055946",
+          "74178",
+          "T054646",
           "T063570",
           "T063561",
           "T063572",
           "T063571",
           "2951",
+          "T055947",
           "T063567",
           "T063566",
           "T063569",
@@ -518,11 +704,15 @@
       "cve": "CVE-2026-129924",
       "product_status": {
         "known_affected": [
+          "T055946",
+          "74178",
+          "T054646",
           "T063570",
           "T063561",
           "T063572",
           "T063571",
           "2951",
+          "T055947",
           "T063567",
           "T063566",
           "T063569",
@@ -543,11 +733,15 @@
       "cve": "CVE-2026-129925",
       "product_status": {
         "known_affected": [
+          "T055946",
+          "74178",
+          "T054646",
           "T063570",
           "T063561",
           "T063572",
           "T063571",
           "2951",
+          "T055947",
           "T063567",
           "T063566",
           "T063569",
@@ -568,11 +762,15 @@
       "cve": "CVE-2026-129926",
       "product_status": {
         "known_affected": [
+          "T055946",
+          "74178",
+          "T054646",
           "T063570",
           "T063561",
           "T063572",
           "T063571",
           "2951",
+          "T055947",
           "T063567",
           "T063566",
           "T063569",
@@ -593,11 +791,15 @@
       "cve": "CVE-2026-129927",
       "product_status": {
         "known_affected": [
+          "T055946",
+          "74178",
+          "T054646",
           "T063570",
           "T063561",
           "T063572",
           "T063571",
           "2951",
+          "T055947",
           "T063567",
           "T063566",
           "T063569",
@@ -618,11 +820,15 @@
       "cve": "CVE-2026-129928",
       "product_status": {
         "known_affected": [
+          "T055946",
+          "74178",
+          "T054646",
           "T063570",
           "T063561",
           "T063572",
           "T063571",
           "2951",
+          "T055947",
           "T063567",
           "T063566",
           "T063569",
@@ -643,11 +849,15 @@
       "cve": "CVE-2026-129929",
       "product_status": {
         "known_affected": [
+          "T055946",
+          "74178",
+          "T054646",
           "T063570",
           "T063561",
           "T063572",
           "T063571",
           "2951",
+          "T055947",
           "T063567",
           "T063566",
           "T063569",
@@ -668,11 +878,15 @@
       "cve": "CVE-2026-129930",
       "product_status": {
         "known_affected": [
+          "T055946",
+          "74178",
+          "T054646",
           "T063570",
           "T063561",
           "T063572",
           "T063571",
           "2951",
+          "T055947",
           "T063567",
           "T063566",
           "T063569",
@@ -693,11 +907,15 @@
       "cve": "CVE-2026-129931",
       "product_status": {
         "known_affected": [
+          "T055946",
+          "74178",
+          "T054646",
           "T063570",
           "T063561",
           "T063572",
           "T063571",
           "2951",
+          "T055947",
           "T063567",
           "T063566",
           "T063569",
@@ -718,11 +936,15 @@
       "cve": "CVE-2026-129932",
       "product_status": {
         "known_affected": [
+          "T055946",
+          "74178",
+          "T054646",
           "T063570",
           "T063561",
           "T063572",
           "T063571",
           "2951",
+          "T055947",
           "T063567",
           "T063566",
           "T063569",
@@ -743,11 +965,15 @@
       "cve": "CVE-2026-129933",
       "product_status": {
         "known_affected": [
+          "T055946",
+          "74178",
+          "T054646",
           "T063570",
           "T063561",
           "T063572",
           "T063571",
           "2951",
+          "T055947",
           "T063567",
           "T063566",
           "T063569",
@@ -768,11 +994,15 @@
       "cve": "CVE-2026-129934",
       "product_status": {
         "known_affected": [
+          "T055946",
+          "74178",
+          "T054646",
           "T063570",
           "T063561",
           "T063572",
           "T063571",
           "2951",
+          "T055947",
           "T063567",
           "T063566",
           "T063569",
@@ -793,11 +1023,15 @@
       "cve": "CVE-2026-129935",
       "product_status": {
         "known_affected": [
+          "T055946",
+          "74178",
+          "T054646",
           "T063570",
           "T063561",
           "T063572",
           "T063571",
           "2951",
+          "T055947",
           "T063567",
           "T063566",
           "T063569",
@@ -818,11 +1052,15 @@
       "cve": "CVE-2026-129936",
       "product_status": {
         "known_affected": [
+          "T055946",
+          "74178",
+          "T054646",
           "T063570",
           "T063561",
           "T063572",
           "T063571",
           "2951",
+          "T055947",
           "T063567",
           "T063566",
           "T063569",
@@ -843,11 +1081,15 @@
       "cve": "CVE-2026-129937",
       "product_status": {
         "known_affected": [
+          "T055946",
+          "74178",
+          "T054646",
           "T063570",
           "T063561",
           "T063572",
           "T063571",
           "2951",
+          "T055947",
           "T063567",
           "T063566",
           "T063569",
@@ -868,11 +1110,15 @@
       "cve": "CVE-2026-129938",
       "product_status": {
         "known_affected": [
+          "T055946",
+          "74178",
+          "T054646",
           "T063570",
           "T063561",
           "T063572",
           "T063571",
           "2951",
+          "T055947",
           "T063567",
           "T063566",
           "T063569",
@@ -893,11 +1139,15 @@
       "cve": "CVE-2026-129939",
       "product_status": {
         "known_affected": [
+          "T055946",
+          "74178",
+          "T054646",
           "T063570",
           "T063561",
           "T063572",
           "T063571",
           "2951",
+          "T055947",
           "T063567",
           "T063566",
           "T063569",

@@ -79,14 +79,24 @@
         "category": "external",
         "summary": "Rocky Linux Security Advisory RLSA-2026:98574 vom 2026-11-13",
         "url": "https://errata.build.resf.org/RLSA-2026:98574"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-98574 vom 2026-11-24",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-98574.html"
+      },
+      {
+        "category": "external",
+        "summary": "Ubuntu Security Notice USN-9467-1 vom 2026-12-03",
+        "url": "https://ubuntu.com/security/notices/USN-9467-1"
       }
     ],
     "source_lang": "en-US",
     "title": "GNU Emacs: Schwachstelle ermöglicht Codeausführung",
     "tracking": {
-      "current_release_date": "2026-11-15T23:00:00.000+00:00",
+      "current_release_date": "2026-12-02T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-16T15:57:35.653+00:00",
+        "date": "2026-12-03T11:54:29.408+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -119,10 +129,20 @@
           "date": "2026-11-15T23:00:00.000+00:00",
           "number": "5",
           "summary": "Neue Updates von Rocky Enterprise Software Foundation aufgenommen"
+        },
+        {
+          "date": "2026-11-24T23:00:00.000+00:00",
+          "number": "6",
+          "summary": "Neue Updates von Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-12-02T23:00:00.000+00:00",
+          "number": "7",
+          "summary": "Neue Updates von Ubuntu aufgenommen"
         }
       ],
       "status": "final",
-      "version": "5"
+      "version": "7"
     }
   },
   "product_tree": {
@@ -200,6 +220,23 @@
         ],
         "category": "vendor",
         "name": "Red Hat"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Ubuntu Linux",
+            "product": {
+              "name": "Ubuntu Linux",
+              "product_id": "T055947",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:canonical:ubuntu_linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Ubuntu"
       }
     ]
   },
@@ -211,6 +248,7 @@
           "T056236",
           "T054581",
           "67646",
+          "T055947",
           "T060024"
         ]
       },

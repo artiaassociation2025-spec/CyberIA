@@ -2059,14 +2059,169 @@
         "category": "external",
         "summary": "Red Hat Security Advisory RHSA-2026:102905 vom 2026-11-24",
         "url": "https://access.redhat.com/errata/RHSA-2026:102905"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:102524 vom 2026-11-24",
+        "url": "https://access.redhat.com/errata/RHSA-2026:102524"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:102529 vom 2026-11-24",
+        "url": "https://access.redhat.com/errata/RHSA-2026:102529"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:102526 vom 2026-11-24",
+        "url": "https://access.redhat.com/errata/RHSA-2026:102526"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:5448-1 vom 2026-11-25",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/030918.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-97191 vom 2026-11-26",
+        "url": "http://linux.oracle.com/errata/ELSA-2026-97191.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:103454 vom 2026-11-30",
+        "url": "https://access.redhat.com/errata/RHSA-2026:103454"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:102899 vom 2026-11-30",
+        "url": "https://access.redhat.com/errata/RHSA-2026:102899"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:103453 vom 2026-11-30",
+        "url": "https://access.redhat.com/errata/RHSA-2026:103453"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:102917 vom 2026-11-30",
+        "url": "https://access.redhat.com/errata/RHSA-2026:102917"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:102896 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:102896"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:102915 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:102915"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:102914 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:102914"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:102897 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:102897"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:103507 vom 2026-12-03",
+        "url": "https://access.redhat.com/errata/RHSA-2026:103507"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:103509 vom 2026-12-03",
+        "url": "https://access.redhat.com/errata/RHSA-2026:103509"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:103515 vom 2026-12-03",
+        "url": "https://access.redhat.com/errata/RHSA-2026:103515"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:103813 vom 2026-12-03",
+        "url": "https://access.redhat.com/errata/RHSA-2026:103813"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104058 vom 2026-12-03",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104058"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:103510 vom 2026-12-03",
+        "url": "https://access.redhat.com/errata/RHSA-2026:103510"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:103514 vom 2026-12-03",
+        "url": "https://access.redhat.com/errata/RHSA-2026:103514"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104059 vom 2026-12-03",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104059"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:103812 vom 2026-12-03",
+        "url": "https://access.redhat.com/errata/RHSA-2026:103812"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:110842 vom 2026-12-08",
+        "url": "https://access.redhat.com/errata/RHSA-2026:110842"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:110841 vom 2026-12-09",
+        "url": "https://access.redhat.com/errata/RHSA-2026:110841"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:106669 vom 2026-12-10",
+        "url": "https://access.redhat.com/errata/RHSA-2026:106669"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:106686 vom 2026-12-10",
+        "url": "https://access.redhat.com/errata/RHSA-2026:106686"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:5667-1 vom 2026-12-09",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031365.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:106685 vom 2026-12-10",
+        "url": "https://access.redhat.com/errata/RHSA-2026:106685"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:106668 vom 2026-12-10",
+        "url": "https://access.redhat.com/errata/RHSA-2026:106668"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:106665 vom 2026-12-10",
+        "url": "https://access.redhat.com/errata/RHSA-2026:106665"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:112760 vom 2026-12-10",
+        "url": "https://access.redhat.com/errata/RHSA-2026:112760"
       }
     ],
     "source_lang": "en-US",
     "title": "Golang Go: Mehrere Schwachstellen",
     "tracking": {
-      "current_release_date": "2026-11-23T23:00:00.000+00:00",
+      "current_release_date": "2026-12-10T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-24T12:19:12.472+00:00",
+        "date": "2026-12-11T10:38:40.232+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -2594,10 +2749,55 @@
           "date": "2026-11-23T23:00:00.000+00:00",
           "number": "104",
           "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-11-24T23:00:00.000+00:00",
+          "number": "105",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-11-25T23:00:00.000+00:00",
+          "number": "106",
+          "summary": "Neue Updates von SUSE aufgenommen"
+        },
+        {
+          "date": "2026-11-26T23:00:00.000+00:00",
+          "number": "107",
+          "summary": "Neue Updates von Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-11-29T23:00:00.000+00:00",
+          "number": "108",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-11-30T23:00:00.000+00:00",
+          "number": "109",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-02T23:00:00.000+00:00",
+          "number": "110",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-08T23:00:00.000+00:00",
+          "number": "111",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-09T23:00:00.000+00:00",
+          "number": "112",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-10T23:00:00.000+00:00",
+          "number": "113",
+          "summary": "Neue Updates von Red Hat aufgenommen"
         }
       ],
       "status": "final",
-      "version": "104"
+      "version": "113"
     }
   },
   "product_tree": {

@@ -6944,14 +6944,344 @@
         "category": "external",
         "summary": "Ubuntu Security Notice USN-9173-3 vom 2026-11-24",
         "url": "https://ubuntu.com/security/notices/USN-9173-3"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2026:102253 vom 2026-11-24",
+        "url": "https://errata.build.resf.org/RLSA-2026:102253"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2026:93437 vom 2026-11-26",
+        "url": "https://errata.build.resf.org/RLSA-2026:93437"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2026:93436 vom 2026-11-26",
+        "url": "https://errata.build.resf.org/RLSA-2026:93436"
+      },
+      {
+        "category": "external",
+        "summary": "F5 Security Advisory K000164373 vom 2026-11-25",
+        "url": "https://my.f5.com/manage/s/article/K000164373"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-102253 vom 2026-11-26",
+        "url": "https://oss.oracle.com/pipermail/el-errata/2026-November/023291.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:103838 vom 2026-11-26",
+        "url": "https://access.redhat.com/errata/RHSA-2026:103838"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2026:103817 vom 2026-11-27",
+        "url": "https://errata.build.resf.org/RLSA-2026:103817"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-97435 vom 2026-11-26",
+        "url": "https://oss.oracle.com/pipermail/el-errata/2026-November/023281.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:103817 vom 2026-11-26",
+        "url": "https://access.redhat.com/errata/RHSA-2026:103817"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-102168 vom 2026-11-27",
+        "url": "https://oss.oracle.com/pipermail/el-errata/2026-November/023312.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-100661 vom 2026-11-26",
+        "url": "http://linux.oracle.com/errata/ELSA-2026-100661.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104030 vom 2026-11-27",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104030"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-103817 vom 2026-11-27",
+        "url": "https://oss.oracle.com/pipermail/el-errata/2026-November/023334.html"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2026:103838 vom 2026-11-28",
+        "url": "https://errata.build.resf.org/RLSA-2026:103838"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104679 vom 2026-11-30",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104679"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-500698 vom 2026-11-30",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-500698.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104678 vom 2026-11-30",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104678"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104677 vom 2026-11-30",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104677"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104851 vom 2026-11-30",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104851"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-104088 vom 2026-11-30",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-104088.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-97040 vom 2026-11-30",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-97040.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104852 vom 2026-11-30",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104852"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104853 vom 2026-11-30",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104853"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104966 vom 2026-11-30",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104966"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:105695 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:105695"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2026:104851 vom 2026-12-01",
+        "url": "https://errata.build.resf.org/RLSA-2026:104851"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2026:104852 vom 2026-12-01",
+        "url": "https://errata.build.resf.org/RLSA-2026:104852"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-104852 vom 2026-12-01",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-104852.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:106423 vom 2026-12-02",
+        "url": "https://access.redhat.com/errata/RHSA-2026:106423"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:105696 vom 2026-12-02",
+        "url": "https://access.redhat.com/errata/RHSA-2026:105696"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-105696 vom 2026-12-02",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-105696.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:107001 vom 2026-12-02",
+        "url": "https://access.redhat.com/errata/RHSA-2026:107001"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2026:105696 vom 2026-12-03",
+        "url": "https://errata.build.resf.org/RLSA-2026:105696"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-105695 vom 2026-12-02",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-105695.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:107000 vom 2026-12-02",
+        "url": "https://access.redhat.com/errata/RHSA-2026:107000"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2026:105695 vom 2026-12-03",
+        "url": "https://errata.build.resf.org/RLSA-2026:105695"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24983-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031242.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25094-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031137.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25042-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031190.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:109165 vom 2026-12-05",
+        "url": "https://access.redhat.com/errata/RHSA-2026:109165"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25041-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031183.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25093-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031138.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25044-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031193.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25046-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031187.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25048-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031179.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24997-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031229.html"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:22485-1 vom 2026-12-06",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/OKTKGU44DWAQBPXLFETRHOCXTRCUFBCF/"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24980-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031239.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24996-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031235.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24978-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031246.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-500716 vom 2026-12-07",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-500716.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-500718 vom 2026-12-07",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-500718.html"
+      },
+      {
+        "category": "external",
+        "summary": "Debian Security Advisory DSA-6688 vom 2026-12-07",
+        "url": "https://security-tracker.debian.org/tracker/DSA-6688-1"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-500717 vom 2026-12-07",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-500717.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:109234 vom 2026-12-07",
+        "url": "https://access.redhat.com/errata/RHSA-2026:109234"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:111239 vom 2026-12-09",
+        "url": "https://access.redhat.com/errata/RHSA-2026:111239"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:22580-1 vom 2026-12-08",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/XNDYJXR4YZHULES6JMR5BCUPYE24TXGS/"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-109533 vom 2026-12-09",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-109533.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-110464 vom 2026-12-09",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-110464.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:113668 vom 2026-12-11",
+        "url": "https://access.redhat.com/errata/RHSA-2026:113668"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:5707-1 vom 2026-12-11",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031391.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-111239 vom 2026-12-10",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-111239.html"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2026:111239 vom 2026-12-10",
+        "url": "https://errata.build.resf.org/RLSA-2026:111239"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:5757-1 vom 2026-12-11",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031390.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:5704-1 vom 2026-12-10",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031372.html"
+      },
+      {
+        "category": "external",
+        "summary": "Ubuntu Security Notice USN-9769-1 vom 2026-12-10",
+        "url": "https://ubuntu.com/security/notices/USN-9769-1"
       }
     ],
     "source_lang": "en-US",
     "title": "Linux Kernel: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
     "tracking": {
-      "current_release_date": "2026-11-23T23:00:00.000+00:00",
+      "current_release_date": "2026-12-10T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-24T12:21:32.574+00:00",
+        "date": "2026-12-11T10:40:58.805+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -7374,10 +7704,65 @@
           "date": "2026-11-23T23:00:00.000+00:00",
           "number": "83",
           "summary": "Neue Updates von Ubuntu, Red Hat und Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-11-24T23:00:00.000+00:00",
+          "number": "84",
+          "summary": "Neue Updates von Rocky Enterprise Software Foundation aufgenommen"
+        },
+        {
+          "date": "2026-11-25T23:00:00.000+00:00",
+          "number": "85",
+          "summary": "Neue Updates von Rocky Enterprise Software Foundation aufgenommen"
+        },
+        {
+          "date": "2026-11-26T23:00:00.000+00:00",
+          "number": "86",
+          "summary": "Neue Updates von Oracle Linux, Red Hat und Rocky Enterprise Software Foundation aufgenommen"
+        },
+        {
+          "date": "2026-11-29T23:00:00.000+00:00",
+          "number": "87",
+          "summary": "Neue Updates von Rocky Enterprise Software Foundation, Red Hat und Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-11-30T23:00:00.000+00:00",
+          "number": "88",
+          "summary": "Neue Updates von Oracle Linux, Red Hat und Rocky Enterprise Software Foundation aufgenommen"
+        },
+        {
+          "date": "2026-12-01T23:00:00.000+00:00",
+          "number": "89",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-02T23:00:00.000+00:00",
+          "number": "90",
+          "summary": "Neue Updates von Red Hat, Rocky Enterprise Software Foundation und Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-12-06T23:00:00.000+00:00",
+          "number": "91",
+          "summary": "Neue Updates von SUSE, Red Hat und openSUSE aufgenommen"
+        },
+        {
+          "date": "2026-12-07T23:00:00.000+00:00",
+          "number": "92",
+          "summary": "Neue Updates von Oracle Linux, Debian und Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-08T23:00:00.000+00:00",
+          "number": "93",
+          "summary": "Neue Updates von Red Hat und openSUSE aufgenommen"
+        },
+        {
+          "date": "2026-12-10T23:00:00.000+00:00",
+          "number": "94",
+          "summary": "Neue Updates von Red Hat, SUSE, Oracle Linux, Rocky Enterprise Software Foundation und Ubuntu aufgenommen"
         }
       ],
       "status": "final",
-      "version": "83"
+      "version": "94"
     }
   },
   "product_tree": {

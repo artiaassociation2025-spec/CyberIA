@@ -324,14 +324,44 @@
         "category": "external",
         "summary": "Oracle Linux Security Advisory ELSA-2026-100748 vom 2026-11-23",
         "url": "https://linux.oracle.com/errata/ELSA-2026-100748.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-98634 vom 2026-11-24",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-98634.html"
+      },
+      {
+        "category": "external",
+        "summary": "PoC auf GitHub vom 2026-11-24",
+        "url": "https://github.com/googlesky/CVE-2026-93479"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-500695 vom 2026-11-26",
+        "url": "http://linux.oracle.com/errata/ELSA-2026-500695.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-500694 vom 2026-11-27",
+        "url": "https://oss.oracle.com/pipermail/el-errata/2026-November/023327.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-500696 vom 2026-11-26",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-500696.html"
+      },
+      {
+        "category": "external",
+        "summary": "Zimbra Security Advisories vom 2026-12-03",
+        "url": "https://wiki.zimbra.com/wiki/Zimbra_Security_Advisories"
       }
     ],
     "source_lang": "en-US",
     "title": "NGINX: Mehrere Schwachstellen",
     "tracking": {
-      "current_release_date": "2026-11-23T23:00:00.000+00:00",
+      "current_release_date": "2026-12-03T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-24T12:25:19.886+00:00",
+        "date": "2026-12-04T10:20:31.957+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -404,10 +434,30 @@
           "date": "2026-11-23T23:00:00.000+00:00",
           "number": "13",
           "summary": "Neue Updates von Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-11-24T23:00:00.000+00:00",
+          "number": "14",
+          "summary": "Neue Updates von Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-11-26T23:00:00.000+00:00",
+          "number": "15",
+          "summary": "PoC aufgenommen"
+        },
+        {
+          "date": "2026-11-29T23:00:00.000+00:00",
+          "number": "16",
+          "summary": "Neue Updates von Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-12-03T23:00:00.000+00:00",
+          "number": "17",
+          "summary": "Neue Updates aufgenommen"
         }
       ],
       "status": "final",
-      "version": "13"
+      "version": "17"
     }
   },
   "product_tree": {
@@ -852,6 +902,37 @@
       {
         "branches": [
           {
+            "branches": [
+              {
+                "category": "product_version_range",
+                "name": "<10.1.22",
+                "product": {
+                  "name": "Synacor Zimbra <10.1.22",
+                  "product_id": "T064456"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "10.1.22",
+                "product": {
+                  "name": "Synacor Zimbra 10.1.22",
+                  "product_id": "T064456-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:zimbra:zimbra:10.1.22"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "Zimbra"
+          }
+        ],
+        "category": "vendor",
+        "name": "Synacor"
+      },
+      {
+        "branches": [
+          {
             "category": "product_name",
             "name": "Ubuntu Linux",
             "product": {
@@ -874,29 +955,30 @@
       "product_status": {
         "known_affected": [
           "T056236",
-          "T033788",
-          "T054581",
           "T061227",
           "67646",
           "T061228",
           "T061229",
           "T055946",
-          "2951",
           "1657995",
-          "T055947",
           "T061234",
-          "T061223",
           "T061235",
-          "T061224",
           "398363",
-          "T061225",
-          "T061226",
           "T061230",
           "T061231",
-          "T061221",
           "T061232",
-          "T061222",
-          "T061233"
+          "T061233",
+          "T033788",
+          "T054581",
+          "2951",
+          "T055947",
+          "T061223",
+          "T061224",
+          "T061225",
+          "T061226",
+          "T061221",
+          "T064456",
+          "T061222"
         ]
       },
       "release_date": "2026-10-14T22:00:00.000+00:00",
@@ -907,29 +989,30 @@
       "product_status": {
         "known_affected": [
           "T056236",
-          "T033788",
-          "T054581",
           "T061227",
           "67646",
           "T061228",
           "T061229",
           "T055946",
-          "2951",
           "1657995",
-          "T055947",
           "T061234",
-          "T061223",
           "T061235",
-          "T061224",
           "398363",
-          "T061225",
-          "T061226",
           "T061230",
           "T061231",
-          "T061221",
           "T061232",
-          "T061222",
-          "T061233"
+          "T061233",
+          "T033788",
+          "T054581",
+          "2951",
+          "T055947",
+          "T061223",
+          "T061224",
+          "T061225",
+          "T061226",
+          "T061221",
+          "T064456",
+          "T061222"
         ]
       },
       "release_date": "2026-10-14T22:00:00.000+00:00",
@@ -940,29 +1023,30 @@
       "product_status": {
         "known_affected": [
           "T056236",
-          "T033788",
-          "T054581",
           "T061227",
           "67646",
           "T061228",
           "T061229",
           "T055946",
-          "2951",
           "1657995",
-          "T055947",
           "T061234",
-          "T061223",
           "T061235",
-          "T061224",
           "398363",
-          "T061225",
-          "T061226",
           "T061230",
           "T061231",
-          "T061221",
           "T061232",
-          "T061222",
-          "T061233"
+          "T061233",
+          "T033788",
+          "T054581",
+          "2951",
+          "T055947",
+          "T061223",
+          "T061224",
+          "T061225",
+          "T061226",
+          "T061221",
+          "T064456",
+          "T061222"
         ]
       },
       "release_date": "2026-10-14T22:00:00.000+00:00",
@@ -973,29 +1057,30 @@
       "product_status": {
         "known_affected": [
           "T056236",
-          "T033788",
-          "T054581",
           "T061227",
           "67646",
           "T061228",
           "T061229",
           "T055946",
-          "2951",
           "1657995",
-          "T055947",
           "T061234",
-          "T061223",
           "T061235",
-          "T061224",
           "398363",
-          "T061225",
-          "T061226",
           "T061230",
           "T061231",
-          "T061221",
           "T061232",
-          "T061222",
-          "T061233"
+          "T061233",
+          "T033788",
+          "T054581",
+          "2951",
+          "T055947",
+          "T061223",
+          "T061224",
+          "T061225",
+          "T061226",
+          "T061221",
+          "T064456",
+          "T061222"
         ]
       },
       "release_date": "2026-10-14T22:00:00.000+00:00",
@@ -1006,29 +1091,30 @@
       "product_status": {
         "known_affected": [
           "T056236",
-          "T033788",
-          "T054581",
           "T061227",
           "67646",
           "T061228",
           "T061229",
           "T055946",
-          "2951",
           "1657995",
-          "T055947",
           "T061234",
-          "T061223",
           "T061235",
-          "T061224",
           "398363",
-          "T061225",
-          "T061226",
           "T061230",
           "T061231",
-          "T061221",
           "T061232",
-          "T061222",
-          "T061233"
+          "T061233",
+          "T033788",
+          "T054581",
+          "2951",
+          "T055947",
+          "T061223",
+          "T061224",
+          "T061225",
+          "T061226",
+          "T061221",
+          "T064456",
+          "T061222"
         ]
       },
       "release_date": "2026-10-14T22:00:00.000+00:00",
@@ -1047,7 +1133,8 @@
           "T061229",
           "T055947",
           "T055946",
-          "398363"
+          "398363",
+          "T064456"
         ]
       },
       "release_date": "2026-10-14T22:00:00.000+00:00",
@@ -1066,7 +1153,8 @@
           "T061229",
           "T055947",
           "T055946",
-          "398363"
+          "398363",
+          "T064456"
         ]
       },
       "release_date": "2026-10-14T22:00:00.000+00:00",
@@ -1085,7 +1173,8 @@
           "T055947",
           "T055946",
           "398363",
-          "T061230"
+          "T061230",
+          "T064456"
         ]
       },
       "release_date": "2026-10-14T22:00:00.000+00:00",
@@ -1104,7 +1193,8 @@
           "T055947",
           "T055946",
           "398363",
-          "T061230"
+          "T061230",
+          "T064456"
         ]
       },
       "release_date": "2026-10-14T22:00:00.000+00:00",
@@ -1123,6 +1213,7 @@
           "T055947",
           "T055946",
           "398363",
+          "T064456",
           "T061233"
         ]
       },
@@ -1142,6 +1233,7 @@
           "T055947",
           "T055946",
           "398363",
+          "T064456",
           "T061233"
         ]
       },

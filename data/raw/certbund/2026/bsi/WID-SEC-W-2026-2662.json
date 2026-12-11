@@ -414,14 +414,29 @@
         "category": "external",
         "summary": "Oracle Linux Security Advisory ELSA-2026-100479 vom 2026-11-21",
         "url": "https://linux.oracle.com/errata/ELSA-2026-100479.html"
+      },
+      {
+        "category": "external",
+        "summary": "Ubuntu Security Notice USN-9313-1 vom 2026-12-01",
+        "url": "https://ubuntu.com/security/notices/USN-9313-1"
+      },
+      {
+        "category": "external",
+        "summary": "Amazon Linux Security Advisory ALAS2-2026-4170 vom 2026-12-04",
+        "url": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4170.html"
+      },
+      {
+        "category": "external",
+        "summary": "Amazon Linux Security Advisory ALAS2-2026-4169 vom 2026-12-04",
+        "url": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4169.html"
       }
     ],
     "source_lang": "en-US",
     "title": "GStreamer: Mehrere Schwachstellen",
     "tracking": {
-      "current_release_date": "2026-11-22T23:00:00.000+00:00",
+      "current_release_date": "2026-12-06T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-23T09:58:40.484+00:00",
+        "date": "2026-12-07T11:12:51.278+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -564,10 +579,20 @@
           "date": "2026-11-22T23:00:00.000+00:00",
           "number": "27",
           "summary": "Neue Updates von Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-12-01T23:00:00.000+00:00",
+          "number": "28",
+          "summary": "Neue Updates von Ubuntu aufgenommen"
+        },
+        {
+          "date": "2026-12-06T23:00:00.000+00:00",
+          "number": "29",
+          "summary": "Neue Updates von Amazon aufgenommen"
         }
       ],
       "status": "final",
-      "version": "27"
+      "version": "29"
     }
   },
   "product_tree": {

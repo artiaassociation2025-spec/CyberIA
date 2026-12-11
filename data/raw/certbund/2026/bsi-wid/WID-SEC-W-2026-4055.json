@@ -459,14 +459,39 @@
         "category": "external",
         "summary": "HP Security Bulletin HPESBNW05171 vom 2026-11-22",
         "url": "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05171en_us&docLocale=en_US"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-98609 vom 2026-11-24",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-98609.html"
+      },
+      {
+        "category": "external",
+        "summary": "Palo Alto Networks Security Advisories",
+        "url": "https://security.paloaltonetworks.com/CVE-2026-109618"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:103521 vom 2026-11-25",
+        "url": "https://access.redhat.com/errata/RHSA-2026:103521"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:102261 vom 2026-11-24",
+        "url": "https://access.redhat.com/errata/RHSA-2026:102261"
+      },
+      {
+        "category": "external",
+        "summary": "Phoenix Contact Advisory vom 2026-12-02",
+        "url": "https://assets.phoenixcontact.com/file/0fc6d348-9f9d-4aa5-8ab2-15c943910283/media/original?pcsa-2026-00026_vde-2026-151_pdf"
       }
     ],
     "source_lang": "en-US",
     "title": "PHP: Mehrere Schwachstellen ermöglichen Codeausführung",
     "tracking": {
-      "current_release_date": "2026-11-22T23:00:00.000+00:00",
+      "current_release_date": "2026-12-01T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-23T11:32:07.910+00:00",
+        "date": "2026-12-02T10:09:05.394+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -544,10 +569,25 @@
           "date": "2026-11-22T23:00:00.000+00:00",
           "number": "14",
           "summary": "Neue Updates von Red Hat und Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-11-24T23:00:00.000+00:00",
+          "number": "15",
+          "summary": "Neue Updates von Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-11-25T23:00:00.000+00:00",
+          "number": "16",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-01T23:00:00.000+00:00",
+          "number": "17",
+          "summary": "Neue Updates aufgenommen"
         }
       ],
       "status": "final",
-      "version": "14"
+      "version": "17"
     }
   },
   "product_tree": {
@@ -963,6 +1003,23 @@
         "branches": [
           {
             "category": "product_name",
+            "name": "Palo Alto Networks PAN-OS",
+            "product": {
+              "name": "Palo Alto Networks PAN-OS",
+              "product_id": "T053580",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:paloaltonetworks:pan-os:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Palo Alto Networks"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
             "name": "Phoenix Contact FL SWITCH",
             "product": {
               "name": "Phoenix Contact FL SWITCH",
@@ -971,6 +1028,31 @@
                 "cpe": "cpe:/h:phoenixcontact:fl_switch:-"
               }
             }
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version_range",
+                "name": "<5.0.72.105",
+                "product": {
+                  "name": "Phoenix Contact TC ROUTER <5.0.72.105",
+                  "product_id": "T064248"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "5.0.72.105",
+                "product": {
+                  "name": "Phoenix Contact TC ROUTER 5.0.72.105",
+                  "product_id": "T064248-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/h:phoenixcontact:tc_router:5.0.72.105"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "TC ROUTER"
           }
         ],
         "category": "vendor",
@@ -1297,6 +1379,7 @@
           "T054177",
           "T004574",
           "67646",
+          "T053580",
           "T061603",
           "T061604",
           "T055946",
@@ -1307,6 +1390,7 @@
           "T021415",
           "T061597",
           "T061598",
+          "T064248",
           "398363",
           "T061599",
           "8746",
@@ -1348,6 +1432,7 @@
           "T054177",
           "T004574",
           "67646",
+          "T053580",
           "T061603",
           "T061604",
           "T055946",
@@ -1358,6 +1443,7 @@
           "T021415",
           "T061597",
           "T061598",
+          "T064248",
           "398363",
           "T061599",
           "8746",

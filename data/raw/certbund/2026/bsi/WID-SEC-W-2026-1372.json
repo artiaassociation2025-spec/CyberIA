@@ -52,11 +52,6 @@
       },
       {
         "category": "external",
-        "summary": "Red Hat Security Advisory RHSA-2026:34608 vom 2026-07-02",
-        "url": "https://access.redhat.com/errata/RHSA-2026:34608"
-      },
-      {
-        "category": "external",
         "summary": "GitHub Security Advisory GHSA-2c5c-chwr-9hqw vom 2026-05-05",
         "url": "https://github.com/netty/netty/security/advisories/GHSA-2c5c-chwr-9hqw"
       },
@@ -167,6 +162,11 @@
       },
       {
         "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:34608 vom 2026-07-02",
+        "url": "https://access.redhat.com/errata/RHSA-2026:34608"
+      },
+      {
+        "category": "external",
         "summary": "Red Hat Security Advisory RHSA-2026:36820 vom 2026-07-08",
         "url": "https://access.redhat.com/errata/RHSA-2026:36820"
       },
@@ -269,17 +269,27 @@
         "category": "external",
         "summary": "IBM Security Bulletin 7292669 vom 2026-10-15",
         "url": "https://www.ibm.com/support/pages/node/7292669"
+      },
+      {
+        "category": "external",
+        "summary": "IBM Security Bulletin 7297512 vom 2026-11-27",
+        "url": "https://www.ibm.com/support/pages/node/7297512"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:111330 vom 2026-12-09",
+        "url": "https://access.redhat.com/errata/RHSA-2026:111330"
       }
     ],
     "source_lang": "en-US",
     "title": "Netty: Mehrere Schwachstellen",
     "tracking": {
-      "current_release_date": "2026-10-15T22:00:00.000+00:00",
+      "current_release_date": "2026-12-08T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-10-16T10:36:23.802+00:00",
+        "date": "2026-12-09T11:36:32.375+00:00",
         "engine": {
           "name": "BSI-WID",
-          "version": "1.6.0"
+          "version": "1.7.0"
         }
       },
       "id": "WID-SEC-W-2026-1372",
@@ -429,10 +439,20 @@
           "date": "2026-10-15T22:00:00.000+00:00",
           "number": "29",
           "summary": "Neue Updates von IBM aufgenommen"
+        },
+        {
+          "date": "2026-11-29T23:00:00.000+00:00",
+          "number": "30",
+          "summary": "Neue Updates von IBM aufgenommen"
+        },
+        {
+          "date": "2026-12-08T23:00:00.000+00:00",
+          "number": "31",
+          "summary": "Neue Updates von Red Hat aufgenommen"
         }
       ],
       "status": "final",
-      "version": "29"
+      "version": "31"
     }
   },
   "product_tree": {
@@ -522,6 +542,17 @@
               "product_id": "T050433",
               "product_identification_helper": {
                 "cpe": "cpe:/a:ibm:db2:-"
+              }
+            }
+          },
+          {
+            "category": "product_name",
+            "name": "IBM InfoSphere Information Server",
+            "product": {
+              "name": "IBM InfoSphere Information Server",
+              "product_id": "T035705",
+              "product_identification_helper": {
+                "cpe": "cpe:/a:ibm:infosphere_information_server:-"
               }
             }
           },
@@ -748,6 +779,7 @@
           "T060788",
           "T057515",
           "67646",
+          "T035705",
           "T056825",
           "T011787",
           "T050433",
@@ -772,6 +804,7 @@
           "T060788",
           "T057515",
           "67646",
+          "T035705",
           "T056825",
           "T011787",
           "T050433",
@@ -796,6 +829,7 @@
           "T060788",
           "T057515",
           "67646",
+          "T035705",
           "T056825",
           "T011787",
           "T050433",
@@ -820,6 +854,7 @@
           "T060788",
           "T057515",
           "67646",
+          "T035705",
           "T056825",
           "T011787",
           "T050433",
@@ -844,6 +879,7 @@
           "T060788",
           "T057515",
           "67646",
+          "T035705",
           "T056825",
           "T011787",
           "T050433",
@@ -868,6 +904,7 @@
           "T060788",
           "T057515",
           "67646",
+          "T035705",
           "T056825",
           "T011787",
           "T050433",
@@ -892,6 +929,7 @@
           "T060788",
           "T057515",
           "67646",
+          "T035705",
           "T056825",
           "T011787",
           "T050433",
@@ -916,6 +954,7 @@
           "T060788",
           "T057515",
           "67646",
+          "T035705",
           "T056825",
           "T011787",
           "T050433",
@@ -940,6 +979,7 @@
           "T060788",
           "T057515",
           "67646",
+          "T035705",
           "T056825",
           "T011787",
           "T050433",
@@ -964,6 +1004,7 @@
           "T060788",
           "T057515",
           "67646",
+          "T035705",
           "T056825",
           "T011787",
           "T050433",
@@ -988,6 +1029,7 @@
           "T060788",
           "T057515",
           "67646",
+          "T035705",
           "T056825",
           "T011787",
           "T050433",
@@ -1012,6 +1054,7 @@
           "T060788",
           "T057515",
           "67646",
+          "T035705",
           "T056825",
           "T011787",
           "T050433",
@@ -1036,6 +1079,7 @@
           "T060788",
           "T057515",
           "67646",
+          "T035705",
           "T056825",
           "T011787",
           "T050433",

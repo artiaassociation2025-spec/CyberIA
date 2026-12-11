@@ -4289,14 +4289,769 @@
         "category": "external",
         "summary": "SUSE Security Update SUSE-SU-2026:24848-1 vom 2026-11-24",
         "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/030875.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24916-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031001.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24915-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031002.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24922-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/030995.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24914-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031003.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24923-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/030994.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24910-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031007.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24909-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031008.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24908-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031009.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24907-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031010.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24919-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/030998.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24918-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/030999.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24917-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031000.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-102253 vom 2026-11-26",
+        "url": "https://oss.oracle.com/pipermail/el-errata/2026-November/023291.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-97435 vom 2026-11-26",
+        "url": "https://oss.oracle.com/pipermail/el-errata/2026-November/023281.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-102168 vom 2026-11-27",
+        "url": "https://oss.oracle.com/pipermail/el-errata/2026-November/023312.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-100661 vom 2026-11-26",
+        "url": "http://linux.oracle.com/errata/ELSA-2026-100661.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-102590 vom 2026-11-27",
+        "url": "https://oss.oracle.com/pipermail/el-errata/2026-November/023328.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-102167 vom 2026-11-27",
+        "url": "https://oss.oracle.com/pipermail/el-errata/2026-November/023330.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24972-1 vom 2026-11-30",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031068.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-500698 vom 2026-11-30",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-500698.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:5505-1 vom 2026-11-30",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031084.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:5538-1 vom 2026-11-30",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031056.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:5540-1 vom 2026-11-30",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031055.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:5510-1 vom 2026-11-30",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031083.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:5513-1 vom 2026-11-30",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031082.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:5537-1 vom 2026-11-30",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031057.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:5539-1 vom 2026-11-30",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031059.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:5536-1 vom 2026-11-30",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031060.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:5545-1 vom 2026-11-30",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031053.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24962-1 vom 2026-11-30",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031077.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:5548-1 vom 2026-11-30",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031052.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24968-1 vom 2026-11-30",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031072.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:5549-1 vom 2026-11-30",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031051.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24969-1 vom 2026-11-30",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031071.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:5521-1 vom 2026-11-30",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031064.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104679 vom 2026-11-30",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104679"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24971-1 vom 2026-11-30",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031069.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104678 vom 2026-11-30",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104678"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24970-1 vom 2026-11-30",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031070.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-99133 vom 2026-11-27",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-99133.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-500699 vom 2026-11-27",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-500699.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104851 vom 2026-11-30",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104851"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:5585-1 vom 2026-11-30",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031092.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-98638 vom 2026-11-30",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-98638.html"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2026:104852 vom 2026-12-01",
+        "url": "https://errata.build.resf.org/RLSA-2026:104852"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:5552-1 vom 2026-11-30",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031087.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104852 vom 2026-11-30",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104852"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:105695 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:105695"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-97040 vom 2026-11-30",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-97040.html"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2026:104851 vom 2026-12-01",
+        "url": "https://errata.build.resf.org/RLSA-2026:104851"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:5589-1 vom 2026-11-30",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031111.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104965 vom 2026-11-30",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104965"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:5558-1 vom 2026-11-30",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031086.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:5581-1 vom 2026-11-30",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031090.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:5586-1 vom 2026-11-30",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031112.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104968 vom 2026-11-30",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104968"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:5582-1 vom 2026-11-30",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031091.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-104852 vom 2026-12-01",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-104852.html"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2026:102168 vom 2026-12-01",
+        "url": "https://errata.build.resf.org/RLSA-2026:102168"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:105696 vom 2026-12-02",
+        "url": "https://access.redhat.com/errata/RHSA-2026:105696"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-105696 vom 2026-12-02",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-105696.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-99135 vom 2026-12-02",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-99135.html"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2026:105696 vom 2026-12-03",
+        "url": "https://errata.build.resf.org/RLSA-2026:105696"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-105695 vom 2026-12-02",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-105695.html"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2026:105695 vom 2026-12-03",
+        "url": "https://errata.build.resf.org/RLSA-2026:105695"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25048-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031179.html"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2026:109164 vom 2026-12-07",
+        "url": "https://errata.build.resf.org/RLSA-2026:109164"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:109164 vom 2026-12-05",
+        "url": "https://access.redhat.com/errata/RHSA-2026:109164"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:109165 vom 2026-12-05",
+        "url": "https://access.redhat.com/errata/RHSA-2026:109165"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25094-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031137.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25089-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031140.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25088-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031141.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25087-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031143.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25086-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031144.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25085-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031149.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25084-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031151.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25083-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031147.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25082-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031146.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25079-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031156.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25078-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031159.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25077-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031161.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25076-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031148.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25075-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031153.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25074-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031157.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25073-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031162.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25072-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031150.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25071-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031170.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25070-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031155.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25067-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031152.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25066-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031158.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24983-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031242.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25065-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031171.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25064-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031180.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25063-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031172.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25062-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031176.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25061-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031165.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25060-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031168.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25059-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031173.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25058-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031175.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25041-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031183.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25039-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031186.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25046-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031187.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25036-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031189.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25034-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031211.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25038-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031212.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25037-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031217.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25032-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031198.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25030-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031207.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25029-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031208.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25018-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031188.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25020-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031194.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25017-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031196.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25021-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031202.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25019-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031204.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25022-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031214.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25023-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031215.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25028-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031223.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25008-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031192.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25033-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031218.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25011-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031195.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25010-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031197.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25031-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031210.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25027-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031224.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25009-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031225.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25013-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031226.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25012-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031232.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25016-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031233.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25035-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031185.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25005-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031231.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24997-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031229.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24980-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031239.html"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:22485-1 vom 2026-12-06",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/OKTKGU44DWAQBPXLFETRHOCXTRCUFBCF/"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24976-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031247.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24978-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031246.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-500716 vom 2026-12-07",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-500716.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-500718 vom 2026-12-07",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-500718.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-109164 vom 2026-12-08",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-109164.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25110-1 vom 2026-12-08",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031311.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25112-1 vom 2026-12-08",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031309.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25111-1 vom 2026-12-08",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031310.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25109-1 vom 2026-12-08",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031312.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25108-1 vom 2026-12-08",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031313.html"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:22580-1 vom 2026-12-08",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/XNDYJXR4YZHULES6JMR5BCUPYE24TXGS/"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:5757-1 vom 2026-12-11",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031390.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:5706-1 vom 2026-12-10",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031370.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:113668 vom 2026-12-11",
+        "url": "https://access.redhat.com/errata/RHSA-2026:113668"
+      },
+      {
+        "category": "external",
+        "summary": "Ubuntu Security Notice USN-9769-1 vom 2026-12-10",
+        "url": "https://ubuntu.com/security/notices/USN-9769-1"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:5709-1 vom 2026-12-10",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031389.html"
+      },
+      {
+        "category": "external",
+        "summary": "Ubuntu Security Notice USN-9779-1 vom 2026-12-10",
+        "url": "https://ubuntu.com/security/notices/USN-9779-1"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:5707-1 vom 2026-12-11",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031391.html"
+      },
+      {
+        "category": "external",
+        "summary": "Ubuntu Security Notice USN-9778-1 vom 2026-12-10",
+        "url": "https://ubuntu.com/security/notices/USN-9778-1"
       }
     ],
     "source_lang": "en-US",
     "title": "Linux Kernel: Mehrere Schwachstellen",
     "tracking": {
-      "current_release_date": "2026-11-23T23:00:00.000+00:00",
+      "current_release_date": "2026-12-10T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-24T12:23:28.537+00:00",
+        "date": "2026-12-11T10:42:37.944+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -4604,10 +5359,60 @@
           "date": "2026-11-23T23:00:00.000+00:00",
           "number": "60",
           "summary": "Neue Updates von SUSE, Ubuntu und Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-11-25T23:00:00.000+00:00",
+          "number": "61",
+          "summary": "Neue Updates von SUSE aufgenommen"
+        },
+        {
+          "date": "2026-11-26T23:00:00.000+00:00",
+          "number": "62",
+          "summary": "Neue Updates von Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-11-29T23:00:00.000+00:00",
+          "number": "63",
+          "summary": "Neue Updates von SUSE, Oracle Linux und Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-11-30T23:00:00.000+00:00",
+          "number": "64",
+          "summary": "Neue Updates von SUSE, Oracle Linux, Rocky Enterprise Software Foundation und Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-01T23:00:00.000+00:00",
+          "number": "65",
+          "summary": "Neue Updates von Rocky Enterprise Software Foundation und Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-02T23:00:00.000+00:00",
+          "number": "66",
+          "summary": "Neue Updates von Rocky Enterprise Software Foundation und Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-12-06T23:00:00.000+00:00",
+          "number": "67",
+          "summary": "Neue Updates von SUSE, Rocky Enterprise Software Foundation, Red Hat und openSUSE aufgenommen"
+        },
+        {
+          "date": "2026-12-07T23:00:00.000+00:00",
+          "number": "68",
+          "summary": "Neue Updates von Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-12-08T23:00:00.000+00:00",
+          "number": "69",
+          "summary": "Neue Updates von SUSE und openSUSE aufgenommen"
+        },
+        {
+          "date": "2026-12-10T23:00:00.000+00:00",
+          "number": "70",
+          "summary": "Neue Updates von SUSE, Red Hat und Ubuntu aufgenommen"
         }
       ],
       "status": "final",
-      "version": "60"
+      "version": "70"
     }
   },
   "product_tree": {

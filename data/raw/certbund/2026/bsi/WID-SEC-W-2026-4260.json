@@ -209,14 +209,164 @@
         "category": "external",
         "summary": "Red Hat Security Advisory RHSA-2026:102648 vom 2026-11-23",
         "url": "https://access.redhat.com/errata/RHSA-2026:102648"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-102648 vom 2026-11-24",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-102648.html"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2026:102648 vom 2026-11-25",
+        "url": "https://errata.build.resf.org/RLSA-2026:102648"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104809 vom 2026-11-30",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104809"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104807 vom 2026-11-30",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104807"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104830 vom 2026-11-30",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104830"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104733 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104733"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104808 vom 2026-11-30",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104808"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-104829 vom 2026-12-01",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-104829.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-104830 vom 2026-12-01",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-104830.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104734 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104734"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2026:104830 vom 2026-12-01",
+        "url": "https://errata.build.resf.org/RLSA-2026:104830"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104753 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104753"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104739 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104739"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104829 vom 2026-11-30",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104829"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2026:104829 vom 2026-12-01",
+        "url": "https://errata.build.resf.org/RLSA-2026:104829"
+      },
+      {
+        "category": "external",
+        "summary": "Ubuntu Security Notice USN-9259-1 vom 2026-12-03",
+        "url": "https://ubuntu.com/security/notices/USN-9259-1"
+      },
+      {
+        "category": "external",
+        "summary": "Ubuntu Security Notice USN-9259-2 vom 2026-12-03",
+        "url": "https://ubuntu.com/security/notices/USN-9259-2"
+      },
+      {
+        "category": "external",
+        "summary": "NetApp Security Advisory NTAP-20261202-0006 vom 2026-12-02",
+        "url": "http://security.netapp.com/advisory/ntap-20261202-0006"
+      },
+      {
+        "category": "external",
+        "summary": "Ubuntu Security Notice USN-9511-1 vom 2026-12-04",
+        "url": "https://ubuntu.com/security/notices/USN-9511-1"
+      },
+      {
+        "category": "external",
+        "summary": "Amazon Linux Security Advisory ALAS2-2026-4197 vom 2026-12-04",
+        "url": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4197.html"
+      },
+      {
+        "category": "external",
+        "summary": "Amazon Linux Security Advisory ALAS2-2026-4192 vom 2026-12-04",
+        "url": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4192.html"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:22536-1 vom 2026-12-06",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/52J3EAGL6O7ZFBDQV2CZBVY4NIAJY2RC/"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:109372 vom 2026-12-07",
+        "url": "https://access.redhat.com/errata/RHSA-2026:109372"
+      },
+      {
+        "category": "external",
+        "summary": "IBM Security Bulletin 7299557 vom 2026-12-08",
+        "url": "https://aix.software.ibm.com/aix/efixes/security/rpm_advisory6.asc"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:110544 vom 2026-12-08",
+        "url": "https://access.redhat.com/errata/RHSA-2026:110544"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:110513 vom 2026-12-08",
+        "url": "https://access.redhat.com/errata/RHSA-2026:110513"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25141-1 vom 2026-12-08",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031285.html"
+      },
+      {
+        "category": "external",
+        "summary": "Amazon Linux Security Advisory ALAS2-2026-4218 vom 2026-12-10",
+        "url": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4218.html"
+      },
+      {
+        "category": "external",
+        "summary": "Amazon Linux Security Advisory ALAS2-2026-4214 vom 2026-12-10",
+        "url": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4214.html"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:22693-1 vom 2026-12-10",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/W73CBK6PSMLMT66BLG6WF5L5CPBPF2CD/"
       }
     ],
     "source_lang": "en-US",
     "title": "SQLite: Mehrere Schwachstellen",
     "tracking": {
-      "current_release_date": "2026-11-23T23:00:00.000+00:00",
+      "current_release_date": "2026-12-10T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-24T12:25:50.346+00:00",
+        "date": "2026-12-11T10:44:59.463+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -259,10 +409,60 @@
           "date": "2026-11-23T23:00:00.000+00:00",
           "number": "7",
           "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-11-24T23:00:00.000+00:00",
+          "number": "8",
+          "summary": "Neue Updates von Oracle Linux und Rocky Enterprise Software Foundation aufgenommen"
+        },
+        {
+          "date": "2026-11-29T23:00:00.000+00:00",
+          "number": "9",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-11-30T23:00:00.000+00:00",
+          "number": "10",
+          "summary": "Neue Updates von Red Hat, Oracle Linux und Rocky Enterprise Software Foundation aufgenommen"
+        },
+        {
+          "date": "2026-12-02T23:00:00.000+00:00",
+          "number": "11",
+          "summary": "Neue Updates von Ubuntu und NetApp aufgenommen"
+        },
+        {
+          "date": "2026-12-03T23:00:00.000+00:00",
+          "number": "12",
+          "summary": "Neue Updates von Ubuntu aufgenommen"
+        },
+        {
+          "date": "2026-12-06T23:00:00.000+00:00",
+          "number": "13",
+          "summary": "Neue Updates von Amazon und openSUSE aufgenommen"
+        },
+        {
+          "date": "2026-12-07T23:00:00.000+00:00",
+          "number": "14",
+          "summary": "Neue Updates von IBM und Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-08T23:00:00.000+00:00",
+          "number": "15",
+          "summary": "Neue Updates von SUSE aufgenommen"
+        },
+        {
+          "date": "2026-12-09T23:00:00.000+00:00",
+          "number": "16",
+          "summary": "Neue Updates von Amazon aufgenommen"
+        },
+        {
+          "date": "2026-12-10T23:00:00.000+00:00",
+          "number": "17",
+          "summary": "Neue Updates von openSUSE aufgenommen"
         }
       ],
       "status": "final",
-      "version": "7"
+      "version": "17"
     }
   },
   "product_tree": {
@@ -306,6 +506,74 @@
           {
             "branches": [
               {
+                "category": "product_version",
+                "name": "7.3",
+                "product": {
+                  "name": "IBM AIX 7.3",
+                  "product_id": "1139691",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/o:ibm:aix:7.3"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "7.2",
+                "product": {
+                  "name": "IBM AIX 7.2",
+                  "product_id": "434967",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/o:ibm:aix:7.2"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "AIX"
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "4.1",
+                "product": {
+                  "name": "IBM VIOS 4.1",
+                  "product_id": "1522854",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:ibm:vios:4.1"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "VIOS"
+          }
+        ],
+        "category": "vendor",
+        "name": "IBM"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "NetApp ActiveIQ Unified Manager",
+            "product": {
+              "name": "NetApp ActiveIQ Unified Manager",
+              "product_id": "T053707",
+              "product_identification_helper": {
+                "cpe": "cpe:/a:netapp:active_iq_unified_manager:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "NetApp"
+      },
+      {
+        "branches": [
+          {
+            "branches": [
+              {
                 "category": "product_version_range",
                 "name": "<3.54.0",
                 "product": {
@@ -331,6 +599,23 @@
         ],
         "category": "vendor",
         "name": "Open Source"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Oracle Linux",
+            "product": {
+              "name": "Oracle Linux",
+              "product_id": "T056236",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:oracle:linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Oracle"
       },
       {
         "branches": [
@@ -365,6 +650,51 @@
         ],
         "category": "vendor",
         "name": "Red Hat"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "SUSE Linux",
+            "product": {
+              "name": "SUSE Linux",
+              "product_id": "T054646",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:suse:suse_linux:-"
+              }
+            }
+          },
+          {
+            "category": "product_name",
+            "name": "SUSE openSUSE",
+            "product": {
+              "name": "SUSE openSUSE",
+              "product_id": "T055946",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:suse:opensuse:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "SUSE"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Ubuntu Linux",
+            "product": {
+              "name": "Ubuntu Linux",
+              "product_id": "T055947",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:canonical:ubuntu_linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Ubuntu"
       }
     ]
   },
@@ -373,10 +703,18 @@
       "cve": "CVE-2026-119371",
       "product_status": {
         "known_affected": [
+          "T056236",
           "T054581",
           "67646",
-          "T062202",
+          "434967",
+          "T055946",
+          "1522854",
           "74178",
+          "T054646",
+          "1139691",
+          "T053707",
+          "T055947",
+          "T062202",
           "398363"
         ]
       },
@@ -387,10 +725,18 @@
       "cve": "CVE-2026-119372",
       "product_status": {
         "known_affected": [
+          "T056236",
           "T054581",
           "67646",
-          "T062202",
+          "434967",
+          "T055946",
+          "1522854",
           "74178",
+          "T054646",
+          "1139691",
+          "T053707",
+          "T055947",
+          "T062202",
           "398363"
         ]
       },
@@ -401,10 +747,18 @@
       "cve": "CVE-2026-119373",
       "product_status": {
         "known_affected": [
+          "T056236",
           "T054581",
           "67646",
-          "T062202",
+          "434967",
+          "T055946",
+          "1522854",
           "74178",
+          "T054646",
+          "1139691",
+          "T053707",
+          "T055947",
+          "T062202",
           "398363"
         ]
       },
@@ -415,10 +769,18 @@
       "cve": "CVE-2026-119374",
       "product_status": {
         "known_affected": [
+          "T056236",
           "T054581",
           "67646",
-          "T062202",
+          "434967",
+          "T055946",
+          "1522854",
           "74178",
+          "T054646",
+          "1139691",
+          "T053707",
+          "T055947",
+          "T062202",
           "398363"
         ]
       },
@@ -429,10 +791,18 @@
       "cve": "CVE-2026-119375",
       "product_status": {
         "known_affected": [
+          "T056236",
           "T054581",
           "67646",
-          "T062202",
+          "434967",
+          "T055946",
+          "1522854",
           "74178",
+          "T054646",
+          "1139691",
+          "T053707",
+          "T055947",
+          "T062202",
           "398363"
         ]
       },
@@ -443,10 +813,18 @@
       "cve": "CVE-2026-119376",
       "product_status": {
         "known_affected": [
+          "T056236",
           "T054581",
           "67646",
-          "T062202",
+          "434967",
+          "T055946",
+          "1522854",
           "74178",
+          "T054646",
+          "1139691",
+          "T053707",
+          "T055947",
+          "T062202",
           "398363"
         ]
       },
@@ -457,10 +835,18 @@
       "cve": "CVE-2026-119377",
       "product_status": {
         "known_affected": [
+          "T056236",
           "T054581",
           "67646",
-          "T062202",
+          "434967",
+          "T055946",
+          "1522854",
           "74178",
+          "T054646",
+          "1139691",
+          "T053707",
+          "T055947",
+          "T062202",
           "398363"
         ]
       },
@@ -471,10 +857,18 @@
       "cve": "CVE-2026-119378",
       "product_status": {
         "known_affected": [
+          "T056236",
           "T054581",
           "67646",
-          "T062202",
+          "434967",
+          "T055946",
+          "1522854",
           "74178",
+          "T054646",
+          "1139691",
+          "T053707",
+          "T055947",
+          "T062202",
           "398363"
         ]
       },
@@ -485,10 +879,18 @@
       "cve": "CVE-2026-119379",
       "product_status": {
         "known_affected": [
+          "T056236",
           "T054581",
           "67646",
-          "T062202",
+          "434967",
+          "T055946",
+          "1522854",
           "74178",
+          "T054646",
+          "1139691",
+          "T053707",
+          "T055947",
+          "T062202",
           "398363"
         ]
       },
@@ -499,10 +901,18 @@
       "cve": "CVE-2026-119586",
       "product_status": {
         "known_affected": [
+          "T056236",
           "T054581",
           "67646",
-          "T062202",
+          "434967",
+          "T055946",
+          "1522854",
           "74178",
+          "T054646",
+          "1139691",
+          "T053707",
+          "T055947",
+          "T062202",
           "398363"
         ]
       },
@@ -513,10 +923,18 @@
       "cve": "CVE-2026-119591",
       "product_status": {
         "known_affected": [
+          "T056236",
           "T054581",
           "67646",
-          "T062202",
+          "434967",
+          "T055946",
+          "1522854",
           "74178",
+          "T054646",
+          "1139691",
+          "T053707",
+          "T055947",
+          "T062202",
           "398363"
         ]
       },

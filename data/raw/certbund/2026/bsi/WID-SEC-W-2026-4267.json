@@ -169,14 +169,39 @@
         "category": "external",
         "summary": "Amazon Linux Security Advisory ALAS2-2026-4133 vom 2026-11-19",
         "url": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4133.html"
+      },
+      {
+        "category": "external",
+        "summary": "Debian Security Advisory DLA-4958 vom 2026-12-01",
+        "url": "https://lists.debian.org/debian-lts-announce/2026/11/msg00085.html"
+      },
+      {
+        "category": "external",
+        "summary": "Ubuntu Security Notice USN-9585-1 vom 2026-12-07",
+        "url": "https://ubuntu.com/security/notices/USN-9585-1"
+      },
+      {
+        "category": "external",
+        "summary": "Debian Security Advisory DSA-6698 vom 2026-12-10",
+        "url": "https://security-tracker.debian.org/tracker/DSA-6698-1"
+      },
+      {
+        "category": "external",
+        "summary": "Ubuntu Security Notice USN-9762-1 vom 2026-12-10",
+        "url": "https://ubuntu.com/security/notices/USN-9762-1"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:12508-1 vom 2026-12-10",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/XOXKT47AJ7BPQEULKJLFUPIPWCLQOJ7Z/"
       }
     ],
     "source_lang": "en-US",
     "title": "ImageMagick: Mehrere Schwachstellen",
     "tracking": {
-      "current_release_date": "2026-11-19T23:00:00.000+00:00",
+      "current_release_date": "2026-12-10T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-20T06:58:13.175+00:00",
+        "date": "2026-12-11T10:45:00.846+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -209,10 +234,30 @@
           "date": "2026-11-19T23:00:00.000+00:00",
           "number": "5",
           "summary": "Neue Updates von Amazon aufgenommen"
+        },
+        {
+          "date": "2026-11-30T23:00:00.000+00:00",
+          "number": "6",
+          "summary": "Neue Updates von Debian aufgenommen"
+        },
+        {
+          "date": "2026-12-08T23:00:00.000+00:00",
+          "number": "7",
+          "summary": "Neue Updates von Ubuntu aufgenommen"
+        },
+        {
+          "date": "2026-12-09T23:00:00.000+00:00",
+          "number": "8",
+          "summary": "Neue Updates von Debian aufgenommen"
+        },
+        {
+          "date": "2026-12-10T23:00:00.000+00:00",
+          "number": "9",
+          "summary": "Neue Updates von Ubuntu und openSUSE aufgenommen"
         }
       ],
       "status": "final",
-      "version": "5"
+      "version": "9"
     }
   },
   "product_tree": {
@@ -233,6 +278,23 @@
         ],
         "category": "vendor",
         "name": "Amazon"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Debian Linux",
+            "product": {
+              "name": "Debian Linux",
+              "product_id": "2951",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:debian:debian_linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Debian"
       },
       {
         "branches": [
@@ -313,10 +375,38 @@
                 "cpe": "cpe:/o:suse:suse_linux:-"
               }
             }
+          },
+          {
+            "category": "product_name",
+            "name": "SUSE openSUSE",
+            "product": {
+              "name": "SUSE openSUSE",
+              "product_id": "T055946",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:suse:opensuse:-"
+              }
+            }
           }
         ],
         "category": "vendor",
         "name": "SUSE"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Ubuntu Linux",
+            "product": {
+              "name": "Ubuntu Linux",
+              "product_id": "T055947",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:canonical:ubuntu_linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Ubuntu"
       }
     ]
   },
@@ -326,8 +416,11 @@
       "product_status": {
         "known_affected": [
           "T033788",
+          "2951",
           "T062306",
           "T062307",
+          "T055947",
+          "T055946",
           "398363",
           "T054646"
         ]
@@ -340,8 +433,11 @@
       "product_status": {
         "known_affected": [
           "T033788",
+          "2951",
           "T062306",
           "T062307",
+          "T055947",
+          "T055946",
           "398363",
           "T054646"
         ]
@@ -354,8 +450,11 @@
       "product_status": {
         "known_affected": [
           "T033788",
+          "2951",
           "T062306",
           "T062307",
+          "T055947",
+          "T055946",
           "398363",
           "T054646"
         ]
@@ -368,8 +467,11 @@
       "product_status": {
         "known_affected": [
           "T033788",
+          "2951",
           "T062306",
           "T062307",
+          "T055947",
+          "T055946",
           "398363",
           "T054646"
         ]
@@ -382,8 +484,11 @@
       "product_status": {
         "known_affected": [
           "T033788",
+          "2951",
           "T062306",
           "T062307",
+          "T055947",
+          "T055946",
           "398363",
           "T054646"
         ]
@@ -396,8 +501,11 @@
       "product_status": {
         "known_affected": [
           "T033788",
+          "2951",
           "T062306",
           "T062307",
+          "T055947",
+          "T055946",
           "398363",
           "T054646"
         ]
@@ -410,8 +518,11 @@
       "product_status": {
         "known_affected": [
           "T033788",
+          "2951",
           "T062306",
           "T062307",
+          "T055947",
+          "T055946",
           "398363",
           "T054646"
         ]
@@ -424,8 +535,11 @@
       "product_status": {
         "known_affected": [
           "T033788",
+          "2951",
           "T062306",
           "T062307",
+          "T055947",
+          "T055946",
           "398363",
           "T054646"
         ]
@@ -438,8 +552,11 @@
       "product_status": {
         "known_affected": [
           "T033788",
+          "2951",
           "T062306",
           "T062307",
+          "T055947",
+          "T055946",
           "398363",
           "T054646"
         ]
@@ -452,8 +569,11 @@
       "product_status": {
         "known_affected": [
           "T033788",
+          "2951",
           "T062306",
           "T062307",
+          "T055947",
+          "T055946",
           "398363",
           "T054646"
         ]
@@ -466,8 +586,11 @@
       "product_status": {
         "known_affected": [
           "T033788",
+          "2951",
           "T062306",
           "T062307",
+          "T055947",
+          "T055946",
           "398363",
           "T054646"
         ]
@@ -480,8 +603,11 @@
       "product_status": {
         "known_affected": [
           "T033788",
+          "2951",
           "T062306",
           "T062307",
+          "T055947",
+          "T055946",
           "398363",
           "T054646"
         ]
@@ -494,8 +620,11 @@
       "product_status": {
         "known_affected": [
           "T033788",
+          "2951",
           "T062306",
           "T062307",
+          "T055947",
+          "T055946",
           "398363",
           "T054646"
         ]
@@ -508,8 +637,11 @@
       "product_status": {
         "known_affected": [
           "T033788",
+          "2951",
           "T062306",
           "T062307",
+          "T055947",
+          "T055946",
           "398363",
           "T054646"
         ]
@@ -522,8 +654,11 @@
       "product_status": {
         "known_affected": [
           "T033788",
+          "2951",
           "T062306",
           "T062307",
+          "T055947",
+          "T055946",
           "398363",
           "T054646"
         ]
@@ -536,8 +671,11 @@
       "product_status": {
         "known_affected": [
           "T033788",
+          "2951",
           "T062306",
           "T062307",
+          "T055947",
+          "T055946",
           "398363",
           "T054646"
         ]
@@ -550,8 +688,11 @@
       "product_status": {
         "known_affected": [
           "T033788",
+          "2951",
           "T062306",
           "T062307",
+          "T055947",
+          "T055946",
           "398363",
           "T054646"
         ]
@@ -564,8 +705,11 @@
       "product_status": {
         "known_affected": [
           "T033788",
+          "2951",
           "T062306",
           "T062307",
+          "T055947",
+          "T055946",
           "398363",
           "T054646"
         ]

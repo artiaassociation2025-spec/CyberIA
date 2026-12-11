@@ -1,0 +1,322 @@
+{
+  "document": {
+    "aggregate_severity": {
+      "text": "hoch"
+    },
+    "category": "csaf_base",
+    "csaf_version": "2.0",
+    "distribution": {
+      "tlp": {
+        "label": "WHITE",
+        "url": "https://www.first.org/tlp/"
+      }
+    },
+    "lang": "de-DE",
+    "notes": [
+      {
+        "category": "legal_disclaimer",
+        "text": "Das BSI ist als Anbieter für die eigenen, zur Nutzung bereitgestellten Inhalte nach den allgemeinen Gesetzen verantwortlich. Nutzerinnen und Nutzer sind jedoch dafür verantwortlich, die Verwendung und/oder die Umsetzung der mit den Inhalten bereitgestellten Informationen sorgfältig im Einzelfall zu prüfen."
+      },
+      {
+        "category": "description",
+        "text": "Exim (EXperimental Internet Mailer) ist ein Mailserver und Mail Transfer Agent.",
+        "title": "Produktbeschreibung"
+      },
+      {
+        "category": "summary",
+        "text": "Ein entfernter, anonymer Angreifer kann eine Schwachstelle in Exim ausnutzen, um beliebigen Programmcode mit Administratorrechten auszuführen.",
+        "title": "Angriff"
+      },
+      {
+        "category": "general",
+        "text": "- Sonstiges\n- UNIX",
+        "title": "Betroffene Betriebssysteme"
+      }
+    ],
+    "publisher": {
+      "category": "other",
+      "contact_details": "csaf-provider@cert-bund.de",
+      "name": "Bundesamt für Sicherheit in der Informationstechnik",
+      "namespace": "https://www.bsi.bund.de"
+    },
+    "references": [
+      {
+        "category": "self",
+        "summary": "WID-SEC-W-2026-4830 - CSAF Version",
+        "url": "https://wid.cert-bund.de/.well-known/csaf/white/2026/wid-sec-w-2026-4830.json"
+      },
+      {
+        "category": "self",
+        "summary": "WID-SEC-2026-4830 - Portal Version",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4830"
+      },
+      {
+        "category": "external",
+        "summary": "Exim Security Advisory for EXIM-Security-2026-11-19.1 / GCVE-25-2026-11-82-1 vom 2026-11-26",
+        "url": "https://www.exim.org/static/doc/security/EXIM-Security-2026-11-19.1/EXIM-Security-2026-11-19.1.txt"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Bugtracker 2585290 vom 2026-11-26",
+        "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2585290"
+      },
+      {
+        "category": "external",
+        "summary": "GitHub Security Advisory GHSA-6pvv-hhpx-fh6r vom 2026-11-26",
+        "url": "https://github.com/advisories/GHSA-6pvv-hhpx-fh6r"
+      },
+      {
+        "category": "external",
+        "summary": "cPanel Security Advisory vom 2026-11-28",
+        "url": "https://support.cpanel.net/hc/en-us/articles/45318707938455-CVE-2026-137702-Vulnerability-GCVE-25-2026-11-82-1-Out-of-bounds-write-in-Exim-message-header-decoding"
+      },
+      {
+        "category": "external",
+        "summary": "Fedora Security Advisory FEDORA-EPEL-2026-30ED4EEDEE vom 2026-12-01",
+        "url": "https://bodhi.fedoraproject.org/updates/FEDORA-EPEL-2026-30ed4eedee"
+      },
+      {
+        "category": "external",
+        "summary": "Fedora Security Advisory FEDORA-2026-640D7C254F vom 2026-12-01",
+        "url": "https://bodhi.fedoraproject.org/updates/FEDORA-2026-640d7c254f"
+      },
+      {
+        "category": "external",
+        "summary": "Fedora Security Advisory FEDORA-EPEL-2026-4BB57A8098 vom 2026-12-01",
+        "url": "https://bodhi.fedoraproject.org/updates/FEDORA-EPEL-2026-4bb57a8098"
+      },
+      {
+        "category": "external",
+        "summary": "Fedora Security Advisory FEDORA-EPEL-2026-551114BD44 vom 2026-12-01",
+        "url": "https://bodhi.fedoraproject.org/updates/FEDORA-EPEL-2026-551114bd44"
+      },
+      {
+        "category": "external",
+        "summary": "Fedora Security Advisory FEDORA-2026-B9214FB4D0 vom 2026-12-01",
+        "url": "https://bodhi.fedoraproject.org/updates/FEDORA-2026-b9214fb4d0"
+      }
+    ],
+    "source_lang": "en-US",
+    "title": "Exim: Schwachstelle ermöglicht Ausführen von beliebigem Programmcode mit Administratorrechten",
+    "tracking": {
+      "current_release_date": "2026-12-01T23:00:00.000+00:00",
+      "generator": {
+        "date": "2026-12-02T10:09:47.224+00:00",
+        "engine": {
+          "name": "BSI-WID",
+          "version": "1.7.0"
+        }
+      },
+      "id": "WID-SEC-W-2026-4830",
+      "initial_release_date": "2026-11-26T23:00:00.000+00:00",
+      "revision_history": [
+        {
+          "date": "2026-11-26T23:00:00.000+00:00",
+          "number": "1",
+          "summary": "Initiale Fassung"
+        },
+        {
+          "date": "2026-11-29T23:00:00.000+00:00",
+          "number": "2",
+          "summary": "Neue Updates aufgenommen"
+        },
+        {
+          "date": "2026-12-01T23:00:00.000+00:00",
+          "number": "3",
+          "summary": "Neue Updates von Fedora aufgenommen"
+        }
+      ],
+      "status": "final",
+      "version": "3"
+    }
+  },
+  "product_tree": {
+    "branches": [
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Fedora Linux",
+            "product": {
+              "name": "Fedora Linux",
+              "product_id": "74178",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:fedoraproject:fedora:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Fedora"
+      },
+      {
+        "branches": [
+          {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "4.100-4.100.1",
+                "product": {
+                  "name": "Open Source Exim 4.100-4.100.1",
+                  "product_id": "T064092",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:exim:exim:4.100_-_4.100.1"
+                  }
+                }
+              },
+              {
+                "category": "product_version_range",
+                "name": "<4.100.2",
+                "product": {
+                  "name": "Open Source Exim <4.100.2",
+                  "product_id": "T064093"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "4.100.2",
+                "product": {
+                  "name": "Open Source Exim 4.100.2",
+                  "product_id": "T064093-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:exim:exim:4.100.2"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "Exim"
+          }
+        ],
+        "category": "vendor",
+        "name": "Open Source"
+      },
+      {
+        "branches": [
+          {
+            "branches": [
+              {
+                "category": "product_version_range",
+                "name": "<11.138.0.29",
+                "product": {
+                  "name": "cPanel cPanel/WHM <11.138.0.29",
+                  "product_id": "T064121"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "11.138.0.29",
+                "product": {
+                  "name": "cPanel cPanel/WHM 11.138.0.29",
+                  "product_id": "T064121-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:cpanel:cpanel_whm:11.138.0.29"
+                  }
+                }
+              },
+              {
+                "category": "product_version_range",
+                "name": "<11.136.0.55",
+                "product": {
+                  "name": "cPanel cPanel/WHM <11.136.0.55",
+                  "product_id": "T064122"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "11.136.0.55",
+                "product": {
+                  "name": "cPanel cPanel/WHM 11.136.0.55",
+                  "product_id": "T064122-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:cpanel:cpanel_whm:11.136.0.55"
+                  }
+                }
+              },
+              {
+                "category": "product_version_range",
+                "name": "<11.134.0.78",
+                "product": {
+                  "name": "cPanel cPanel/WHM <11.134.0.78",
+                  "product_id": "T064123"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "11.134.0.78",
+                "product": {
+                  "name": "cPanel cPanel/WHM 11.134.0.78",
+                  "product_id": "T064123-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:cpanel:cpanel_whm:11.134.0.78"
+                  }
+                }
+              },
+              {
+                "category": "product_version_range",
+                "name": "<11.110.0.165",
+                "product": {
+                  "name": "cPanel cPanel/WHM <11.110.0.165",
+                  "product_id": "T064124"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "11.110.0.165",
+                "product": {
+                  "name": "cPanel cPanel/WHM 11.110.0.165",
+                  "product_id": "T064124-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:cpanel:cpanel_whm:11.110.0.165"
+                  }
+                }
+              },
+              {
+                "category": "product_version_range",
+                "name": "<11.138.1.23",
+                "product": {
+                  "name": "cPanel cPanel/WHM <11.138.1.23",
+                  "product_id": "T064125"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "11.138.1.23",
+                "product": {
+                  "name": "cPanel cPanel/WHM 11.138.1.23",
+                  "product_id": "T064125-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:cpanel:cpanel_whm:11.138.1.23"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "cPanel/WHM"
+          }
+        ],
+        "category": "vendor",
+        "name": "cPanel"
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cve": "CVE-2026-137702",
+      "product_status": {
+        "known_affected": [
+          "T064122",
+          "T064121",
+          "T064093",
+          "74178",
+          "T064092",
+          "T064124",
+          "T064123",
+          "T064125"
+        ]
+      },
+      "release_date": "2026-11-26T23:00:00.000+00:00",
+      "title": "CVE-2026-137702"
+    }
+  ]
+}

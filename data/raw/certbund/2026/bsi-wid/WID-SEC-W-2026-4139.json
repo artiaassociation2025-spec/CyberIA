@@ -289,14 +289,114 @@
         "category": "external",
         "summary": "Red Hat Security Advisory RHSA-2026:102246 vom 2026-11-23",
         "url": "https://access.redhat.com/errata/RHSA-2026:102246"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:22418-1 vom 2026-11-25",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/MMV2NBNZR2BFYH6CACDBZTG7QCE6DADK/"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:22419-1 vom 2026-11-25",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/HYTYRP4KEAZV5AV7WLOJLOP6SV2IY5TO/"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24899-1 vom 2026-11-25",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/030932.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24893-1 vom 2026-11-25",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/030938.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24901-1 vom 2026-11-25",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/030930.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24948-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/030972.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24953-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/030967.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24921-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/030996.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24954-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/030966.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24925-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/030992.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24924-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/030993.html"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:22446-1 vom 2026-11-26",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/WXBVFLVLYVKXUMKM64X36SCWUMBYXSSO/"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:22447-1 vom 2026-11-26",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/NWY6YK2TPAOPKH3NBLBPB63Y5FM4LRO7/"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:12418-1 vom 2026-11-28",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/SSJXWZ22F5VPW572ZW7JNONKMMOTFFNX/"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:12435-1 vom 2026-11-30",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/QF27U6HB4DAQD3ZHECYPATCHBKAKPRQM/"
+      },
+      {
+        "category": "external",
+        "summary": "IBM Security Bulletin 7298902 vom 2026-12-01",
+        "url": "https://www.ibm.com/support/pages/node/7298902"
+      },
+      {
+        "category": "external",
+        "summary": "IBM Security Bulletin 7296967 vom 2026-12-02",
+        "url": "https://www.ibm.com/support/pages/node/7296967"
+      },
+      {
+        "category": "external",
+        "summary": "IBM Security Bulletin 7299259 vom 2026-12-04",
+        "url": "https://www.ibm.com/support/pages/node/7299259"
+      },
+      {
+        "category": "external",
+        "summary": "SolarWinds SEM 2026.4.1 release notes vom 2026-12-08",
+        "url": "https://documentation.solarwinds.com/en/success_center/sem/content/release_notes/sem_2026-4-1_release_notes.htm"
+      },
+      {
+        "category": "external",
+        "summary": "SolarWinds Platform 2026.4.2 release notes vom 2026-12-10",
+        "url": "https://documentation.solarwinds.com/en/success_center/orionplatform/content/release_notes/solarwinds_platform_2026-4-2_release_notes.htm"
       }
     ],
     "source_lang": "en-US",
     "title": "Oracle Java SE and GraalVM, und OpenJDK: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen",
     "tracking": {
-      "current_release_date": "2026-11-22T23:00:00.000+00:00",
+      "current_release_date": "2026-12-10T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-23T10:57:53.570+00:00",
+        "date": "2026-12-11T10:44:50.538+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -389,10 +489,55 @@
           "date": "2026-11-22T23:00:00.000+00:00",
           "number": "17",
           "summary": "Neue Updates von SUSE, Red Hat und openSUSE aufgenommen"
+        },
+        {
+          "date": "2026-11-24T23:00:00.000+00:00",
+          "number": "18",
+          "summary": "Neue Updates von openSUSE aufgenommen"
+        },
+        {
+          "date": "2026-11-25T23:00:00.000+00:00",
+          "number": "19",
+          "summary": "Neue Updates von SUSE aufgenommen"
+        },
+        {
+          "date": "2026-11-26T23:00:00.000+00:00",
+          "number": "20",
+          "summary": "Neue Updates von openSUSE aufgenommen"
+        },
+        {
+          "date": "2026-11-29T23:00:00.000+00:00",
+          "number": "21",
+          "summary": "Neue Updates von openSUSE aufgenommen"
+        },
+        {
+          "date": "2026-11-30T23:00:00.000+00:00",
+          "number": "22",
+          "summary": "Neue Updates von openSUSE aufgenommen"
+        },
+        {
+          "date": "2026-12-01T23:00:00.000+00:00",
+          "number": "23",
+          "summary": "Neue Updates von IBM und IBM-APAR aufgenommen"
+        },
+        {
+          "date": "2026-12-03T23:00:00.000+00:00",
+          "number": "24",
+          "summary": "Neue Updates von IBM aufgenommen"
+        },
+        {
+          "date": "2026-12-08T23:00:00.000+00:00",
+          "number": "25",
+          "summary": "Neue Updates aufgenommen"
+        },
+        {
+          "date": "2026-12-10T23:00:00.000+00:00",
+          "number": "26",
+          "summary": "Neue Updates aufgenommen"
         }
       ],
       "status": "final",
-      "version": "17"
+      "version": "26"
     }
   },
   "product_tree": {
@@ -552,6 +697,23 @@
             }
           },
           {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "Modeler",
+                "product": {
+                  "name": "IBM SPSS Modeler",
+                  "product_id": "T018587",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:ibm:spss:modeler"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "SPSS"
+          },
+          {
             "category": "product_name",
             "name": "IBM Semeru Runtime",
             "product": {
@@ -561,6 +723,62 @@
                 "cpe": "cpe:/a:ibm:semeru_runtime:-"
               }
             }
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "8.5",
+                "product": {
+                  "name": "IBM WebSphere Application Server 8.5",
+                  "product_id": "703851",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:ibm:websphere_application_server:8.5"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "9",
+                "product": {
+                  "name": "IBM WebSphere Application Server 9.0",
+                  "product_id": "953C9865-EC29-4069-BCE6-FA2E36897599",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:ibm:websphere_application_server:9.0"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "WebSphere Application Server"
+          },
+          {
+            "category": "product_name",
+            "name": "IBM WebSphere Application Server Liberty",
+            "product": {
+              "name": "IBM WebSphere Application Server Liberty",
+              "product_id": "T058052",
+              "product_identification_helper": {
+                "cpe": "cpe:/a:ibm:websphere_application_server_liberty:-"
+              }
+            }
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "8.5-8.5.6.3",
+                "product": {
+                  "name": "IBM WebSphere Service Registry and Repository 8.5-8.5.6.3",
+                  "product_id": "T064337",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:ibm:websphere_service_registry_and_repository:8.5_-_8.5.6.3"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "WebSphere Service Registry and Repository"
           }
         ],
         "category": "vendor",
@@ -949,6 +1167,62 @@
       {
         "branches": [
           {
+            "branches": [
+              {
+                "category": "product_version_range",
+                "name": "<2026.4.2",
+                "product": {
+                  "name": "SolarWinds Platform <2026.4.2",
+                  "product_id": "T065028"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "2026.4.2",
+                "product": {
+                  "name": "SolarWinds Platform 2026.4.2",
+                  "product_id": "T065028-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:solarwinds:orion_platform:2026.4.2"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "Platform"
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version_range",
+                "name": "<2026.4.1",
+                "product": {
+                  "name": "SolarWinds Security Event Manager <2026.4.1",
+                  "product_id": "T064700"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "2026.4.1",
+                "product": {
+                  "name": "SolarWinds Security Event Manager 2026.4.1",
+                  "product_id": "T064700-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:solarwinds:security_event_manager:2026.4.1"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "Security Event Manager"
+          }
+        ],
+        "category": "vendor",
+        "name": "SolarWinds"
+      },
+      {
+        "branches": [
+          {
             "category": "product_name",
             "name": "Ubuntu Linux",
             "product": {
@@ -973,10 +1247,14 @@
           "67646",
           "T055946",
           "393401",
+          "703851",
           "978054",
+          "T018587",
           "T062384",
           "T054407",
+          "T058052",
           "T061773",
+          "T064700",
           "T048255",
           "T061774",
           "398363",
@@ -994,7 +1272,9 @@
           "2951",
           "42DA0488-D958-4770-963C-3371DEBA782A",
           "T055947",
+          "953C9865-EC29-4069-BCE6-FA2E36897599",
           "T063027",
+          "T064337",
           "T061784",
           "T062378",
           "777623",
@@ -1002,6 +1282,7 @@
           "T062810",
           "T061781",
           "T062376",
+          "T065028",
           "T061783",
           "T063026",
           "T062377"

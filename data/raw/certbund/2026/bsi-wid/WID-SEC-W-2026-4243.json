@@ -334,14 +334,59 @@
         "category": "external",
         "summary": "Oracle Linux Security Advisory ELSA-2026-98590 vom 2026-11-24",
         "url": "https://linux.oracle.com/errata/ELSA-2026-98590.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:105277 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:105277"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:106676 vom 2026-12-02",
+        "url": "https://access.redhat.com/errata/RHSA-2026:106676"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:106144 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:106144"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:108012 vom 2026-12-03",
+        "url": "https://access.redhat.com/errata/RHSA-2026:108012"
+      },
+      {
+        "category": "external",
+        "summary": "Amazon Linux Security Advisory ALAS2-2026-4158 vom 2026-12-04",
+        "url": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4158.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:109836 vom 2026-12-07",
+        "url": "https://access.redhat.com/errata/RHSA-2026:109836"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:110675 vom 2026-12-08",
+        "url": "https://access.redhat.com/errata/RHSA-2026:110675"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:110678 vom 2026-12-08",
+        "url": "https://access.redhat.com/errata/RHSA-2026:110678"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:110679 vom 2026-12-08",
+        "url": "https://access.redhat.com/errata/RHSA-2026:110679"
       }
     ],
     "source_lang": "en-US",
     "title": "Red Hat Enterprise Linux (pillow and aspell): Mehrere Schwachstellen",
     "tracking": {
-      "current_release_date": "2026-11-23T23:00:00.000+00:00",
+      "current_release_date": "2026-12-08T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-24T12:25:49.598+00:00",
+        "date": "2026-12-09T09:30:33.034+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -429,10 +474,40 @@
           "date": "2026-11-23T23:00:00.000+00:00",
           "number": "16",
           "summary": "Neue Updates von Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-11-30T23:00:00.000+00:00",
+          "number": "17",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-01T23:00:00.000+00:00",
+          "number": "18",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-03T23:00:00.000+00:00",
+          "number": "19",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-06T23:00:00.000+00:00",
+          "number": "20",
+          "summary": "Neue Updates von Amazon aufgenommen"
+        },
+        {
+          "date": "2026-12-07T23:00:00.000+00:00",
+          "number": "21",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-08T23:00:00.000+00:00",
+          "number": "22",
+          "summary": "Neue Updates von Red Hat aufgenommen"
         }
       ],
       "status": "final",
-      "version": "16"
+      "version": "22"
     }
   },
   "product_tree": {
@@ -537,6 +612,17 @@
           },
           {
             "category": "product_name",
+            "name": "Red Hat Quay",
+            "product": {
+              "name": "Red Hat Quay",
+              "product_id": "T063116",
+              "product_identification_helper": {
+                "cpe": "cpe:/a:redhat:quay:-"
+              }
+            }
+          },
+          {
+            "category": "product_name",
             "name": "Red Hat Satellite",
             "product": {
               "name": "Red Hat Satellite",
@@ -607,6 +693,7 @@
           "67646",
           "T055947",
           "T055946",
+          "T063116",
           "74178",
           "398363",
           "T054646",
@@ -626,6 +713,7 @@
           "67646",
           "T055947",
           "T055946",
+          "T063116",
           "74178",
           "398363",
           "T054646",
@@ -645,6 +733,7 @@
           "67646",
           "T055947",
           "T055946",
+          "T063116",
           "74178",
           "398363",
           "T054646",
@@ -664,6 +753,7 @@
           "67646",
           "T055947",
           "T055946",
+          "T063116",
           "74178",
           "398363",
           "T054646",
@@ -683,6 +773,7 @@
           "67646",
           "T055947",
           "T055946",
+          "T063116",
           "74178",
           "398363",
           "T054646",
@@ -702,6 +793,7 @@
           "67646",
           "T055947",
           "T055946",
+          "T063116",
           "74178",
           "398363",
           "T054646",
@@ -721,6 +813,7 @@
           "67646",
           "T055947",
           "T055946",
+          "T063116",
           "74178",
           "398363",
           "T054646",
@@ -740,6 +833,7 @@
           "67646",
           "T055947",
           "T055946",
+          "T063116",
           "74178",
           "398363",
           "T054646",
@@ -759,6 +853,7 @@
           "67646",
           "T055947",
           "T055946",
+          "T063116",
           "74178",
           "398363",
           "T054646",
@@ -778,6 +873,7 @@
           "67646",
           "T055947",
           "T055946",
+          "T063116",
           "74178",
           "398363",
           "T054646",
@@ -797,6 +893,7 @@
           "67646",
           "T055947",
           "T055946",
+          "T063116",
           "74178",
           "398363",
           "T054646",

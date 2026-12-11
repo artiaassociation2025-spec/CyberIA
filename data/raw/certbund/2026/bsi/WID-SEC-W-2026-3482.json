@@ -279,14 +279,44 @@
         "category": "external",
         "summary": "Oracle Linux Security Advisory ELSA-2026-102193 vom 2026-11-24",
         "url": "https://linux.oracle.com/errata/ELSA-2026-102193.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-98582 vom 2026-11-26",
+        "url": "https://oss.oracle.com/pipermail/el-errata/2026-November/023305.html"
+      },
+      {
+        "category": "external",
+        "summary": "NetApp Security Advisory NTAP-20261124-0004 vom 2026-11-27",
+        "url": "https://security.netapp.com/advisory/NTAP-20261124-0004"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-100681 vom 2026-11-26",
+        "url": "https://oss.oracle.com/pipermail/el-errata/2026-November/023286.html"
+      },
+      {
+        "category": "external",
+        "summary": "IBM Security Bulletin 7298854 vom 2026-12-01",
+        "url": "https://www.ibm.com/support/pages/node/7298854"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25175-1 vom 2026-12-08",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031253.html"
+      },
+      {
+        "category": "external",
+        "summary": "Amazon Linux Security Advisory ALAS2-2026-4220 vom 2026-12-11",
+        "url": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4220.html"
       }
     ],
     "source_lang": "en-US",
     "title": "expat: Schwachstelle ermöglicht Manipulation von Daten",
     "tracking": {
-      "current_release_date": "2026-11-23T23:00:00.000+00:00",
+      "current_release_date": "2026-12-10T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-24T12:24:53.314+00:00",
+        "date": "2026-12-11T10:44:18.870+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -439,14 +469,51 @@
           "date": "2026-11-23T23:00:00.000+00:00",
           "number": "29",
           "summary": "Neue Updates von Rocky Enterprise Software Foundation und Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-11-26T23:00:00.000+00:00",
+          "number": "30",
+          "summary": "Neue Updates von Oracle Linux und NetApp aufgenommen"
+        },
+        {
+          "date": "2026-12-01T23:00:00.000+00:00",
+          "number": "31",
+          "summary": "Neue Updates von IBM aufgenommen"
+        },
+        {
+          "date": "2026-12-08T23:00:00.000+00:00",
+          "number": "32",
+          "summary": "Neue Updates von SUSE aufgenommen"
+        },
+        {
+          "date": "2026-12-10T23:00:00.000+00:00",
+          "number": "33",
+          "summary": "Neue Updates von Amazon aufgenommen"
         }
       ],
       "status": "final",
-      "version": "29"
+      "version": "33"
     }
   },
   "product_tree": {
     "branches": [
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Amazon Linux 2",
+            "product": {
+              "name": "Amazon Linux 2",
+              "product_id": "398363",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:amazon:linux_2:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Amazon"
+      },
       {
         "branches": [
           {
@@ -545,6 +612,17 @@
           },
           {
             "category": "product_name",
+            "name": "IBM Power Hardware Management Console",
+            "product": {
+              "name": "IBM Power Hardware Management Console",
+              "product_id": "5114",
+              "product_identification_helper": {
+                "cpe": "cpe:/a:ibm:hardware_management_console:-"
+              }
+            }
+          },
+          {
+            "category": "product_name",
             "name": "IBM Rational ClearCase",
             "product": {
               "name": "IBM Rational ClearCase",
@@ -599,6 +677,29 @@
         ],
         "category": "vendor",
         "name": "Meinberg"
+      },
+      {
+        "branches": [
+          {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "for VMware vSphere",
+                "product": {
+                  "name": "NetApp ActiveIQ Unified Manager for VMware vSphere",
+                  "product_id": "T025152",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:netapp:active_iq_unified_manager:for_vmware_vsphere"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "ActiveIQ Unified Manager"
+          }
+        ],
+        "category": "vendor",
+        "name": "NetApp"
       },
       {
         "branches": [
@@ -750,9 +851,11 @@
         "known_affected": [
           "T056236",
           "T060438",
+          "T025152",
           "T054581",
           "T062646",
           "67646",
+          "5114",
           "T060439",
           "T004019",
           "T055946",
@@ -763,6 +866,7 @@
           "T063231",
           "2951",
           "T004180",
+          "398363",
           "T062645"
         ],
         "last_affected": [

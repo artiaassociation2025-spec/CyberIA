@@ -399,14 +399,44 @@
         "category": "external",
         "summary": "Splunk Security Advisory SVD-2026-1104 vom 2026-11-19",
         "url": "https://advisory.splunk.com/advisories/SVD-2026-1104"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-500688 vom 2026-11-26",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-500688.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:103513 vom 2026-12-03",
+        "url": "https://access.redhat.com/errata/RHSA-2026:103513"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:103508 vom 2026-12-03",
+        "url": "https://access.redhat.com/errata/RHSA-2026:103508"
+      },
+      {
+        "category": "external",
+        "summary": "IBM Security Bulletin 7296782 vom 2026-12-03",
+        "url": "https://www.ibm.com/support/pages/node/7296782"
+      },
+      {
+        "category": "external",
+        "summary": "Insyde Security Advisory INSYDE-SA-2026013 vom 2026-12-08",
+        "url": "https://www.insyde.com/security-pledge/sa-2026013/"
+      },
+      {
+        "category": "external",
+        "summary": "Insyde Security Advisory INSYDE-SA-2026012 vom 2026-12-08",
+        "url": "https://www.insyde.com/security-pledge/sa-2026012/"
       }
     ],
     "source_lang": "en-US",
     "title": "OpenSSL: Mehrere Schwachstellen",
     "tracking": {
-      "current_release_date": "2026-11-18T23:00:00.000+00:00",
+      "current_release_date": "2026-12-08T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-19T09:46:48.531+00:00",
+        "date": "2026-12-09T09:28:10.640+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -564,10 +594,30 @@
           "date": "2026-11-18T23:00:00.000+00:00",
           "number": "30",
           "summary": "Neue Updates von Splunk-SVD aufgenommen"
+        },
+        {
+          "date": "2026-11-29T23:00:00.000+00:00",
+          "number": "31",
+          "summary": "Neue Updates von Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-12-02T23:00:00.000+00:00",
+          "number": "32",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-03T23:00:00.000+00:00",
+          "number": "33",
+          "summary": "Neue Updates von Red Hat und IBM aufgenommen"
+        },
+        {
+          "date": "2026-12-08T23:00:00.000+00:00",
+          "number": "34",
+          "summary": "Neue Updates von Insyde aufgenommen"
         }
       ],
       "status": "final",
-      "version": "30"
+      "version": "34"
     }
   },
   "product_tree": {
@@ -638,6 +688,17 @@
           },
           {
             "branches": [
+              {
+                "category": "product_version",
+                "name": "Dynamic Server",
+                "product": {
+                  "name": "IBM Informix Dynamic Server",
+                  "product_id": "T039902",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:ibm:informix:dynamic_server"
+                  }
+                }
+              },
               {
                 "category": "product_version",
                 "name": "server",
@@ -740,6 +801,113 @@
         ],
         "category": "vendor",
         "name": "IBM"
+      },
+      {
+        "branches": [
+          {
+            "branches": [
+              {
+                "category": "product_version_range",
+                "name": "<05.63.34",
+                "product": {
+                  "name": "Insyde UEFI Firmware <05.63.34",
+                  "product_id": "T064715"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "05.63.34",
+                "product": {
+                  "name": "Insyde UEFI Firmware 05.63.34",
+                  "product_id": "T064715-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/h:insyde:uefi:05.63.34"
+                  }
+                }
+              },
+              {
+                "category": "product_version_range",
+                "name": "<05.56.34",
+                "product": {
+                  "name": "Insyde UEFI Firmware <05.56.34",
+                  "product_id": "T064716"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "05.56.34",
+                "product": {
+                  "name": "Insyde UEFI Firmware 05.56.34",
+                  "product_id": "T064716-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/h:insyde:uefi:05.56.34"
+                  }
+                }
+              },
+              {
+                "category": "product_version_range",
+                "name": "<05.48.34",
+                "product": {
+                  "name": "Insyde UEFI Firmware <05.48.34",
+                  "product_id": "T064717"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "05.48.34",
+                "product": {
+                  "name": "Insyde UEFI Firmware 05.48.34",
+                  "product_id": "T064717-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/h:insyde:uefi:05.48.34"
+                  }
+                }
+              },
+              {
+                "category": "product_version_range",
+                "name": "<05.3A.25",
+                "product": {
+                  "name": "Insyde UEFI Firmware <05.3A.25",
+                  "product_id": "T064718"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "05.3A.25",
+                "product": {
+                  "name": "Insyde UEFI Firmware 05.3A.25",
+                  "product_id": "T064718-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/h:insyde:uefi:05.3a.25"
+                  }
+                }
+              },
+              {
+                "category": "product_version_range",
+                "name": "<05.72.35",
+                "product": {
+                  "name": "Insyde UEFI Firmware <05.72.35",
+                  "product_id": "T064720"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "05.72.35",
+                "product": {
+                  "name": "Insyde UEFI Firmware 05.72.35",
+                  "product_id": "T064720-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/h:insyde:uefi:05.72.35"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "UEFI Firmware"
+          }
+        ],
+        "category": "vendor",
+        "name": "Insyde"
       },
       {
         "branches": [
@@ -932,6 +1100,23 @@
                 "cpe": "cpe:/o:redhat:enterprise_linux:-"
               }
             }
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "Container Platform",
+                "product": {
+                  "name": "Red Hat OpenShift Container Platform",
+                  "product_id": "T040130",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:redhat:openshift:container_platform"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "OpenShift"
           }
         ],
         "category": "vendor",
@@ -1097,25 +1282,32 @@
       "product_status": {
         "known_affected": [
           "T056236",
+          "T064718",
           "542823",
+          "T064715",
           "67646",
+          "T064717",
+          "T064716",
           "T055946",
           "918504",
           "T055329",
           "T036688",
           "1174902",
           "1139691",
+          "T040130",
           "T063357",
           "T063358",
           "398363",
           "T062986",
           "T063354",
           "T063355",
+          "T064720",
           "T063356",
           "T058646",
           "T058645",
           "T058648",
           "T058647",
+          "T039902",
           "T054581",
           "T058649",
           "434967",
@@ -1135,25 +1327,32 @@
       "product_status": {
         "known_affected": [
           "T056236",
+          "T064718",
           "542823",
+          "T064715",
           "67646",
+          "T064717",
+          "T064716",
           "T055946",
           "918504",
           "T055329",
           "T036688",
           "1174902",
           "1139691",
+          "T040130",
           "T063357",
           "T063358",
           "398363",
           "T062986",
           "T063354",
           "T063355",
+          "T064720",
           "T063356",
           "T058646",
           "T058645",
           "T058648",
           "T058647",
+          "T039902",
           "T054581",
           "T058649",
           "434967",
@@ -1173,25 +1372,32 @@
       "product_status": {
         "known_affected": [
           "T056236",
+          "T064718",
           "542823",
+          "T064715",
           "67646",
+          "T064717",
+          "T064716",
           "T055946",
           "918504",
           "T055329",
           "T036688",
           "1174902",
           "1139691",
+          "T040130",
           "T063357",
           "T063358",
           "398363",
           "T062986",
           "T063354",
           "T063355",
+          "T064720",
           "T063356",
           "T058646",
           "T058645",
           "T058648",
           "T058647",
+          "T039902",
           "T054581",
           "T058649",
           "434967",
@@ -1211,25 +1417,32 @@
       "product_status": {
         "known_affected": [
           "T056236",
+          "T064718",
           "542823",
+          "T064715",
           "67646",
+          "T064717",
+          "T064716",
           "T055946",
           "918504",
           "T055329",
           "T036688",
           "1174902",
           "1139691",
+          "T040130",
           "T063357",
           "T063358",
           "398363",
           "T062986",
           "T063354",
           "T063355",
+          "T064720",
           "T063356",
           "T058646",
           "T058645",
           "T058648",
           "T058647",
+          "T039902",
           "T054581",
           "T058649",
           "434967",
@@ -1249,25 +1462,32 @@
       "product_status": {
         "known_affected": [
           "T056236",
+          "T064718",
           "542823",
+          "T064715",
           "67646",
+          "T064717",
+          "T064716",
           "T055946",
           "918504",
           "T055329",
           "T036688",
           "1174902",
           "1139691",
+          "T040130",
           "T063357",
           "T063358",
           "398363",
           "T062986",
           "T063354",
           "T063355",
+          "T064720",
           "T063356",
           "T058646",
           "T058645",
           "T058648",
           "T058647",
+          "T039902",
           "T054581",
           "T058649",
           "434967",
@@ -1287,25 +1507,32 @@
       "product_status": {
         "known_affected": [
           "T056236",
+          "T064718",
           "542823",
+          "T064715",
           "67646",
+          "T064717",
+          "T064716",
           "T055946",
           "918504",
           "T055329",
           "T036688",
           "1174902",
           "1139691",
+          "T040130",
           "T063357",
           "T063358",
           "398363",
           "T062986",
           "T063354",
           "T063355",
+          "T064720",
           "T063356",
           "T058646",
           "T058645",
           "T058648",
           "T058647",
+          "T039902",
           "T054581",
           "T058649",
           "434967",
@@ -1325,25 +1552,32 @@
       "product_status": {
         "known_affected": [
           "T056236",
+          "T064718",
           "542823",
+          "T064715",
           "67646",
+          "T064717",
+          "T064716",
           "T055946",
           "918504",
           "T055329",
           "T036688",
           "1174902",
           "1139691",
+          "T040130",
           "T063357",
           "T063358",
           "398363",
           "T062986",
           "T063354",
           "T063355",
+          "T064720",
           "T063356",
           "T058646",
           "T058645",
           "T058648",
           "T058647",
+          "T039902",
           "T054581",
           "T058649",
           "434967",
@@ -1363,25 +1597,32 @@
       "product_status": {
         "known_affected": [
           "T056236",
+          "T064718",
           "542823",
+          "T064715",
           "67646",
+          "T064717",
+          "T064716",
           "T055946",
           "918504",
           "T055329",
           "T036688",
           "1174902",
           "1139691",
+          "T040130",
           "T063357",
           "T063358",
           "398363",
           "T062986",
           "T063354",
           "T063355",
+          "T064720",
           "T063356",
           "T058646",
           "T058645",
           "T058648",
           "T058647",
+          "T039902",
           "T054581",
           "T058649",
           "434967",
@@ -1401,25 +1642,32 @@
       "product_status": {
         "known_affected": [
           "T056236",
+          "T064718",
           "542823",
+          "T064715",
           "67646",
+          "T064717",
+          "T064716",
           "T055946",
           "918504",
           "T055329",
           "T036688",
           "1174902",
           "1139691",
+          "T040130",
           "T063357",
           "T063358",
           "398363",
           "T062986",
           "T063354",
           "T063355",
+          "T064720",
           "T063356",
           "T058646",
           "T058645",
           "T058648",
           "T058647",
+          "T039902",
           "T054581",
           "T058649",
           "434967",

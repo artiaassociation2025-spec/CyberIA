@@ -374,14 +374,94 @@
         "category": "external",
         "summary": "Red Hat Security Advisory RHSA-2026:102859 vom 2026-11-24",
         "url": "https://access.redhat.com/errata/RHSA-2026:102859"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-98615 vom 2026-11-24",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-98615.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:5495-1 vom 2026-11-27",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031039.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24974-1 vom 2026-11-30",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031066.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104720 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104720"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-58902 vom 2026-11-30",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-58902.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104706 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104706"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:12477-1 vom 2026-12-05",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/LUIXGBVRP2TW2U2EW5KZV2BU52TMQFHU/"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:22468-1 vom 2026-12-06",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/L6KT5UKKLSDNVB22JDKOA4BPSV5AYWMB/"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:110507 vom 2026-12-08",
+        "url": "https://access.redhat.com/errata/RHSA-2026:110507"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:109641 vom 2026-12-08",
+        "url": "https://access.redhat.com/errata/RHSA-2026:109641"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:109643 vom 2026-12-08",
+        "url": "https://access.redhat.com/errata/RHSA-2026:109643"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:110506 vom 2026-12-08",
+        "url": "https://access.redhat.com/errata/RHSA-2026:110506"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:110505 vom 2026-12-08",
+        "url": "https://access.redhat.com/errata/RHSA-2026:110505"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:109647 vom 2026-12-08",
+        "url": "https://access.redhat.com/errata/RHSA-2026:109647"
+      },
+      {
+        "category": "external",
+        "summary": "Ubuntu Security Notice USN-9531-1 vom 2026-12-08",
+        "url": "https://ubuntu.com/security/notices/USN-9531-1"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25114-1 vom 2026-12-08",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031307.html"
       }
     ],
     "source_lang": "en-US",
     "title": "CPython: Mehrere Schwachstellen",
     "tracking": {
-      "current_release_date": "2026-11-23T23:00:00.000+00:00",
+      "current_release_date": "2026-12-08T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-24T12:25:11.331+00:00",
+        "date": "2026-12-09T09:29:56.829+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -519,10 +599,40 @@
           "date": "2026-11-23T23:00:00.000+00:00",
           "number": "26",
           "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-11-24T23:00:00.000+00:00",
+          "number": "27",
+          "summary": "Neue Updates von Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-11-29T23:00:00.000+00:00",
+          "number": "28",
+          "summary": "Neue Updates von SUSE aufgenommen"
+        },
+        {
+          "date": "2026-11-30T23:00:00.000+00:00",
+          "number": "29",
+          "summary": "Neue Updates von Red Hat und Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-12-06T23:00:00.000+00:00",
+          "number": "30",
+          "summary": "Neue Updates von openSUSE aufgenommen"
+        },
+        {
+          "date": "2026-12-07T23:00:00.000+00:00",
+          "number": "31",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-08T23:00:00.000+00:00",
+          "number": "32",
+          "summary": "Neue Updates von SUSE aufgenommen"
         }
       ],
       "status": "final",
-      "version": "26"
+      "version": "32"
     }
   },
   "product_tree": {
@@ -719,6 +829,23 @@
         ],
         "category": "vendor",
         "name": "SUSE"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Ubuntu Linux",
+            "product": {
+              "name": "Ubuntu Linux",
+              "product_id": "T055947",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:canonical:ubuntu_linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Ubuntu"
       }
     ]
   },
@@ -732,6 +859,7 @@
           "2951",
           "T054581",
           "67646",
+          "T055947",
           "T025631",
           "T055946",
           "74178",
@@ -752,6 +880,7 @@
           "2951",
           "T054581",
           "67646",
+          "T055947",
           "T025631",
           "T055946",
           "74178",

@@ -54,14 +54,39 @@
         "category": "external",
         "summary": "FreeRDP 3.33.0 release notes vom 2026-11-01",
         "url": "https://www.freerdp.com/2026/11/02/3_33_0-release"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:106835 vom 2026-12-02",
+        "url": "https://access.redhat.com/errata/RHSA-2026:106835"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-106835 vom 2026-12-02",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-106835.html"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2026:106835 vom 2026-12-03",
+        "url": "https://errata.build.resf.org/RLSA-2026:106835"
+      },
+      {
+        "category": "external",
+        "summary": "Debian Security Advisory DLA-4969 vom 2026-12-06",
+        "url": "https://lists.debian.org/debian-lts-announce/2026/12/msg00011.html"
+      },
+      {
+        "category": "external",
+        "summary": "Amazon Linux Security Advisory ALAS2-2026-4182 vom 2026-12-04",
+        "url": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4182.html"
       }
     ],
     "source_lang": "en-US",
     "title": "FreeRDP: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff",
     "tracking": {
-      "current_release_date": "2026-11-22T23:00:00.000+00:00",
+      "current_release_date": "2026-12-06T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-23T10:01:59.993+00:00",
+        "date": "2026-12-07T11:16:19.498+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -84,14 +109,73 @@
           "date": "2026-11-22T23:00:00.000+00:00",
           "number": "3",
           "summary": "Referenz(en) aufgenommen: EUVD-2026-132810, CVE-2026-134763"
+        },
+        {
+          "date": "2026-11-25T23:00:00.000+00:00",
+          "number": "4",
+          "summary": "Referenz(en) aufgenommen: EUVD-2026-135769, CVE-2026-137077"
+        },
+        {
+          "date": "2026-11-26T23:00:00.000+00:00",
+          "number": "5",
+          "summary": "Referenz(en) aufgenommen: EUVD-2026-136619, CVE-2026-137455, EUVD-2026-136616, CVE-2026-137458, EUVD-2026-136615, CVE-2026-137459, EUVD-2026-136614, CVE-2026-137460, EUVD-2026-136613, CVE-2026-137461, EUVD-2026-136612, CVE-2026-137462, EUVD-2026-136618, CVE-2026-137456, EUVD-2026-136617, CVE-2026-137457, EUVD-2026-136621, CVE-2026-137453, EUVD-2026-136620, CVE-2026-137454"
+        },
+        {
+          "date": "2026-12-01T23:00:00.000+00:00",
+          "number": "6",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-02T23:00:00.000+00:00",
+          "number": "7",
+          "summary": "Neue Updates von Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-12-06T23:00:00.000+00:00",
+          "number": "8",
+          "summary": "Neue Updates von Debian und Amazon aufgenommen"
         }
       ],
       "status": "final",
-      "version": "3"
+      "version": "8"
     }
   },
   "product_tree": {
     "branches": [
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Amazon Linux 2",
+            "product": {
+              "name": "Amazon Linux 2",
+              "product_id": "398363",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:amazon:linux_2:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Amazon"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Debian Linux",
+            "product": {
+              "name": "Debian Linux",
+              "product_id": "2951",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:debian:debian_linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Debian"
+      },
       {
         "branches": [
           {
@@ -122,6 +206,57 @@
         ],
         "category": "vendor",
         "name": "Open Source"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Oracle Linux",
+            "product": {
+              "name": "Oracle Linux",
+              "product_id": "T056236",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:oracle:linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Oracle"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "RESF Rocky Linux",
+            "product": {
+              "name": "RESF Rocky Linux",
+              "product_id": "T054581",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:resf:rocky_linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "RESF"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Red Hat Enterprise Linux",
+            "product": {
+              "name": "Red Hat Enterprise Linux",
+              "product_id": "67646",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:redhat:enterprise_linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Red Hat"
       }
     ]
   },
@@ -130,7 +265,12 @@
       "cve": "CVE-2026-125394",
       "product_status": {
         "known_affected": [
-          "T062309"
+          "T056236",
+          "T062309",
+          "2951",
+          "T054581",
+          "67646",
+          "398363"
         ]
       },
       "release_date": "2026-11-01T23:00:00.000+00:00",
@@ -140,11 +280,181 @@
       "cve": "CVE-2026-134763",
       "product_status": {
         "known_affected": [
-          "T062309"
+          "T056236",
+          "T062309",
+          "2951",
+          "T054581",
+          "67646",
+          "398363"
         ]
       },
       "release_date": "2026-11-01T23:00:00.000+00:00",
       "title": "CVE-2026-134763"
+    },
+    {
+      "cve": "CVE-2026-137077",
+      "product_status": {
+        "known_affected": [
+          "T056236",
+          "T062309",
+          "2951",
+          "T054581",
+          "67646",
+          "398363"
+        ]
+      },
+      "release_date": "2026-11-01T23:00:00.000+00:00",
+      "title": "CVE-2026-137077"
+    },
+    {
+      "cve": "CVE-2026-137453",
+      "product_status": {
+        "known_affected": [
+          "T056236",
+          "T062309",
+          "2951",
+          "T054581",
+          "67646",
+          "398363"
+        ]
+      },
+      "release_date": "2026-11-01T23:00:00.000+00:00",
+      "title": "CVE-2026-137453"
+    },
+    {
+      "cve": "CVE-2026-137454",
+      "product_status": {
+        "known_affected": [
+          "T056236",
+          "T062309",
+          "2951",
+          "T054581",
+          "67646",
+          "398363"
+        ]
+      },
+      "release_date": "2026-11-01T23:00:00.000+00:00",
+      "title": "CVE-2026-137454"
+    },
+    {
+      "cve": "CVE-2026-137455",
+      "product_status": {
+        "known_affected": [
+          "T056236",
+          "T062309",
+          "2951",
+          "T054581",
+          "67646",
+          "398363"
+        ]
+      },
+      "release_date": "2026-11-01T23:00:00.000+00:00",
+      "title": "CVE-2026-137455"
+    },
+    {
+      "cve": "CVE-2026-137456",
+      "product_status": {
+        "known_affected": [
+          "T056236",
+          "T062309",
+          "2951",
+          "T054581",
+          "67646",
+          "398363"
+        ]
+      },
+      "release_date": "2026-11-01T23:00:00.000+00:00",
+      "title": "CVE-2026-137456"
+    },
+    {
+      "cve": "CVE-2026-137457",
+      "product_status": {
+        "known_affected": [
+          "T056236",
+          "T062309",
+          "2951",
+          "T054581",
+          "67646",
+          "398363"
+        ]
+      },
+      "release_date": "2026-11-01T23:00:00.000+00:00",
+      "title": "CVE-2026-137457"
+    },
+    {
+      "cve": "CVE-2026-137458",
+      "product_status": {
+        "known_affected": [
+          "T056236",
+          "T062309",
+          "2951",
+          "T054581",
+          "67646",
+          "398363"
+        ]
+      },
+      "release_date": "2026-11-01T23:00:00.000+00:00",
+      "title": "CVE-2026-137458"
+    },
+    {
+      "cve": "CVE-2026-137459",
+      "product_status": {
+        "known_affected": [
+          "T056236",
+          "T062309",
+          "2951",
+          "T054581",
+          "67646",
+          "398363"
+        ]
+      },
+      "release_date": "2026-11-01T23:00:00.000+00:00",
+      "title": "CVE-2026-137459"
+    },
+    {
+      "cve": "CVE-2026-137460",
+      "product_status": {
+        "known_affected": [
+          "T056236",
+          "T062309",
+          "2951",
+          "T054581",
+          "67646",
+          "398363"
+        ]
+      },
+      "release_date": "2026-11-01T23:00:00.000+00:00",
+      "title": "CVE-2026-137460"
+    },
+    {
+      "cve": "CVE-2026-137461",
+      "product_status": {
+        "known_affected": [
+          "T056236",
+          "T062309",
+          "2951",
+          "T054581",
+          "67646",
+          "398363"
+        ]
+      },
+      "release_date": "2026-11-01T23:00:00.000+00:00",
+      "title": "CVE-2026-137461"
+    },
+    {
+      "cve": "CVE-2026-137462",
+      "product_status": {
+        "known_affected": [
+          "T056236",
+          "T062309",
+          "2951",
+          "T054581",
+          "67646",
+          "398363"
+        ]
+      },
+      "release_date": "2026-11-01T23:00:00.000+00:00",
+      "title": "CVE-2026-137462"
     }
   ]
 }

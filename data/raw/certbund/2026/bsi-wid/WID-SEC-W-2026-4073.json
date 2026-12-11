@@ -119,14 +119,49 @@
         "category": "external",
         "summary": "openSUSE Security Update OPENSUSE-SU-2026:12257-1 vom 2026-11-09",
         "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/FMCLZCSZHX23UO3AV3JKGCMIW35GUPPP/"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:5568-1 vom 2026-11-30",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031099.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:5573-1 vom 2026-11-30",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/031094.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25055-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031182.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24988-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031216.html"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:22478-1 vom 2026-12-06",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/PJUGCFOHFVWNJ2WAOOH5UOSPXDTVJGJQ/"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25124-1 vom 2026-12-08",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031300.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25177-1 vom 2026-12-08",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031252.html"
       }
     ],
     "source_lang": "en-US",
     "title": "Unbound: Mehrere Schwachstellen",
     "tracking": {
-      "current_release_date": "2026-11-09T23:00:00.000+00:00",
+      "current_release_date": "2026-12-08T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-10T10:13:21.503+00:00",
+        "date": "2026-12-09T09:30:19.285+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -159,10 +194,25 @@
           "date": "2026-11-09T23:00:00.000+00:00",
           "number": "5",
           "summary": "Neue Updates von openSUSE aufgenommen"
+        },
+        {
+          "date": "2026-11-30T23:00:00.000+00:00",
+          "number": "6",
+          "summary": "Neue Updates von SUSE aufgenommen"
+        },
+        {
+          "date": "2026-12-06T23:00:00.000+00:00",
+          "number": "7",
+          "summary": "Neue Updates von SUSE und openSUSE aufgenommen"
+        },
+        {
+          "date": "2026-12-08T23:00:00.000+00:00",
+          "number": "8",
+          "summary": "Neue Updates von SUSE aufgenommen"
         }
       ],
       "status": "final",
-      "version": "5"
+      "version": "8"
     }
   },
   "product_tree": {
@@ -234,6 +284,17 @@
       },
       {
         "branches": [
+          {
+            "category": "product_name",
+            "name": "SUSE Linux",
+            "product": {
+              "name": "SUSE Linux",
+              "product_id": "T054646",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:suse:suse_linux:-"
+              }
+            }
+          },
           {
             "category": "product_name",
             "name": "SUSE openSUSE",
@@ -330,6 +391,7 @@
           "T061855",
           "T055946",
           "74178",
+          "T054646",
           "T061853",
           "T061593"
         ]
@@ -346,6 +408,7 @@
           "T061855",
           "T055946",
           "74178",
+          "T054646",
           "T061853",
           "T061593"
         ]
@@ -362,6 +425,7 @@
           "T061855",
           "T055946",
           "74178",
+          "T054646",
           "T061853",
           "T061593"
         ]
@@ -378,6 +442,7 @@
           "T061855",
           "T055946",
           "74178",
+          "T054646",
           "T061853",
           "T061593"
         ]
@@ -394,6 +459,7 @@
           "T061855",
           "T055946",
           "74178",
+          "T054646",
           "T061853",
           "T061593"
         ]

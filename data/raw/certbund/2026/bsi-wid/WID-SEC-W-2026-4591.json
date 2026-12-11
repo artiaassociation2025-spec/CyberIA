@@ -64,14 +64,34 @@
         "category": "external",
         "summary": "Debian Security Advisory DSA-6635 vom 2026-11-19",
         "url": "https://security-tracker.debian.org/tracker/DSA-6635-1"
+      },
+      {
+        "category": "external",
+        "summary": "Debian Security Advisory DLA-4953 vom 2026-11-30",
+        "url": "https://lists.debian.org/debian-lts-announce/2026/11/msg00083.html"
+      },
+      {
+        "category": "external",
+        "summary": "Amazon Linux Security Advisory ALAS2LIBREOFFICE-2026-012 vom 2026-12-04",
+        "url": "https://alas.aws.amazon.com/AL2/ALAS2LIBREOFFICE-2026-012.html"
+      },
+      {
+        "category": "external",
+        "summary": "Ubuntu Security Notice USN-9582-1 vom 2026-12-07",
+        "url": "https://ubuntu.com/security/notices/USN-9582-1"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:22735-1 vom 2026-12-10",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/PNZFS2SYW3OFJU45T66XBA63AM46RND3/"
       }
     ],
     "source_lang": "en-US",
     "title": "LibreOffice: Mehrere Schwachstellen",
     "tracking": {
-      "current_release_date": "2026-11-18T23:00:00.000+00:00",
+      "current_release_date": "2026-12-10T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-19T09:17:06.319+00:00",
+        "date": "2026-12-11T10:45:20.122+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -94,14 +114,56 @@
           "date": "2026-11-18T23:00:00.000+00:00",
           "number": "3",
           "summary": "Neue Updates von Debian aufgenommen"
+        },
+        {
+          "date": "2026-11-30T23:00:00.000+00:00",
+          "number": "4",
+          "summary": "Neue Updates von Debian aufgenommen"
+        },
+        {
+          "date": "2026-12-03T23:00:00.000+00:00",
+          "number": "5",
+          "summary": "Referenz(en) aufgenommen: ZDI-26-1173, ZDI-CAN-29454, ZDI-26-1174, ZDI-CAN-31151, ZDI-26-1177, ZDI-CAN-31152, ZDI-26-1178, ZDI-CAN-31053"
+        },
+        {
+          "date": "2026-12-06T23:00:00.000+00:00",
+          "number": "6",
+          "summary": "Neue Updates von Amazon aufgenommen"
+        },
+        {
+          "date": "2026-12-07T23:00:00.000+00:00",
+          "number": "7",
+          "summary": "Neue Updates von Ubuntu aufgenommen"
+        },
+        {
+          "date": "2026-12-10T23:00:00.000+00:00",
+          "number": "8",
+          "summary": "Neue Updates von openSUSE aufgenommen"
         }
       ],
       "status": "final",
-      "version": "3"
+      "version": "8"
     }
   },
   "product_tree": {
     "branches": [
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Amazon Linux 2",
+            "product": {
+              "name": "Amazon Linux 2",
+              "product_id": "398363",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:amazon:linux_2:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Amazon"
+      },
       {
         "branches": [
           {
@@ -168,6 +230,40 @@
         ],
         "category": "vendor",
         "name": "Open Source"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "SUSE openSUSE",
+            "product": {
+              "name": "SUSE openSUSE",
+              "product_id": "T055946",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:suse:opensuse:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "SUSE"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Ubuntu Linux",
+            "product": {
+              "name": "Ubuntu Linux",
+              "product_id": "T055947",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:canonical:ubuntu_linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Ubuntu"
       }
     ]
   },
@@ -178,6 +274,9 @@
         "known_affected": [
           "T063198",
           "2951",
+          "T055947",
+          "T055946",
+          "398363",
           "T063199"
         ]
       },
@@ -190,6 +289,9 @@
         "known_affected": [
           "T063198",
           "2951",
+          "T055947",
+          "T055946",
+          "398363",
           "T063199"
         ]
       },
@@ -202,6 +304,9 @@
         "known_affected": [
           "T063198",
           "2951",
+          "T055947",
+          "T055946",
+          "398363",
           "T063199"
         ]
       },
@@ -214,6 +319,9 @@
         "known_affected": [
           "T063198",
           "2951",
+          "T055947",
+          "T055946",
+          "398363",
           "T063199"
         ]
       },
@@ -226,6 +334,9 @@
         "known_affected": [
           "T063198",
           "2951",
+          "T055947",
+          "T055946",
+          "398363",
           "T063199"
         ]
       },
@@ -238,6 +349,9 @@
         "known_affected": [
           "T063198",
           "2951",
+          "T055947",
+          "T055946",
+          "398363",
           "T063199"
         ]
       },
@@ -250,6 +364,9 @@
         "known_affected": [
           "T063198",
           "2951",
+          "T055947",
+          "T055946",
+          "398363",
           "T063199"
         ]
       },
@@ -262,6 +379,9 @@
         "known_affected": [
           "T063198",
           "2951",
+          "T055947",
+          "T055946",
+          "398363",
           "T063199"
         ]
       },
@@ -274,6 +394,9 @@
         "known_affected": [
           "T063198",
           "2951",
+          "T055947",
+          "T055946",
+          "398363",
           "T063199"
         ]
       },
@@ -286,6 +409,9 @@
         "known_affected": [
           "T063198",
           "2951",
+          "T055947",
+          "T055946",
+          "398363",
           "T063199"
         ]
       },
@@ -298,6 +424,9 @@
         "known_affected": [
           "T063198",
           "2951",
+          "T055947",
+          "T055946",
+          "398363",
           "T063199"
         ]
       },
@@ -310,6 +439,9 @@
         "known_affected": [
           "T063198",
           "2951",
+          "T055947",
+          "T055946",
+          "398363",
           "T063199"
         ]
       },
@@ -322,6 +454,9 @@
         "known_affected": [
           "T063198",
           "2951",
+          "T055947",
+          "T055946",
+          "398363",
           "T063199"
         ]
       },
@@ -334,6 +469,9 @@
         "known_affected": [
           "T063198",
           "2951",
+          "T055947",
+          "T055946",
+          "398363",
           "T063199"
         ]
       },
@@ -346,6 +484,9 @@
         "known_affected": [
           "T063198",
           "2951",
+          "T055947",
+          "T055946",
+          "398363",
           "T063199"
         ]
       },
@@ -358,6 +499,9 @@
         "known_affected": [
           "T063198",
           "2951",
+          "T055947",
+          "T055946",
+          "398363",
           "T063199"
         ]
       },
@@ -370,6 +514,9 @@
         "known_affected": [
           "T063198",
           "2951",
+          "T055947",
+          "T055946",
+          "398363",
           "T063199"
         ]
       },
@@ -382,6 +529,9 @@
         "known_affected": [
           "T063198",
           "2951",
+          "T055947",
+          "T055946",
+          "398363",
           "T063199"
         ]
       },
@@ -394,6 +544,9 @@
         "known_affected": [
           "T063198",
           "2951",
+          "T055947",
+          "T055946",
+          "398363",
           "T063199"
         ]
       },

@@ -644,14 +644,74 @@
         "category": "external",
         "summary": "Rocky Linux Security Advisory RLSA-2026:100686 vom 2026-11-21",
         "url": "https://errata.build.resf.org/RLSA-2026:100686"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:103305 vom 2026-11-24",
+        "url": "https://access.redhat.com/errata/RHSA-2026:103305"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-100685 vom 2026-11-26",
+        "url": "https://oss.oracle.com/pipermail/el-errata/2026-November/023288.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:102895 vom 2026-11-30",
+        "url": "https://access.redhat.com/errata/RHSA-2026:102895"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:102911 vom 2026-11-30",
+        "url": "https://access.redhat.com/errata/RHSA-2026:102911"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:102893 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:102893"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:102913 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:102913"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:106934 vom 2026-12-02",
+        "url": "https://access.redhat.com/errata/RHSA-2026:106934"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:22513-1 vom 2026-12-06",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/NK3ADYRCXADUMAWQS5RJTULR2RG3XUA7/"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:109352 vom 2026-12-07",
+        "url": "https://access.redhat.com/errata/RHSA-2026:109352"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:109372 vom 2026-12-07",
+        "url": "https://access.redhat.com/errata/RHSA-2026:109372"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:22590-1 vom 2026-12-08",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/K7252MYSVT3723V3V6U56UPMC677HCMX/"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25173-1 vom 2026-12-08",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031255.html"
       }
     ],
     "source_lang": "en-US",
     "title": "cURL: Mehrere Schwachstellen",
     "tracking": {
-      "current_release_date": "2026-11-22T23:00:00.000+00:00",
+      "current_release_date": "2026-12-08T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-23T09:56:28.714+00:00",
+        "date": "2026-12-09T09:26:01.453+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -919,10 +979,45 @@
           "date": "2026-11-22T23:00:00.000+00:00",
           "number": "52",
           "summary": "Neue Updates von Oracle Linux und Rocky Enterprise Software Foundation aufgenommen"
+        },
+        {
+          "date": "2026-11-24T23:00:00.000+00:00",
+          "number": "53",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-11-26T23:00:00.000+00:00",
+          "number": "54",
+          "summary": "Neue Updates von Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-11-30T23:00:00.000+00:00",
+          "number": "55",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-01T23:00:00.000+00:00",
+          "number": "56",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-02T23:00:00.000+00:00",
+          "number": "57",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-06T23:00:00.000+00:00",
+          "number": "58",
+          "summary": "Neue Updates von openSUSE aufgenommen"
+        },
+        {
+          "date": "2026-12-08T23:00:00.000+00:00",
+          "number": "59",
+          "summary": "Neue Updates von openSUSE und SUSE aufgenommen"
         }
       ],
       "status": "final",
-      "version": "52"
+      "version": "59"
     }
   },
   "product_tree": {
@@ -1263,6 +1358,23 @@
                 "cpe": "cpe:/a:redhat:jboss_core_services:-"
               }
             }
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "Container Platform",
+                "product": {
+                  "name": "Red Hat OpenShift Container Platform",
+                  "product_id": "T040130",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:redhat:openshift:container_platform"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "OpenShift"
           }
         ],
         "category": "vendor",
@@ -1278,6 +1390,17 @@
               "product_id": "T054646",
               "product_identification_helper": {
                 "cpe": "cpe:/o:suse:suse_linux:-"
+              }
+            }
+          },
+          {
+            "category": "product_name",
+            "name": "SUSE openSUSE",
+            "product": {
+              "name": "SUSE openSUSE",
+              "product_id": "T055946",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:suse:opensuse:-"
               }
             }
           }
@@ -1398,28 +1521,30 @@
       "product_status": {
         "known_affected": [
           "T056236",
-          "T033788",
-          "T058846",
           "T058878",
-          "T054581",
-          "T062646",
           "67646",
           "T012412",
-          "T056848",
+          "T055946",
           "74178",
-          "T054646",
           "T036688",
           "T055763",
           "1139691",
-          "2951",
-          "T000126",
+          "T040130",
           "T060760",
           "398363",
-          "T049210",
           "T062645",
           "T060763",
           "T060762",
-          "T060761"
+          "T060761",
+          "T033788",
+          "T058846",
+          "T054581",
+          "T062646",
+          "T056848",
+          "T054646",
+          "2951",
+          "T000126",
+          "T049210"
         ]
       },
       "release_date": "2026-06-24T22:00:00.000+00:00",
@@ -1430,28 +1555,30 @@
       "product_status": {
         "known_affected": [
           "T056236",
-          "T033788",
-          "T058846",
           "T058878",
-          "T054581",
-          "T062646",
           "67646",
           "T012412",
-          "T056848",
+          "T055946",
           "74178",
-          "T054646",
           "T036688",
           "T055763",
           "1139691",
-          "2951",
-          "T000126",
+          "T040130",
           "T060760",
           "398363",
-          "T049210",
           "T062645",
           "T060763",
           "T060762",
-          "T060761"
+          "T060761",
+          "T033788",
+          "T058846",
+          "T054581",
+          "T062646",
+          "T056848",
+          "T054646",
+          "2951",
+          "T000126",
+          "T049210"
         ]
       },
       "release_date": "2026-06-24T22:00:00.000+00:00",
@@ -1462,28 +1589,30 @@
       "product_status": {
         "known_affected": [
           "T056236",
-          "T033788",
-          "T058846",
           "T058878",
-          "T054581",
-          "T062646",
           "67646",
           "T012412",
-          "T056848",
+          "T055946",
           "74178",
-          "T054646",
           "T036688",
           "T055763",
           "1139691",
-          "2951",
-          "T000126",
+          "T040130",
           "T060760",
           "398363",
-          "T049210",
           "T062645",
           "T060763",
           "T060762",
-          "T060761"
+          "T060761",
+          "T033788",
+          "T058846",
+          "T054581",
+          "T062646",
+          "T056848",
+          "T054646",
+          "2951",
+          "T000126",
+          "T049210"
         ]
       },
       "release_date": "2026-06-24T22:00:00.000+00:00",
@@ -1494,28 +1623,30 @@
       "product_status": {
         "known_affected": [
           "T056236",
-          "T033788",
-          "T058846",
           "T058878",
-          "T054581",
-          "T062646",
           "67646",
           "T012412",
-          "T056848",
+          "T055946",
           "74178",
-          "T054646",
           "T036688",
           "T055763",
           "1139691",
-          "2951",
-          "T000126",
+          "T040130",
           "T060760",
           "398363",
-          "T049210",
           "T062645",
           "T060763",
           "T060762",
-          "T060761"
+          "T060761",
+          "T033788",
+          "T058846",
+          "T054581",
+          "T062646",
+          "T056848",
+          "T054646",
+          "2951",
+          "T000126",
+          "T049210"
         ]
       },
       "release_date": "2026-06-24T22:00:00.000+00:00",
@@ -1526,28 +1657,30 @@
       "product_status": {
         "known_affected": [
           "T056236",
-          "T033788",
-          "T058846",
           "T058878",
-          "T054581",
-          "T062646",
           "67646",
           "T012412",
-          "T056848",
+          "T055946",
           "74178",
-          "T054646",
           "T036688",
           "T055763",
           "1139691",
-          "2951",
-          "T000126",
+          "T040130",
           "T060760",
           "398363",
-          "T049210",
           "T062645",
           "T060763",
           "T060762",
-          "T060761"
+          "T060761",
+          "T033788",
+          "T058846",
+          "T054581",
+          "T062646",
+          "T056848",
+          "T054646",
+          "2951",
+          "T000126",
+          "T049210"
         ]
       },
       "release_date": "2026-06-24T22:00:00.000+00:00",
@@ -1558,28 +1691,30 @@
       "product_status": {
         "known_affected": [
           "T056236",
-          "T033788",
-          "T058846",
           "T058878",
-          "T054581",
-          "T062646",
           "67646",
           "T012412",
-          "T056848",
+          "T055946",
           "74178",
-          "T054646",
           "T036688",
           "T055763",
           "1139691",
-          "2951",
-          "T000126",
+          "T040130",
           "T060760",
           "398363",
-          "T049210",
           "T062645",
           "T060763",
           "T060762",
-          "T060761"
+          "T060761",
+          "T033788",
+          "T058846",
+          "T054581",
+          "T062646",
+          "T056848",
+          "T054646",
+          "2951",
+          "T000126",
+          "T049210"
         ]
       },
       "release_date": "2026-06-24T22:00:00.000+00:00",
@@ -1590,28 +1725,30 @@
       "product_status": {
         "known_affected": [
           "T056236",
-          "T033788",
-          "T058846",
           "T058878",
-          "T054581",
-          "T062646",
           "67646",
           "T012412",
-          "T056848",
+          "T055946",
           "74178",
-          "T054646",
           "T036688",
           "T055763",
           "1139691",
-          "2951",
-          "T000126",
+          "T040130",
           "T060760",
           "398363",
-          "T049210",
           "T062645",
           "T060763",
           "T060762",
-          "T060761"
+          "T060761",
+          "T033788",
+          "T058846",
+          "T054581",
+          "T062646",
+          "T056848",
+          "T054646",
+          "2951",
+          "T000126",
+          "T049210"
         ]
       },
       "release_date": "2026-06-24T22:00:00.000+00:00",
@@ -1622,28 +1759,30 @@
       "product_status": {
         "known_affected": [
           "T056236",
-          "T033788",
-          "T058846",
           "T058878",
-          "T054581",
-          "T062646",
           "67646",
           "T012412",
-          "T056848",
+          "T055946",
           "74178",
-          "T054646",
           "T036688",
           "T055763",
           "1139691",
-          "2951",
-          "T000126",
+          "T040130",
           "T060760",
           "398363",
-          "T049210",
           "T062645",
           "T060763",
           "T060762",
-          "T060761"
+          "T060761",
+          "T033788",
+          "T058846",
+          "T054581",
+          "T062646",
+          "T056848",
+          "T054646",
+          "2951",
+          "T000126",
+          "T049210"
         ]
       },
       "release_date": "2026-06-24T22:00:00.000+00:00",

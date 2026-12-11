@@ -1734,14 +1734,159 @@
         "category": "external",
         "summary": "Rocky Linux Security Advisory RLSA-2026:102184 vom 2026-11-24",
         "url": "https://errata.build.resf.org/RLSA-2026:102184"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:102524 vom 2026-11-24",
+        "url": "https://access.redhat.com/errata/RHSA-2026:102524"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-98579 vom 2026-11-25",
+        "url": "https://oss.oracle.com/pipermail/el-errata/2026-November/023239.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:102526 vom 2026-11-24",
+        "url": "https://access.redhat.com/errata/RHSA-2026:102526"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-98617 vom 2026-11-24",
+        "url": "http://linux.oracle.com/errata/ELSA-2026-98617.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-98597 vom 2026-11-24",
+        "url": "http://linux.oracle.com/errata/ELSA-2026-98597.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-102184 vom 2026-11-26",
+        "url": "http://linux.oracle.com/errata/ELSA-2026-102184.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-98555 vom 2026-11-26",
+        "url": "http://linux.oracle.com/errata/ELSA-2026-98555.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-98554 vom 2026-11-27",
+        "url": "https://oss.oracle.com/pipermail/el-errata/2026-November/023320.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-98556 vom 2026-11-27",
+        "url": "https://oss.oracle.com/pipermail/el-errata/2026-November/023321.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:105845 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:105845"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104890 vom 2026-11-30",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104890"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:105074 vom 2026-11-30",
+        "url": "https://access.redhat.com/errata/RHSA-2026:105074"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:105918 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:105918"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:105922 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:105922"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:106179 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:106179"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:106195 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:106195"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:106191 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:106191"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:106172 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:106172"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:106950 vom 2026-12-02",
+        "url": "https://access.redhat.com/errata/RHSA-2026:106950"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-105918 vom 2026-12-03",
+        "url": "http://linux.oracle.com/errata/ELSA-2026-105918.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:106999 vom 2026-12-02",
+        "url": "https://access.redhat.com/errata/RHSA-2026:106999"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:110529 vom 2026-12-08",
+        "url": "https://access.redhat.com/errata/RHSA-2026:110529"
+      },
+      {
+        "category": "external",
+        "summary": "Fedora Security Advisory FEDORA-2026-24626F3368 vom 2026-12-07",
+        "url": "https://bodhi.fedoraproject.org/updates/FEDORA-2026-24626f3368"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:110841 vom 2026-12-09",
+        "url": "https://access.redhat.com/errata/RHSA-2026:110841"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:110842 vom 2026-12-08",
+        "url": "https://access.redhat.com/errata/RHSA-2026:110842"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:110631 vom 2026-12-08",
+        "url": "https://access.redhat.com/errata/RHSA-2026:110631"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:112041 vom 2026-12-10",
+        "url": "https://access.redhat.com/errata/RHSA-2026:112041"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2026:110631 vom 2026-12-09",
+        "url": "https://errata.build.resf.org/RLSA-2026:110631"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:112760 vom 2026-12-10",
+        "url": "https://access.redhat.com/errata/RHSA-2026:112760"
       }
     ],
     "source_lang": "en-US",
     "title": "Golang Go: Mehrere Schwachstellen",
     "tracking": {
-      "current_release_date": "2026-11-23T23:00:00.000+00:00",
+      "current_release_date": "2026-12-10T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-24T12:47:04.076+00:00",
+        "date": "2026-12-11T10:42:38.982+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -2079,10 +2224,55 @@
           "date": "2026-11-23T23:00:00.000+00:00",
           "number": "66",
           "summary": "Neue Updates von Oracle Linux, Rocky Enterprise Software Foundation und Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-11-24T23:00:00.000+00:00",
+          "number": "67",
+          "summary": "Neue Updates von Red Hat und Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-11-26T23:00:00.000+00:00",
+          "number": "68",
+          "summary": "Neue Updates von Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-11-30T23:00:00.000+00:00",
+          "number": "69",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-01T23:00:00.000+00:00",
+          "number": "70",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-02T23:00:00.000+00:00",
+          "number": "71",
+          "summary": "Neue Updates von Red Hat und Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-12-07T23:00:00.000+00:00",
+          "number": "72",
+          "summary": "Neue Updates von Red Hat und Fedora aufgenommen"
+        },
+        {
+          "date": "2026-12-08T23:00:00.000+00:00",
+          "number": "73",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-09T23:00:00.000+00:00",
+          "number": "74",
+          "summary": "Neue Updates von Red Hat und Rocky Enterprise Software Foundation aufgenommen"
+        },
+        {
+          "date": "2026-12-10T23:00:00.000+00:00",
+          "number": "75",
+          "summary": "Neue Updates von Red Hat aufgenommen"
         }
       ],
       "status": "final",
-      "version": "66"
+      "version": "75"
     }
   },
   "product_tree": {
@@ -2103,6 +2293,23 @@
         ],
         "category": "vendor",
         "name": "Amazon"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Fedora Linux",
+            "product": {
+              "name": "Fedora Linux",
+              "product_id": "74178",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:fedoraproject:fedora:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Fedora"
       },
       {
         "branches": [
@@ -2366,6 +2573,7 @@
           "T060902",
           "T055946",
           "T058143",
+          "74178",
           "T054646",
           "T058144",
           "T058358",
@@ -2391,6 +2599,7 @@
           "T060902",
           "T055946",
           "T058143",
+          "74178",
           "T054646",
           "T058144",
           "T058358",
@@ -2416,6 +2625,7 @@
           "T060902",
           "T055946",
           "T058143",
+          "74178",
           "T054646",
           "T058144",
           "T058358",
@@ -2441,6 +2651,7 @@
           "T060902",
           "T055946",
           "T058143",
+          "74178",
           "T054646",
           "T058144",
           "T058358",
@@ -2466,6 +2677,7 @@
           "T060902",
           "T055946",
           "T058143",
+          "74178",
           "T054646",
           "T058144",
           "T058358",
@@ -2491,6 +2703,7 @@
           "T060902",
           "T055946",
           "T058143",
+          "74178",
           "T054646",
           "T058144",
           "T058358",
@@ -2516,6 +2729,7 @@
           "T060902",
           "T055946",
           "T058143",
+          "74178",
           "T054646",
           "T058144",
           "T058358",
@@ -2541,6 +2755,7 @@
           "T060902",
           "T055946",
           "T058143",
+          "74178",
           "T054646",
           "T058144",
           "T058358",
@@ -2566,6 +2781,7 @@
           "T060902",
           "T055946",
           "T058143",
+          "74178",
           "T054646",
           "T058144",
           "T058358",
@@ -2591,6 +2807,7 @@
           "T060902",
           "T055946",
           "T058143",
+          "74178",
           "T054646",
           "T058144",
           "T058358",

@@ -64,14 +64,89 @@
         "category": "external",
         "summary": "Microsoft Security Update Guide vom 2026-11-11",
         "url": "https://msrc.microsoft.com/update-guide/"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-105062 vom 2026-12-01",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-105062.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104795 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104795"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104796 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104796"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104781 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104781"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:105062 vom 2026-11-30",
+        "url": "https://access.redhat.com/errata/RHSA-2026:105062"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104797 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104797"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2026:104781 vom 2026-12-02",
+        "url": "https://errata.build.resf.org/RLSA-2026:104781"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:106715 vom 2026-12-02",
+        "url": "https://access.redhat.com/errata/RHSA-2026:106715"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-104781 vom 2026-12-02",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-104781.html"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2026:106714 vom 2026-12-03",
+        "url": "https://errata.build.resf.org/RLSA-2026:106714"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-106714 vom 2026-12-02",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-106714.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:106714 vom 2026-12-02",
+        "url": "https://access.redhat.com/errata/RHSA-2026:106714"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-106715 vom 2026-12-02",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-106715.html"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2026:106715 vom 2026-12-03",
+        "url": "https://errata.build.resf.org/RLSA-2026:106715"
+      },
+      {
+        "category": "external",
+        "summary": "Amazon Linux Security Advisory ALAS2-2026-4153 vom 2026-12-04",
+        "url": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4153.html"
       }
     ],
     "source_lang": "en-US",
     "title": "FRRouting Project FRRouting: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen und Denial of Service",
     "tracking": {
-      "current_release_date": "2026-11-10T23:00:00.000+00:00",
+      "current_release_date": "2026-12-06T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-11T11:32:34.749+00:00",
+        "date": "2026-12-07T11:16:23.360+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -89,14 +164,51 @@
           "date": "2026-11-10T23:00:00.000+00:00",
           "number": "2",
           "summary": "Neue Updates aufgenommen"
+        },
+        {
+          "date": "2026-11-30T23:00:00.000+00:00",
+          "number": "3",
+          "summary": "Neue Updates von Oracle Linux und Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-01T23:00:00.000+00:00",
+          "number": "4",
+          "summary": "Neue Updates von Rocky Enterprise Software Foundation aufgenommen"
+        },
+        {
+          "date": "2026-12-02T23:00:00.000+00:00",
+          "number": "5",
+          "summary": "Neue Updates von Oracle Linux, Rocky Enterprise Software Foundation und Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-06T23:00:00.000+00:00",
+          "number": "6",
+          "summary": "Neue Updates von Amazon aufgenommen"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "6"
     }
   },
   "product_tree": {
     "branches": [
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Amazon Linux 2",
+            "product": {
+              "name": "Amazon Linux 2",
+              "product_id": "398363",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:amazon:linux_2:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Amazon"
+      },
       {
         "branches": [
           {
@@ -136,6 +248,57 @@
         ],
         "category": "vendor",
         "name": "Microsoft"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Oracle Linux",
+            "product": {
+              "name": "Oracle Linux",
+              "product_id": "T056236",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:oracle:linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Oracle"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "RESF Rocky Linux",
+            "product": {
+              "name": "RESF Rocky Linux",
+              "product_id": "T054581",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:resf:rocky_linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "RESF"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Red Hat Enterprise Linux",
+            "product": {
+              "name": "Red Hat Enterprise Linux",
+              "product_id": "67646",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:redhat:enterprise_linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Red Hat"
       }
     ]
   },
@@ -144,7 +307,11 @@
       "cve": "CVE-2026-119776",
       "product_status": {
         "known_affected": [
+          "T056236",
+          "T054581",
+          "67646",
           "T062511",
+          "398363",
           "T049210"
         ]
       },

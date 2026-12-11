@@ -519,14 +519,69 @@
         "category": "external",
         "summary": "Rocky Linux Security Advisory RLSA-2026:100686 vom 2026-11-21",
         "url": "https://errata.build.resf.org/RLSA-2026:100686"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:103305 vom 2026-11-24",
+        "url": "https://access.redhat.com/errata/RHSA-2026:103305"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-100685 vom 2026-11-26",
+        "url": "https://oss.oracle.com/pipermail/el-errata/2026-November/023288.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:102911 vom 2026-11-30",
+        "url": "https://access.redhat.com/errata/RHSA-2026:102911"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:102913 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:102913"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:102893 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:102893"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:106875 vom 2026-12-02",
+        "url": "https://access.redhat.com/errata/RHSA-2026:106875"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:106934 vom 2026-12-02",
+        "url": "https://access.redhat.com/errata/RHSA-2026:106934"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:22513-1 vom 2026-12-06",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/NK3ADYRCXADUMAWQS5RJTULR2RG3XUA7/"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:109372 vom 2026-12-07",
+        "url": "https://access.redhat.com/errata/RHSA-2026:109372"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25173-1 vom 2026-12-08",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031255.html"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:22590-1 vom 2026-12-08",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/K7252MYSVT3723V3V6U56UPMC677HCMX/"
       }
     ],
     "source_lang": "en-US",
     "title": "cURL: Mehrere Schwachstellen",
     "tracking": {
-      "current_release_date": "2026-11-22T23:00:00.000+00:00",
+      "current_release_date": "2026-12-08T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-23T09:56:27.625+00:00",
+        "date": "2026-12-09T09:26:00.083+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -754,10 +809,45 @@
           "date": "2026-11-22T23:00:00.000+00:00",
           "number": "44",
           "summary": "Neue Updates von Rocky Enterprise Software Foundation und Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-11-24T23:00:00.000+00:00",
+          "number": "45",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-11-26T23:00:00.000+00:00",
+          "number": "46",
+          "summary": "Neue Updates von Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-11-30T23:00:00.000+00:00",
+          "number": "47",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-01T23:00:00.000+00:00",
+          "number": "48",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-02T23:00:00.000+00:00",
+          "number": "49",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-06T23:00:00.000+00:00",
+          "number": "50",
+          "summary": "Neue Updates von openSUSE aufgenommen"
+        },
+        {
+          "date": "2026-12-08T23:00:00.000+00:00",
+          "number": "51",
+          "summary": "Neue Updates von SUSE und openSUSE aufgenommen"
         }
       ],
       "status": "final",
-      "version": "44"
+      "version": "51"
     }
   },
   "product_tree": {
@@ -1064,6 +1154,23 @@
                 "cpe": "cpe:/a:redhat:jboss_core_services:-"
               }
             }
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "Container Platform",
+                "product": {
+                  "name": "Red Hat OpenShift Container Platform",
+                  "product_id": "T040130",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:redhat:openshift:container_platform"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "OpenShift"
           }
         ],
         "category": "vendor",
@@ -1079,6 +1186,17 @@
               "product_id": "T054646",
               "product_identification_helper": {
                 "cpe": "cpe:/o:suse:suse_linux:-"
+              }
+            }
+          },
+          {
+            "category": "product_name",
+            "name": "SUSE openSUSE",
+            "product": {
+              "name": "SUSE openSUSE",
+              "product_id": "T055946",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:suse:opensuse:-"
               }
             }
           }
@@ -1207,10 +1325,12 @@
           "67646",
           "T012412",
           "T056848",
+          "T055946",
           "74178",
           "T054646",
           "T055713",
           "1139691",
+          "T040130",
           "T000126",
           "T060760",
           "398363",
@@ -1237,10 +1357,12 @@
           "67646",
           "T012412",
           "T056848",
+          "T055946",
           "74178",
           "T054646",
           "T055713",
           "1139691",
+          "T040130",
           "T000126",
           "T060760",
           "398363",
@@ -1267,10 +1389,12 @@
           "67646",
           "T012412",
           "T056848",
+          "T055946",
           "74178",
           "T054646",
           "T055713",
           "1139691",
+          "T040130",
           "T000126",
           "T060760",
           "398363",
@@ -1297,10 +1421,12 @@
           "67646",
           "T012412",
           "T056848",
+          "T055946",
           "74178",
           "T054646",
           "T055713",
           "1139691",
+          "T040130",
           "T000126",
           "T060760",
           "398363",
@@ -1327,10 +1453,12 @@
           "67646",
           "T012412",
           "T056848",
+          "T055946",
           "74178",
           "T054646",
           "T055713",
           "1139691",
+          "T040130",
           "T000126",
           "T060760",
           "398363",
@@ -1357,10 +1485,12 @@
           "67646",
           "T012412",
           "T056848",
+          "T055946",
           "74178",
           "T054646",
           "T055713",
           "1139691",
+          "T040130",
           "T000126",
           "T060760",
           "398363",
@@ -1387,10 +1517,12 @@
           "67646",
           "T012412",
           "T056848",
+          "T055946",
           "74178",
           "T054646",
           "T055713",
           "1139691",
+          "T040130",
           "T000126",
           "T060760",
           "398363",
@@ -1417,10 +1549,12 @@
           "67646",
           "T012412",
           "T056848",
+          "T055946",
           "74178",
           "T054646",
           "T055713",
           "1139691",
+          "T040130",
           "T000126",
           "T060760",
           "398363",
@@ -1447,10 +1581,12 @@
           "67646",
           "T012412",
           "T056848",
+          "T055946",
           "74178",
           "T054646",
           "T055713",
           "1139691",
+          "T040130",
           "T000126",
           "T060760",
           "398363",
@@ -1477,10 +1613,12 @@
           "67646",
           "T012412",
           "T056848",
+          "T055946",
           "74178",
           "T054646",
           "T055713",
           "1139691",
+          "T040130",
           "T000126",
           "T060760",
           "398363",

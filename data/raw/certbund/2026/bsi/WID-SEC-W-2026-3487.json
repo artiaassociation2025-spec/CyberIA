@@ -194,14 +194,39 @@
         "category": "external",
         "summary": "Splunk Security Advisory SVD-2026-1104 vom 2026-11-19",
         "url": "https://advisory.splunk.com/advisories/SVD-2026-1104"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24958-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/030962.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:105845 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:105845"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:105922 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:105922"
+      },
+      {
+        "category": "external",
+        "summary": "Fedora Security Advisory FEDORA-2026-24626F3368 vom 2026-12-07",
+        "url": "https://bodhi.fedoraproject.org/updates/FEDORA-2026-24626f3368"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:5667-1 vom 2026-12-09",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031365.html"
       }
     ],
     "source_lang": "en-US",
     "title": "Red Hat OpenShift Builds: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen",
     "tracking": {
-      "current_release_date": "2026-11-18T23:00:00.000+00:00",
+      "current_release_date": "2026-12-09T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-19T09:47:54.139+00:00",
+        "date": "2026-12-10T12:12:43.761+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -289,14 +314,51 @@
           "date": "2026-11-18T23:00:00.000+00:00",
           "number": "16",
           "summary": "Neue Updates von Splunk-SVD aufgenommen"
+        },
+        {
+          "date": "2026-11-25T23:00:00.000+00:00",
+          "number": "17",
+          "summary": "Neue Updates von SUSE aufgenommen"
+        },
+        {
+          "date": "2026-11-30T23:00:00.000+00:00",
+          "number": "18",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-07T23:00:00.000+00:00",
+          "number": "19",
+          "summary": "Neue Updates von Fedora aufgenommen"
+        },
+        {
+          "date": "2026-12-09T23:00:00.000+00:00",
+          "number": "20",
+          "summary": "Neue Updates von SUSE aufgenommen"
         }
       ],
       "status": "final",
-      "version": "16"
+      "version": "20"
     }
   },
   "product_tree": {
     "branches": [
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Fedora Linux",
+            "product": {
+              "name": "Fedora Linux",
+              "product_id": "74178",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:fedoraproject:fedora:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Fedora"
+      },
       {
         "branches": [
           {
@@ -503,6 +565,7 @@
           "T055946",
           "T063357",
           "T063358",
+          "74178",
           "T054646",
           "T062853",
           "T063354",

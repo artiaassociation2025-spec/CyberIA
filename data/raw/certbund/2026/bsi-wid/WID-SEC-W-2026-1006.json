@@ -2194,14 +2194,59 @@
         "category": "external",
         "summary": "Red Hat Security Advisory RHSA-2026:102902 vom 2026-11-24",
         "url": "https://access.redhat.com/errata/RHSA-2026:102902"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:102529 vom 2026-11-24",
+        "url": "https://access.redhat.com/errata/RHSA-2026:102529"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:102936 vom 2026-11-24",
+        "url": "https://access.redhat.com/errata/RHSA-2026:102936"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-97215 vom 2026-11-27",
+        "url": "https://oss.oracle.com/pipermail/el-errata/2026-November/023318.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-97191 vom 2026-11-26",
+        "url": "http://linux.oracle.com/errata/ELSA-2026-97191.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:110842 vom 2026-12-08",
+        "url": "https://access.redhat.com/errata/RHSA-2026:110842"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:110841 vom 2026-12-09",
+        "url": "https://access.redhat.com/errata/RHSA-2026:110841"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:110631 vom 2026-12-08",
+        "url": "https://access.redhat.com/errata/RHSA-2026:110631"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2026:110631 vom 2026-12-09",
+        "url": "https://errata.build.resf.org/RLSA-2026:110631"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:112760 vom 2026-12-10",
+        "url": "https://access.redhat.com/errata/RHSA-2026:112760"
       }
     ],
     "source_lang": "en-US",
     "title": "Golang Go: Mehrere Schwachstellen",
     "tracking": {
-      "current_release_date": "2026-11-23T23:00:00.000+00:00",
+      "current_release_date": "2026-12-10T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-24T12:17:49.094+00:00",
+        "date": "2026-12-11T10:36:56.275+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -2789,10 +2834,35 @@
           "date": "2026-11-23T23:00:00.000+00:00",
           "number": "116",
           "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-11-24T23:00:00.000+00:00",
+          "number": "117",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-11-26T23:00:00.000+00:00",
+          "number": "118",
+          "summary": "Neue Updates von Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-12-08T23:00:00.000+00:00",
+          "number": "119",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-09T23:00:00.000+00:00",
+          "number": "120",
+          "summary": "Neue Updates von Rocky Enterprise Software Foundation aufgenommen"
+        },
+        {
+          "date": "2026-12-10T23:00:00.000+00:00",
+          "number": "121",
+          "summary": "Neue Updates von Red Hat aufgenommen"
         }
       ],
       "status": "final",
-      "version": "116"
+      "version": "121"
     }
   },
   "product_tree": {
@@ -3448,6 +3518,17 @@
             "branches": [
               {
                 "category": "product_version",
+                "name": "Services on OpenShift",
+                "product": {
+                  "name": "Red Hat OpenStack Services on OpenShift",
+                  "product_id": "T037742",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:redhat:openstack:services_on_openshift"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
                 "name": "17.1",
                 "product": {
                   "name": "Red Hat OpenStack 17.1",
@@ -3753,6 +3834,7 @@
           "T062548",
           "T057418",
           "T056726",
+          "T037742",
           "T054548",
           "T054988",
           "T054547",
@@ -3816,6 +3898,7 @@
           "T062548",
           "T057418",
           "T056726",
+          "T037742",
           "T054548",
           "T054988",
           "T054547",
@@ -3879,6 +3962,7 @@
           "T062548",
           "T057418",
           "T056726",
+          "T037742",
           "T054548",
           "T054988",
           "T054547",
@@ -3942,6 +4026,7 @@
           "T062548",
           "T057418",
           "T056726",
+          "T037742",
           "T054548",
           "T054988",
           "T054547",
@@ -4005,6 +4090,7 @@
           "T062548",
           "T057418",
           "T056726",
+          "T037742",
           "T054548",
           "T054988",
           "T054547",
@@ -4068,6 +4154,7 @@
           "T062548",
           "T057418",
           "T056726",
+          "T037742",
           "T054548",
           "T054988",
           "T054547",
@@ -4131,6 +4218,7 @@
           "T062548",
           "T057418",
           "T056726",
+          "T037742",
           "T054548",
           "T054988",
           "T054547",
@@ -4194,6 +4282,7 @@
           "T062548",
           "T057418",
           "T056726",
+          "T037742",
           "T054548",
           "T054988",
           "T054547",
@@ -4257,6 +4346,7 @@
           "T062548",
           "T057418",
           "T056726",
+          "T037742",
           "T054548",
           "T054988",
           "T054547",
@@ -4320,6 +4410,7 @@
           "T062548",
           "T057418",
           "T056726",
+          "T037742",
           "T054548",
           "T054988",
           "T054547",

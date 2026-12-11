@@ -159,14 +159,114 @@
         "category": "external",
         "summary": "openSUSE Security Update OPENSUSE-SU-2026:12363-1 vom 2026-11-22",
         "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/FAON6RYD3WM56UGPOAKWTZ2TR2BFUUEV/"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-99696 vom 2026-11-24",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-99696.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-99660 vom 2026-11-24",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-99660.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-100549 vom 2026-11-25",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-100549.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104718 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104718"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104731 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104731"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:106281 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:106281"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:106280 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:106280"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:106279 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:106279"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:106330 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:106330"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:106331 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:106331"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:106277 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:106277"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:106333 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:106333"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:106282 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:106282"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:106332 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:106332"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:106334 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:106334"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:106285 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:106285"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:111226 vom 2026-12-09",
+        "url": "https://access.redhat.com/errata/RHSA-2026:111226"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:111228 vom 2026-12-09",
+        "url": "https://access.redhat.com/errata/RHSA-2026:111228"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:110719 vom 2026-12-08",
+        "url": "https://access.redhat.com/errata/RHSA-2026:110719"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:111395 vom 2026-12-09",
+        "url": "https://access.redhat.com/errata/RHSA-2026:111395"
       }
     ],
     "source_lang": "en-US",
     "title": "Red Hat Enterprise Linux (crun, xfsprogs, glib-networking): Mehrere Schwachstellen",
     "tracking": {
-      "current_release_date": "2026-11-22T23:00:00.000+00:00",
+      "current_release_date": "2026-12-08T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-23T10:02:10.592+00:00",
+        "date": "2026-12-09T11:31:57.477+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -199,10 +299,30 @@
           "date": "2026-11-22T23:00:00.000+00:00",
           "number": "5",
           "summary": "Neue Updates von openSUSE aufgenommen"
+        },
+        {
+          "date": "2026-11-24T23:00:00.000+00:00",
+          "number": "6",
+          "summary": "Neue Updates von Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-11-30T23:00:00.000+00:00",
+          "number": "7",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-01T23:00:00.000+00:00",
+          "number": "8",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-08T23:00:00.000+00:00",
+          "number": "9",
+          "summary": "Neue Updates von Red Hat aufgenommen"
         }
       ],
       "status": "final",
-      "version": "5"
+      "version": "9"
     }
   },
   "product_tree": {

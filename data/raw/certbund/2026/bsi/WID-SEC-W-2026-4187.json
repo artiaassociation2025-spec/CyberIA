@@ -434,14 +434,89 @@
         "category": "external",
         "summary": "Red Hat Security Advisory RHSA-2026:102908 vom 2026-11-24",
         "url": "https://access.redhat.com/errata/RHSA-2026:102908"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24884-1 vom 2026-11-25",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/030945.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24939-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/030979.html"
+      },
+      {
+        "category": "external",
+        "summary": "Ubuntu Security Notice USN-9213-1 vom 2026-11-26",
+        "url": "https://ubuntu.com/security/notices/USN-9213-1"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:104793 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104793"
+      },
+      {
+        "category": "external",
+        "summary": "Ubuntu Security Notice USN-9194-1 vom 2026-12-01",
+        "url": "https://ubuntu.com/security/notices/USN-9194-1"
+      },
+      {
+        "category": "external",
+        "summary": "IBM Security Bulletin 7298459 vom 2026-12-05",
+        "url": "https://www.ibm.com/support/pages/node/7298459"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:110507 vom 2026-12-08",
+        "url": "https://access.redhat.com/errata/RHSA-2026:110507"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:109641 vom 2026-12-08",
+        "url": "https://access.redhat.com/errata/RHSA-2026:109641"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:109643 vom 2026-12-08",
+        "url": "https://access.redhat.com/errata/RHSA-2026:109643"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:109647 vom 2026-12-08",
+        "url": "https://access.redhat.com/errata/RHSA-2026:109647"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:110506 vom 2026-12-08",
+        "url": "https://access.redhat.com/errata/RHSA-2026:110506"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:110505 vom 2026-12-08",
+        "url": "https://access.redhat.com/errata/RHSA-2026:110505"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:111330 vom 2026-12-09",
+        "url": "https://access.redhat.com/errata/RHSA-2026:111330"
+      },
+      {
+        "category": "external",
+        "summary": "Ubuntu Security Notice USN-9756-1 vom 2026-12-10",
+        "url": "https://ubuntu.com/security/notices/USN-9756-1"
+      },
+      {
+        "category": "external",
+        "summary": "Ubuntu Security Notice USN-9756-2 vom 2026-12-10",
+        "url": "https://ubuntu.com/security/notices/USN-9756-2"
       }
     ],
     "source_lang": "en-US",
     "title": "Red Hat Enterprise Linux (libXi, libXrender, ansible-collection-redhat-leapp) und Red Hat Build of Apache Camel for Quarkus: Mehrere Schwachstellen",
     "tracking": {
-      "current_release_date": "2026-11-23T23:00:00.000+00:00",
+      "current_release_date": "2026-12-10T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-24T12:25:45.772+00:00",
+        "date": "2026-12-11T10:44:55.805+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -529,10 +604,55 @@
           "date": "2026-11-23T23:00:00.000+00:00",
           "number": "16",
           "summary": "Neue Updates von Oracle Linux und Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-11-25T23:00:00.000+00:00",
+          "number": "17",
+          "summary": "Neue Updates von SUSE aufgenommen"
+        },
+        {
+          "date": "2026-11-26T23:00:00.000+00:00",
+          "number": "18",
+          "summary": "Neue Updates von Ubuntu aufgenommen"
+        },
+        {
+          "date": "2026-11-30T23:00:00.000+00:00",
+          "number": "19",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-01T23:00:00.000+00:00",
+          "number": "20",
+          "summary": "Neue Updates von Ubuntu aufgenommen"
+        },
+        {
+          "date": "2026-12-06T23:00:00.000+00:00",
+          "number": "21",
+          "summary": "Neue Updates von IBM aufgenommen"
+        },
+        {
+          "date": "2026-12-07T23:00:00.000+00:00",
+          "number": "22",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-08T23:00:00.000+00:00",
+          "number": "23",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-09T23:00:00.000+00:00",
+          "number": "24",
+          "summary": "Neue Updates von Ubuntu aufgenommen"
+        },
+        {
+          "date": "2026-12-10T23:00:00.000+00:00",
+          "number": "25",
+          "summary": "Neue Updates von Ubuntu aufgenommen"
         }
       ],
       "status": "final",
-      "version": "16"
+      "version": "25"
     }
   },
   "product_tree": {
@@ -567,6 +687,23 @@
         ],
         "category": "vendor",
         "name": "Apache"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "IBM FileNet Content Manager",
+            "product": {
+              "name": "IBM FileNet Content Manager",
+              "product_id": "T025993",
+              "product_identification_helper": {
+                "cpe": "cpe:/a:ibm:filenet_content_manager:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "IBM"
       },
       {
         "branches": [
@@ -760,6 +897,23 @@
         ],
         "category": "vendor",
         "name": "SUSE"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Ubuntu Linux",
+            "product": {
+              "name": "Ubuntu Linux",
+              "product_id": "T055947",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:canonical:ubuntu_linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Ubuntu"
       }
     ]
   },
@@ -772,9 +926,11 @@
           "T054581",
           "67646",
           "T061767",
+          "T055947",
           "T061769",
           "T038357",
           "T055946",
+          "T025993",
           "T054646",
           "T061990",
           "T061991"
@@ -791,10 +947,12 @@
           "T054581",
           "67646",
           "T061767",
+          "T055947",
           "T061769",
           "T038357",
           "T055946",
           "T061993",
+          "T025993",
           "T054646",
           "T061992"
         ]
@@ -810,10 +968,12 @@
           "T054581",
           "67646",
           "T061767",
+          "T055947",
           "T061769",
           "T038357",
           "T055946",
           "T061993",
+          "T025993",
           "T054646",
           "T061992"
         ]
@@ -829,9 +989,11 @@
           "T054581",
           "67646",
           "T061767",
+          "T055947",
           "T061769",
           "T038357",
           "T055946",
+          "T025993",
           "T054646",
           "T061990",
           "T061991"
@@ -848,9 +1010,11 @@
           "T054581",
           "67646",
           "T061767",
+          "T055947",
           "T061769",
           "T038357",
           "T055946",
+          "T025993",
           "T054646",
           "T061991"
         ]
@@ -867,9 +1031,11 @@
           "T054581",
           "67646",
           "T061767",
+          "T055947",
           "T061769",
           "T038357",
           "T055946",
+          "T025993",
           "T061994",
           "T054646"
         ]

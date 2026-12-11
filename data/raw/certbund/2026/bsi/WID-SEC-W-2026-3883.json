@@ -294,14 +294,59 @@
         "category": "external",
         "summary": "Oracle Linux Security Advisory ELSA-2026-98460 vom 2026-11-20",
         "url": "http://linux.oracle.com/errata/ELSA-2026-98460.html"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:22430-1 vom 2026-11-25",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/X5WHM6SEKHEXUC4CDVT7SW7NFUWC5SFY/"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-98565 vom 2026-11-24",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-98565.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24959-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/030961.html"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:102911 vom 2026-11-30",
+        "url": "https://access.redhat.com/errata/RHSA-2026:102911"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:102893 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:102893"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:102913 vom 2026-12-01",
+        "url": "https://access.redhat.com/errata/RHSA-2026:102913"
+      },
+      {
+        "category": "external",
+        "summary": "Ubuntu Security Notice USN-9474-1 vom 2026-12-03",
+        "url": "https://ubuntu.com/security/notices/USN-9474-1"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:22578-1 vom 2026-12-08",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/SQOZJJVY4GBPZHT2JMWR7377OAPRPDR2/"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25163-1 vom 2026-12-08",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031264.html"
       }
     ],
     "source_lang": "en-US",
     "title": "Red Hat Enterprise Linux (goose, environment-modules, tornado): Mehrere Schwachstellen",
     "tracking": {
-      "current_release_date": "2026-11-22T23:00:00.000+00:00",
+      "current_release_date": "2026-12-08T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-23T10:01:21.620+00:00",
+        "date": "2026-12-09T09:30:04.375+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -409,10 +454,40 @@
           "date": "2026-11-22T23:00:00.000+00:00",
           "number": "20",
           "summary": "Neue Updates von Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-11-24T23:00:00.000+00:00",
+          "number": "21",
+          "summary": "Neue Updates von openSUSE und Oracle Linux aufgenommen"
+        },
+        {
+          "date": "2026-11-25T23:00:00.000+00:00",
+          "number": "22",
+          "summary": "Neue Updates von SUSE aufgenommen"
+        },
+        {
+          "date": "2026-11-30T23:00:00.000+00:00",
+          "number": "23",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-01T23:00:00.000+00:00",
+          "number": "24",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-03T23:00:00.000+00:00",
+          "number": "25",
+          "summary": "Neue Updates von Ubuntu aufgenommen"
+        },
+        {
+          "date": "2026-12-08T23:00:00.000+00:00",
+          "number": "26",
+          "summary": "Neue Updates von openSUSE und SUSE aufgenommen"
         }
       ],
       "status": "final",
-      "version": "20"
+      "version": "26"
     }
   },
   "product_tree": {
@@ -508,6 +583,23 @@
             ],
             "category": "product_name",
             "name": "Enterprise Linux"
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "Container Platform",
+                "product": {
+                  "name": "Red Hat OpenShift Container Platform",
+                  "product_id": "T040130",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:redhat:openshift:container_platform"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "OpenShift"
           }
         ],
         "category": "vendor",
@@ -515,6 +607,17 @@
       },
       {
         "branches": [
+          {
+            "category": "product_name",
+            "name": "SUSE Linux",
+            "product": {
+              "name": "SUSE Linux",
+              "product_id": "T054646",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:suse:suse_linux:-"
+              }
+            }
+          },
           {
             "category": "product_name",
             "name": "SUSE openSUSE",
@@ -555,11 +658,13 @@
       "product_status": {
         "known_affected": [
           "T056236",
+          "T040130",
           "T054581",
           "67646",
           "T055947",
           "T055946",
           "398363",
+          "T054646",
           "T061021",
           "T061022"
         ]
@@ -572,11 +677,13 @@
       "product_status": {
         "known_affected": [
           "T056236",
+          "T040130",
           "T054581",
           "67646",
           "T055947",
           "T055946",
           "398363",
+          "T054646",
           "T061021",
           "T061022"
         ]
@@ -589,11 +696,13 @@
       "product_status": {
         "known_affected": [
           "T056236",
+          "T040130",
           "T054581",
           "67646",
           "T055947",
           "T055946",
           "398363",
+          "T054646",
           "T061021",
           "T061022"
         ]
@@ -606,11 +715,13 @@
       "product_status": {
         "known_affected": [
           "T056236",
+          "T040130",
           "T054581",
           "67646",
           "T055947",
           "T055946",
           "398363",
+          "T054646",
           "T061021",
           "T061022"
         ]
@@ -623,11 +734,13 @@
       "product_status": {
         "known_affected": [
           "T056236",
+          "T040130",
           "T054581",
           "67646",
           "T055947",
           "T055946",
           "398363",
+          "T054646",
           "T061022"
         ]
       },
@@ -639,11 +752,13 @@
       "product_status": {
         "known_affected": [
           "T056236",
+          "T040130",
           "T054581",
           "67646",
           "T055947",
           "T055946",
           "398363",
+          "T054646",
           "T061021",
           "T061022"
         ]

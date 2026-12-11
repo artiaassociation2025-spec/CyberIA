@@ -1,0 +1,520 @@
+{
+  "document": {
+    "aggregate_severity": {
+      "text": "hoch"
+    },
+    "category": "csaf_base",
+    "csaf_version": "2.0",
+    "distribution": {
+      "tlp": {
+        "label": "WHITE",
+        "url": "https://www.first.org/tlp/"
+      }
+    },
+    "lang": "de-DE",
+    "notes": [
+      {
+        "category": "legal_disclaimer",
+        "text": "Das BSI ist als Anbieter für die eigenen, zur Nutzung bereitgestellten Inhalte nach den allgemeinen Gesetzen verantwortlich. Nutzerinnen und Nutzer sind jedoch dafür verantwortlich, die Verwendung und/oder die Umsetzung der mit den Inhalten bereitgestellten Informationen sorgfältig im Einzelfall zu prüfen."
+      },
+      {
+        "category": "description",
+        "text": "Der PostgreSQL ODBC Driver ermöglicht Anwendungen die Verbindung zu PostgreSQL-Datenbanken über die standardisierte ODBC-Schnittstelle.",
+        "title": "Produktbeschreibung"
+      },
+      {
+        "category": "summary",
+        "text": "Ein Angreifer kann mehrere Schwachstellen in PostgreSQL ODBC Driver ausnutzen, um SQL-Injection durchzuführen, Sicherheitsmaßnahmen zu umgehen, vertrauliche Informationen offenzulegen, Daten zu manipulieren, Server-Spoofing-Angriffe zu starten, einen Denial-of-Service-Zustand zu verursachen oder möglicherweise beliebigen Code auszuführen.",
+        "title": "Angriff"
+      },
+      {
+        "category": "general",
+        "text": "- Linux\n- UNIX\n- Windows",
+        "title": "Betroffene Betriebssysteme"
+      }
+    ],
+    "publisher": {
+      "category": "other",
+      "contact_details": "csaf-provider@cert-bund.de",
+      "name": "Bundesamt für Sicherheit in der Informationstechnik",
+      "namespace": "https://www.bsi.bund.de"
+    },
+    "references": [
+      {
+        "category": "self",
+        "summary": "WID-SEC-W-2026-4801 - CSAF Version",
+        "url": "https://wid.cert-bund.de/.well-known/csaf/white/2026/wid-sec-w-2026-4801.json"
+      },
+      {
+        "category": "self",
+        "summary": "WID-SEC-2026-4801 - Portal Version",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4801"
+      },
+      {
+        "category": "external",
+        "summary": "Release notes for psqlODBC vom 2026-11-25",
+        "url": "https://odbc.postgresql.org/changelog/"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:107424 vom 2026-12-03",
+        "url": "https://access.redhat.com/errata/RHSA-2026:107424"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:107496 vom 2026-12-03",
+        "url": "https://access.redhat.com/errata/RHSA-2026:107496"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-107915 vom 2026-12-04",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-107915.html"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2026:107424 vom 2026-12-04",
+        "url": "https://errata.build.resf.org/RLSA-2026:107424"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2026:107496 vom 2026-12-04",
+        "url": "https://errata.build.resf.org/RLSA-2026:107496"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:107915 vom 2026-12-03",
+        "url": "https://access.redhat.com/errata/RHSA-2026:107915"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-107496 vom 2026-12-03",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-107496.html"
+      },
+      {
+        "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2026-107424 vom 2026-12-03",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-107424.html"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2026:107915 vom 2026-12-04",
+        "url": "https://errata.build.resf.org/RLSA-2026:107915"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:12472-1 vom 2026-12-05",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/HUY2GYPWI3QRAZYYXUVSC5O32ZC4DTI4/"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:22721-1 vom 2026-12-10",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/HQZPKSDLAER3FVGLQXB4FI46DPP2RFGJ/"
+      }
+    ],
+    "source_lang": "en-US",
+    "title": "PostgreSQL ODBC Driver: Mehrere Schwachstellen",
+    "tracking": {
+      "current_release_date": "2026-12-10T23:00:00.000+00:00",
+      "generator": {
+        "date": "2026-12-11T10:45:35.823+00:00",
+        "engine": {
+          "name": "BSI-WID",
+          "version": "1.7.0"
+        }
+      },
+      "id": "WID-SEC-W-2026-4801",
+      "initial_release_date": "2026-11-25T23:00:00.000+00:00",
+      "revision_history": [
+        {
+          "date": "2026-11-25T23:00:00.000+00:00",
+          "number": "1",
+          "summary": "Initiale Fassung"
+        },
+        {
+          "date": "2026-11-29T23:00:00.000+00:00",
+          "number": "2",
+          "summary": "Referenz(en) aufgenommen: GHSA-2W9J-G3W9-GVVF, EUVD-2026-137808, EUVD-2026-137807"
+        },
+        {
+          "date": "2026-12-02T23:00:00.000+00:00",
+          "number": "3",
+          "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-03T23:00:00.000+00:00",
+          "number": "4",
+          "summary": "Neue Updates von Oracle Linux, Rocky Enterprise Software Foundation und Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-06T23:00:00.000+00:00",
+          "number": "5",
+          "summary": "Neue Updates von openSUSE aufgenommen"
+        },
+        {
+          "date": "2026-12-10T23:00:00.000+00:00",
+          "number": "6",
+          "summary": "Neue Updates von openSUSE aufgenommen"
+        }
+      ],
+      "status": "final",
+      "version": "6"
+    }
+  },
+  "product_tree": {
+    "branches": [
+      {
+        "branches": [
+          {
+            "branches": [
+              {
+                "category": "product_version_range",
+                "name": "<18.00.0007",
+                "product": {
+                  "name": "Open Source PostgreSQL ODBC Driver <18.00.0007",
+                  "product_id": "T064069"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "18.00.0007",
+                "product": {
+                  "name": "Open Source PostgreSQL ODBC Driver 18.00.0007",
+                  "product_id": "T064069-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:psqlodbc:psqlodbc:18.00.0007"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "PostgreSQL ODBC Driver"
+          }
+        ],
+        "category": "vendor",
+        "name": "Open Source"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Oracle Linux",
+            "product": {
+              "name": "Oracle Linux",
+              "product_id": "T056236",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:oracle:linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Oracle"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "RESF Rocky Linux",
+            "product": {
+              "name": "RESF Rocky Linux",
+              "product_id": "T054581",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:resf:rocky_linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "RESF"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Red Hat Enterprise Linux",
+            "product": {
+              "name": "Red Hat Enterprise Linux",
+              "product_id": "67646",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:redhat:enterprise_linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Red Hat"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "SUSE openSUSE",
+            "product": {
+              "name": "SUSE openSUSE",
+              "product_id": "T055946",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:suse:opensuse:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "SUSE"
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cve": "CVE-2026-120065",
+      "product_status": {
+        "known_affected": [
+          "T056236",
+          "T054581",
+          "67646",
+          "T055946",
+          "T064069"
+        ]
+      },
+      "release_date": "2026-11-25T23:00:00.000+00:00",
+      "title": "CVE-2026-120065"
+    },
+    {
+      "cve": "CVE-2026-120066",
+      "product_status": {
+        "known_affected": [
+          "T056236",
+          "T054581",
+          "67646",
+          "T055946",
+          "T064069"
+        ]
+      },
+      "release_date": "2026-11-25T23:00:00.000+00:00",
+      "title": "CVE-2026-120066"
+    },
+    {
+      "cve": "CVE-2026-136499",
+      "product_status": {
+        "known_affected": [
+          "T056236",
+          "T054581",
+          "67646",
+          "T055946",
+          "T064069"
+        ]
+      },
+      "release_date": "2026-11-25T23:00:00.000+00:00",
+      "title": "CVE-2026-136499"
+    },
+    {
+      "cve": "CVE-2026-136500",
+      "product_status": {
+        "known_affected": [
+          "T056236",
+          "T054581",
+          "67646",
+          "T055946",
+          "T064069"
+        ]
+      },
+      "release_date": "2026-11-25T23:00:00.000+00:00",
+      "title": "CVE-2026-136500"
+    },
+    {
+      "cve": "CVE-2026-136501",
+      "product_status": {
+        "known_affected": [
+          "T056236",
+          "T054581",
+          "67646",
+          "T055946",
+          "T064069"
+        ]
+      },
+      "release_date": "2026-11-25T23:00:00.000+00:00",
+      "title": "CVE-2026-136501"
+    },
+    {
+      "cve": "CVE-2026-136502",
+      "product_status": {
+        "known_affected": [
+          "T056236",
+          "T054581",
+          "67646",
+          "T055946",
+          "T064069"
+        ]
+      },
+      "release_date": "2026-11-25T23:00:00.000+00:00",
+      "title": "CVE-2026-136502"
+    },
+    {
+      "cve": "CVE-2026-136503",
+      "product_status": {
+        "known_affected": [
+          "T056236",
+          "T054581",
+          "67646",
+          "T055946",
+          "T064069"
+        ]
+      },
+      "release_date": "2026-11-25T23:00:00.000+00:00",
+      "title": "CVE-2026-136503"
+    },
+    {
+      "cve": "CVE-2026-136504",
+      "product_status": {
+        "known_affected": [
+          "T056236",
+          "T054581",
+          "67646",
+          "T055946",
+          "T064069"
+        ]
+      },
+      "release_date": "2026-11-25T23:00:00.000+00:00",
+      "title": "CVE-2026-136504"
+    },
+    {
+      "cve": "CVE-2026-136505",
+      "product_status": {
+        "known_affected": [
+          "T056236",
+          "T054581",
+          "67646",
+          "T055946",
+          "T064069"
+        ]
+      },
+      "release_date": "2026-11-25T23:00:00.000+00:00",
+      "title": "CVE-2026-136505"
+    },
+    {
+      "cve": "CVE-2026-136506",
+      "product_status": {
+        "known_affected": [
+          "T056236",
+          "T054581",
+          "67646",
+          "T055946",
+          "T064069"
+        ]
+      },
+      "release_date": "2026-11-25T23:00:00.000+00:00",
+      "title": "CVE-2026-136506"
+    },
+    {
+      "cve": "CVE-2026-136507",
+      "product_status": {
+        "known_affected": [
+          "T056236",
+          "T054581",
+          "67646",
+          "T055946",
+          "T064069"
+        ]
+      },
+      "release_date": "2026-11-25T23:00:00.000+00:00",
+      "title": "CVE-2026-136507"
+    },
+    {
+      "cve": "CVE-2026-136508",
+      "product_status": {
+        "known_affected": [
+          "T056236",
+          "T054581",
+          "67646",
+          "T055946",
+          "T064069"
+        ]
+      },
+      "release_date": "2026-11-25T23:00:00.000+00:00",
+      "title": "CVE-2026-136508"
+    },
+    {
+      "cve": "CVE-2026-136510",
+      "product_status": {
+        "known_affected": [
+          "T056236",
+          "T054581",
+          "67646",
+          "T055946",
+          "T064069"
+        ]
+      },
+      "release_date": "2026-11-25T23:00:00.000+00:00",
+      "title": "CVE-2026-136510"
+    },
+    {
+      "cve": "CVE-2026-136511",
+      "product_status": {
+        "known_affected": [
+          "T056236",
+          "T054581",
+          "67646",
+          "T055946",
+          "T064069"
+        ]
+      },
+      "release_date": "2026-11-25T23:00:00.000+00:00",
+      "title": "CVE-2026-136511"
+    },
+    {
+      "cve": "CVE-2026-136512",
+      "product_status": {
+        "known_affected": [
+          "T056236",
+          "T054581",
+          "67646",
+          "T055946",
+          "T064069"
+        ]
+      },
+      "release_date": "2026-11-25T23:00:00.000+00:00",
+      "title": "CVE-2026-136512"
+    },
+    {
+      "cve": "CVE-2026-136513",
+      "product_status": {
+        "known_affected": [
+          "T056236",
+          "T054581",
+          "67646",
+          "T055946",
+          "T064069"
+        ]
+      },
+      "release_date": "2026-11-25T23:00:00.000+00:00",
+      "title": "CVE-2026-136513"
+    },
+    {
+      "cve": "CVE-2026-136514",
+      "product_status": {
+        "known_affected": [
+          "T056236",
+          "T054581",
+          "67646",
+          "T055946",
+          "T064069"
+        ]
+      },
+      "release_date": "2026-11-25T23:00:00.000+00:00",
+      "title": "CVE-2026-136514"
+    },
+    {
+      "cve": "CVE-2026-136515",
+      "product_status": {
+        "known_affected": [
+          "T056236",
+          "T054581",
+          "67646",
+          "T055946",
+          "T064069"
+        ]
+      },
+      "release_date": "2026-11-25T23:00:00.000+00:00",
+      "title": "CVE-2026-136515"
+    }
+  ]
+}

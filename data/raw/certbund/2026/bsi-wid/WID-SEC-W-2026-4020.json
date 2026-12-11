@@ -69,17 +69,37 @@
         "category": "external",
         "summary": "PoC-code für CVE-2026-89096",
         "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2462372"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:25002-1 vom 2026-12-07",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031219.html"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:22505-1 vom 2026-12-06",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/QJQQNN6AKUQLCX7YWXKR4QFKSU2QUROQ/"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:5689-1 vom 2026-12-09",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-December/031343.html"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:22641-1 vom 2026-12-10",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/T3NHMWNHP6NGQ3D2Y3YBDA4FGCDQZ222/"
       }
     ],
     "source_lang": "en-US",
     "title": "nfs-utils: Mehrere Schwachstellen ermöglichen Denial of Service",
     "tracking": {
-      "current_release_date": "2026-10-18T22:00:00.000+00:00",
+      "current_release_date": "2026-12-10T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-10-19T13:11:32.013+00:00",
+        "date": "2026-12-11T10:44:47.350+00:00",
         "engine": {
           "name": "BSI-WID",
-          "version": "1.6.0"
+          "version": "1.7.0"
         }
       },
       "id": "WID-SEC-W-2026-4020",
@@ -89,10 +109,25 @@
           "date": "2026-10-18T22:00:00.000+00:00",
           "number": "1",
           "summary": "Initiale Fassung"
+        },
+        {
+          "date": "2026-12-06T23:00:00.000+00:00",
+          "number": "2",
+          "summary": "Neue Updates von SUSE und openSUSE aufgenommen"
+        },
+        {
+          "date": "2026-12-09T23:00:00.000+00:00",
+          "number": "3",
+          "summary": "Neue Updates von SUSE aufgenommen"
+        },
+        {
+          "date": "2026-12-10T23:00:00.000+00:00",
+          "number": "4",
+          "summary": "Neue Updates von openSUSE aufgenommen"
         }
       ],
       "status": "final",
-      "version": "1"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -113,6 +148,34 @@
         ],
         "category": "vendor",
         "name": "Open Source"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "SUSE Linux",
+            "product": {
+              "name": "SUSE Linux",
+              "product_id": "T054646",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:suse:suse_linux:-"
+              }
+            }
+          },
+          {
+            "category": "product_name",
+            "name": "SUSE openSUSE",
+            "product": {
+              "name": "SUSE openSUSE",
+              "product_id": "T055946",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:suse:opensuse:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "SUSE"
       }
     ]
   },
@@ -121,7 +184,9 @@
       "cve": "CVE-2026-89096",
       "product_status": {
         "known_affected": [
-          "T061390"
+          "T061390",
+          "T055946",
+          "T054646"
         ]
       },
       "release_date": "2026-10-18T22:00:00.000+00:00",
@@ -131,7 +196,9 @@
       "cve": "CVE-2026-89098",
       "product_status": {
         "known_affected": [
-          "T061390"
+          "T061390",
+          "T055946",
+          "T054646"
         ]
       },
       "release_date": "2026-10-18T22:00:00.000+00:00",

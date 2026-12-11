@@ -284,14 +284,104 @@
         "category": "external",
         "summary": "Red Hat Security Advisory RHSA-2026:102246 vom 2026-11-23",
         "url": "https://access.redhat.com/errata/RHSA-2026:102246"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:22419-1 vom 2026-11-25",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/HYTYRP4KEAZV5AV7WLOJLOP6SV2IY5TO/"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:22418-1 vom 2026-11-25",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/MMV2NBNZR2BFYH6CACDBZTG7QCE6DADK/"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24893-1 vom 2026-11-25",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/030938.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24901-1 vom 2026-11-25",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/030930.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24899-1 vom 2026-11-25",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/030932.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24953-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/030967.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24948-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/030972.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24925-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/030992.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24924-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/030993.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24954-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/030966.html"
+      },
+      {
+        "category": "external",
+        "summary": "SUSE Security Update SUSE-SU-2026:24921-1 vom 2026-11-26",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2026-November/030996.html"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:22447-1 vom 2026-11-26",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/NWY6YK2TPAOPKH3NBLBPB63Y5FM4LRO7/"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:22446-1 vom 2026-11-26",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/WXBVFLVLYVKXUMKM64X36SCWUMBYXSSO/"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:12418-1 vom 2026-11-28",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/SSJXWZ22F5VPW572ZW7JNONKMMOTFFNX/"
+      },
+      {
+        "category": "external",
+        "summary": "openSUSE Security Update OPENSUSE-SU-2026:12435-1 vom 2026-11-30",
+        "url": "https://lists.opensuse.org/archives/list/security-announce@lists.opensuse.org/thread/QF27U6HB4DAQD3ZHECYPATCHBKAKPRQM/"
+      },
+      {
+        "category": "external",
+        "summary": "IBM Security Bulletin 7298902 vom 2026-12-01",
+        "url": "https://www.ibm.com/support/pages/node/7298902"
+      },
+      {
+        "category": "external",
+        "summary": "IBM Security Bulletin 7296967 vom 2026-12-02",
+        "url": "https://www.ibm.com/support/pages/node/7296967"
+      },
+      {
+        "category": "external",
+        "summary": "IBM Security Bulletin 7299259 vom 2026-12-04",
+        "url": "https://www.ibm.com/support/pages/node/7299259"
       }
     ],
     "source_lang": "en-US",
     "title": "Oracle Java SE: Schwachstelle ermöglicht Offenlegung von Informationen",
     "tracking": {
-      "current_release_date": "2026-11-22T23:00:00.000+00:00",
+      "current_release_date": "2026-12-03T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-11-23T10:57:54.434+00:00",
+        "date": "2026-12-04T10:20:44.799+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -374,10 +464,45 @@
           "date": "2026-11-22T23:00:00.000+00:00",
           "number": "15",
           "summary": "Neue Updates von SUSE und openSUSE aufgenommen"
+        },
+        {
+          "date": "2026-11-24T23:00:00.000+00:00",
+          "number": "16",
+          "summary": "Neue Updates von openSUSE aufgenommen"
+        },
+        {
+          "date": "2026-11-25T23:00:00.000+00:00",
+          "number": "17",
+          "summary": "Neue Updates von SUSE aufgenommen"
+        },
+        {
+          "date": "2026-11-26T23:00:00.000+00:00",
+          "number": "18",
+          "summary": "Neue Updates von openSUSE aufgenommen"
+        },
+        {
+          "date": "2026-11-29T23:00:00.000+00:00",
+          "number": "19",
+          "summary": "Neue Updates von openSUSE aufgenommen"
+        },
+        {
+          "date": "2026-11-30T23:00:00.000+00:00",
+          "number": "20",
+          "summary": "Neue Updates von openSUSE aufgenommen"
+        },
+        {
+          "date": "2026-12-01T23:00:00.000+00:00",
+          "number": "21",
+          "summary": "Neue Updates von IBM und IBM-APAR aufgenommen"
+        },
+        {
+          "date": "2026-12-03T23:00:00.000+00:00",
+          "number": "22",
+          "summary": "Neue Updates von IBM aufgenommen"
         }
       ],
       "status": "final",
-      "version": "15"
+      "version": "22"
     }
   },
   "product_tree": {
@@ -539,6 +664,23 @@
             }
           },
           {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "Modeler",
+                "product": {
+                  "name": "IBM SPSS Modeler",
+                  "product_id": "T018587",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:ibm:spss:modeler"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "SPSS"
+          },
+          {
             "category": "product_name",
             "name": "IBM Semeru Runtime",
             "product": {
@@ -548,6 +690,62 @@
                 "cpe": "cpe:/a:ibm:semeru_runtime:-"
               }
             }
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "8.5",
+                "product": {
+                  "name": "IBM WebSphere Application Server 8.5",
+                  "product_id": "703851",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:ibm:websphere_application_server:8.5"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "9",
+                "product": {
+                  "name": "IBM WebSphere Application Server 9.0",
+                  "product_id": "953C9865-EC29-4069-BCE6-FA2E36897599",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:ibm:websphere_application_server:9.0"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "WebSphere Application Server"
+          },
+          {
+            "category": "product_name",
+            "name": "IBM WebSphere Application Server Liberty",
+            "product": {
+              "name": "IBM WebSphere Application Server Liberty",
+              "product_id": "T058052",
+              "product_identification_helper": {
+                "cpe": "cpe:/a:ibm:websphere_application_server_liberty:-"
+              }
+            }
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "8.5-8.5.6.3",
+                "product": {
+                  "name": "IBM WebSphere Service Registry and Repository 8.5-8.5.6.3",
+                  "product_id": "T064337",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:ibm:websphere_service_registry_and_repository:8.5_-_8.5.6.3"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "WebSphere Service Registry and Repository"
           }
         ],
         "category": "vendor",
@@ -951,7 +1149,10 @@
           "T061801",
           "T061802",
           "T055946",
+          "703851",
+          "T018587",
           "T062384",
+          "T058052",
           "T061795",
           "T048255",
           "T061796",
@@ -973,7 +1174,9 @@
           "2951",
           "T017865",
           "T055947",
+          "953C9865-EC29-4069-BCE6-FA2E36897599",
           "T063027",
+          "T064337",
           "T062378",
           "777623",
           "T061787",

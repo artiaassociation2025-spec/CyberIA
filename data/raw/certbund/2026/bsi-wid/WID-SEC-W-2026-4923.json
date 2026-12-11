@@ -1,0 +1,258 @@
+{
+  "document": {
+    "aggregate_severity": {
+      "text": "mittel"
+    },
+    "category": "csaf_base",
+    "csaf_version": "2.0",
+    "distribution": {
+      "tlp": {
+        "label": "WHITE",
+        "url": "https://www.first.org/tlp/"
+      }
+    },
+    "lang": "de-DE",
+    "notes": [
+      {
+        "category": "legal_disclaimer",
+        "text": "Das BSI ist als Anbieter für die eigenen, zur Nutzung bereitgestellten Inhalte nach den allgemeinen Gesetzen verantwortlich. Nutzerinnen und Nutzer sind jedoch dafür verantwortlich, die Verwendung und/oder die Umsetzung der mit den Inhalten bereitgestellten Informationen sorgfältig im Einzelfall zu prüfen."
+      },
+      {
+        "category": "description",
+        "text": "rsyslog ist ein erweiterter, multithread syslog Dämon der MySQL, syslog/TCP, RFC 3195, \"permitted sender\" Listen, Filterfunktionen für einzelne Nachrichtenteile und eine fein granulierte Steuerung des Ausgabeformates bietet.",
+        "title": "Produktbeschreibung"
+      },
+      {
+        "category": "summary",
+        "text": "Ein Angreifer kann mehrere Schwachstellen in rsyslog ausnutzen, um Sicherheitsvorkehrungen zu umgehen, Daten zu manipulieren oder offenzulegen oder einen Denial-of-Service-Zustand zu verursachen.",
+        "title": "Angriff"
+      },
+      {
+        "category": "general",
+        "text": "- Linux\n- UNIX",
+        "title": "Betroffene Betriebssysteme"
+      }
+    ],
+    "publisher": {
+      "category": "other",
+      "contact_details": "csaf-provider@cert-bund.de",
+      "name": "Bundesamt für Sicherheit in der Informationstechnik",
+      "namespace": "https://www.bsi.bund.de"
+    },
+    "references": [
+      {
+        "category": "self",
+        "summary": "WID-SEC-W-2026-4923 - CSAF Version",
+        "url": "https://wid.cert-bund.de/.well-known/csaf/white/2026/wid-sec-w-2026-4923.json"
+      },
+      {
+        "category": "self",
+        "summary": "WID-SEC-2026-4923 - Portal Version",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4923"
+      },
+      {
+        "category": "external",
+        "summary": "GitHub Security Advisory GHSA-2j6x-gq6h-q426 vom 2026-12-01",
+        "url": "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2j6x-gq6h-q426"
+      },
+      {
+        "category": "external",
+        "summary": "GitHub Security Advisory GHSA-3w8v-2pjp-5r8p vom 2026-12-01",
+        "url": "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-3w8v-2pjp-5r8p"
+      },
+      {
+        "category": "external",
+        "summary": "GitHub Security Advisory GHSA-gp9m-f4cv-wxvg vom 2026-12-01",
+        "url": "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-gp9m-f4cv-wxvg"
+      },
+      {
+        "category": "external",
+        "summary": "GitHub Security Advisory GHSA-pff6-5vr4-hf2h vom 2026-12-01",
+        "url": "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-pff6-5vr4-hf2h"
+      },
+      {
+        "category": "external",
+        "summary": "GitHub Security Advisory GHSA-pw82-9r22-hjqg vom 2026-12-01",
+        "url": "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-pw82-9r22-hjqg"
+      },
+      {
+        "category": "external",
+        "summary": "GitHub Security Advisory GHSA-rj3v-jjhc-8vpf vom 2026-12-01",
+        "url": "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-rj3v-jjhc-8vpf"
+      },
+      {
+        "category": "external",
+        "summary": "GitHub Security Advisory GHSA-vj8g-x55g-mp3x vom 2026-12-01",
+        "url": "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-vj8g-x55g-mp3x"
+      },
+      {
+        "category": "external",
+        "summary": "Ubuntu Security Notice USN-9527-1 vom 2026-12-04",
+        "url": "https://ubuntu.com/security/notices/USN-9527-1"
+      }
+    ],
+    "source_lang": "en-US",
+    "title": "rsyslog: Mehrere Schwachstellen",
+    "tracking": {
+      "current_release_date": "2026-12-10T23:00:00.000+00:00",
+      "generator": {
+        "date": "2026-12-11T10:45:39.344+00:00",
+        "engine": {
+          "name": "BSI-WID",
+          "version": "1.7.0"
+        }
+      },
+      "id": "WID-SEC-W-2026-4923",
+      "initial_release_date": "2026-12-01T23:00:00.000+00:00",
+      "revision_history": [
+        {
+          "date": "2026-12-01T23:00:00.000+00:00",
+          "number": "1",
+          "summary": "Initiale Fassung"
+        },
+        {
+          "date": "2026-12-03T23:00:00.000+00:00",
+          "number": "2",
+          "summary": "Neue Updates von Ubuntu aufgenommen"
+        },
+        {
+          "date": "2026-12-08T23:00:00.000+00:00",
+          "number": "3",
+          "summary": "Referenz(en) aufgenommen: CVE-2026-146719, GHSA-VFWF-5GM9-68MV, CVE-2026-146720, CVE-2026-146724, CVE-2026-146721, CVE-2026-146722"
+        },
+        {
+          "date": "2026-12-09T23:00:00.000+00:00",
+          "number": "4",
+          "summary": "Referenz(en) aufgenommen: EUVD-2026-152598"
+        },
+        {
+          "date": "2026-12-10T23:00:00.000+00:00",
+          "number": "5",
+          "summary": "Referenz(en) aufgenommen: EUVD-2026-153220, CVE-2026-146718, EUVD-2026-153226, EUVD-2026-153222, EUVD-2026-153221"
+        }
+      ],
+      "status": "final",
+      "version": "5"
+    }
+  },
+  "product_tree": {
+    "branches": [
+      {
+        "branches": [
+          {
+            "branches": [
+              {
+                "category": "product_version_range",
+                "name": "<2026-12-01 daily stable",
+                "product": {
+                  "name": "Open Source rsyslog <2026-12-01 daily stable",
+                  "product_id": "T064264"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "2026-12-01 daily stable",
+                "product": {
+                  "name": "Open Source rsyslog 2026-12-01 daily stable",
+                  "product_id": "T064264-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:rsyslog:rsyslog:2026-12-01_daily_stable"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "rsyslog"
+          }
+        ],
+        "category": "vendor",
+        "name": "Open Source"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Ubuntu Linux",
+            "product": {
+              "name": "Ubuntu Linux",
+              "product_id": "T055947",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:canonical:ubuntu_linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Ubuntu"
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cve": "CVE-2026-146718",
+      "product_status": {
+        "known_affected": [
+          "T064264",
+          "T055947"
+        ]
+      },
+      "release_date": "2026-12-01T23:00:00.000+00:00",
+      "title": "CVE-2026-146718"
+    },
+    {
+      "cve": "CVE-2026-146719",
+      "product_status": {
+        "known_affected": [
+          "T064264",
+          "T055947"
+        ]
+      },
+      "release_date": "2026-12-01T23:00:00.000+00:00",
+      "title": "CVE-2026-146719"
+    },
+    {
+      "cve": "CVE-2026-146720",
+      "product_status": {
+        "known_affected": [
+          "T064264",
+          "T055947"
+        ]
+      },
+      "release_date": "2026-12-01T23:00:00.000+00:00",
+      "title": "CVE-2026-146720"
+    },
+    {
+      "cve": "CVE-2026-146721",
+      "product_status": {
+        "known_affected": [
+          "T064264",
+          "T055947"
+        ]
+      },
+      "release_date": "2026-12-01T23:00:00.000+00:00",
+      "title": "CVE-2026-146721"
+    },
+    {
+      "cve": "CVE-2026-146722",
+      "product_status": {
+        "known_affected": [
+          "T064264",
+          "T055947"
+        ]
+      },
+      "release_date": "2026-12-01T23:00:00.000+00:00",
+      "title": "CVE-2026-146722"
+    },
+    {
+      "cve": "CVE-2026-146724",
+      "product_status": {
+        "known_affected": [
+          "T064264",
+          "T055947"
+        ]
+      },
+      "release_date": "2026-12-01T23:00:00.000+00:00",
+      "title": "CVE-2026-146724"
+    }
+  ]
+}
